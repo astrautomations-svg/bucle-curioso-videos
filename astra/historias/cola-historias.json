@@ -473,5 +473,17 @@
       "astra/historias/2026-12-04/05.jpg",
       "astra/historias/2026-12-04/06.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Navidad: los que preguntan si te queda algo",
+    "frames": [
+      "astra/historias/2026-12-05/01.jpg",
+      "astra/historias/2026-12-05/02.jpg",
+      "astra/historias/2026-12-05/03.jpg",
+      "astra/historias/2026-12-05/04.jpg"
+    ]
   }
 ]

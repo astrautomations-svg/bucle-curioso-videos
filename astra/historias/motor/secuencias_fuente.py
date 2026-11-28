@@ -396,6 +396,22 @@ SC = [
    FI('sistema/campana', 'Y te avisa cuando alguien dice que sí', 675, cx=550, w=860, rot=2.3), foco=0.5),
  gc(27, ET('ANTES DE QUE SE ENFRÍEN', y=300, rot=-2),
    CTAC('PRECIO', 1460, '¿Cuántos te piden precio\ny no vuelven a escribir?', rot=1.2), foco=0.35)]),
+('2026-12-05', 'Navidad: los que preguntan si te queda algo', [
+ g(33, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Navidad: todos\nte escriben a la vez.', 540, '¿Te queda? ¿Me lo guardas?', rot=1.7),
+   WA('Marta', 'Hola, ¿os queda el pack de regalo?\nEs para el sábado', 870, '22:10', w=760, rot=-2.5),
+   FI('estados/x-roja', 'Y lo ves a la mañana siguiente', 1095, cx=520, w=800, rot=2.1), foco=0.5),
+ g(12, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('tiempo/reloj-de-arena', 'Contestas cuando puedes', 480, cx=500, w=720, rot=-2.1),
+   FI('negocio/tienda', 'Ella ya ha mirado en otra tienda', 675, cx=550, w=840, rot=2.4),
+   FI('personas/cliente-perdido', 'Y el regalo lo compra allí', 870, cx=520, w=760, rot=-1.5), foco=0.4),
+ g(20, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncontesta al momento.', 530, 'Con lo que tienes en tienda.', rot=1.8),
+   WA('Tu negocio', '¡Hola Marta! Sí, nos quedan.\n¿Te guardo uno para el sábado?', 840, '22:10', w=760, rot=-2.3),
+   FI('estados/check-verde', 'Te lo deja apartado', 1085, cx=500, w=680, rot=2.1),
+   FI('sistema/campana', 'Y te avisa para prepararlo', 1275, cx=550, w=760, rot=-1.6)),
+ gc(18, ET('ANTES DE LAS COMPRAS DE NAVIDAD', y=300, rot=-2),
+   CTAC('TIENDA', 1400, '¿Cuántas ventas se te escapan\npor contestar tarde?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

@@ -5379,5 +5379,161 @@
     "foco": 0.35
    }
   ]
+ },
+ {
+  "fecha": "2026-12-05",
+  "tema": "Navidad: los que preguntan si te queda algo",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/33.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Navidad: todos\nte escriben a la vez.",
+      "y": 540,
+      "sub": "¿Te queda? ¿Me lo guardas?",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Marta",
+      "texto": "Hola, ¿os queda el pack de regalo?\nEs para el sábado",
+      "y": 870,
+      "hora": "22:10",
+      "w": 760,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Y lo ves a la mañana siguiente",
+      "y": 1095,
+      "cx": 520,
+      "w": 800,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/12.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj-de-arena",
+      "texto": "Contestas cuando puedes",
+      "y": 480,
+      "cx": 500,
+      "w": 720,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "negocio/tienda",
+      "texto": "Ella ya ha mirado en otra tienda",
+      "y": 675,
+      "cx": 550,
+      "w": 840,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y el regalo lo compra allí",
+      "y": 870,
+      "cx": 520,
+      "w": 760,
+      "rot": -1.5
+     }
+    ],
+    "foco": 0.4
+   },
+   {
+    "img": "banco/20.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que\ncontesta al momento.",
+      "y": 530,
+      "sub": "Con lo que tienes en tienda.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Marta! Sí, nos quedan.\n¿Te guardo uno para el sábado?",
+      "y": 840,
+      "hora": "22:10",
+      "w": 760,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/check-verde",
+      "texto": "Te lo deja apartado",
+      "y": 1085,
+      "cx": 500,
+      "w": 680,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y te avisa para prepararlo",
+      "y": 1275,
+      "cx": 550,
+      "w": 760,
+      "rot": -1.6
+     }
+    ]
+   },
+   {
+    "img": "banco/18.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "ANTES DE LAS COMPRAS DE NAVIDAD",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "TIENDA",
+      "y": 1400,
+      "antes": "¿Cuántas ventas se te escapan\npor contestar tarde?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     330,
+     860,
+     580,
+     1140
+    ]
+   }
+  ]
  }
 ]
