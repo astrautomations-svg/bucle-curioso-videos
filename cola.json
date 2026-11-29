@@ -999,5 +999,13 @@
     "historia": "historias/niebla-manana.mp4",
     "caption": "¿Por qué la niebla aparece de madrugada y desaparece a mediodía? Porque es una nube que se forma pegada al suelo, y el sol la deshace.\n\nEste domingo, 29 de noviembre, hay aviso amarillo por nieblas densas en Castilla-La Mancha, Extremadura y la Comunidad de Madrid, con visibilidad que puede bajar a 200 metros. Es la niebla de radiación: en las noches despejadas y sin viento, el suelo pierde su calor hacia el cielo y enfría el aire que tiene justo encima. El aire frío no puede llevar tanto vapor de agua como el caliente, así que el que le sobra se condensa en gotitas diminutas, igual que en una botella recién sacada de la nevera. Cada gotita mide unas centésimas de milímetro: hace falta alrededor de un millón para formar una gota de lluvia. Y como cada una desvía la luz hacia todos lados, la niebla se ve blanca y no deja ver. Cuando sale el sol, calienta el suelo, el aire se templa y las gotitas vuelven a ser vapor.\n\nEnvíaselo a quien haya tenido que conducir esta mañana entre niebla.\n\nFuentes: EFE (temas del día, 29-11-2026) y AEMET vía El Cronista (aviso amarillo por nieblas, visibilidad de 200 m); Met Office, «What is fog?» (la niebla es una nube a ras de suelo, niebla de radiación y por qué se disipa al salir el sol). «Un millón de gotitas por gota de lluvia» es un cálculo propio de orden de magnitud (gotitas de unas 20 micras frente a una gota de 2 mm). La escena es una recreación ilustrativa.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-11-29",
+    "hora": "19:00",
+    "video": "videos/movil-terremoto.mp4",
+    "historia": "historias/movil-terremoto.mp4",
+    "caption": "¿Cómo puede tu móvil avisarte de un terremoto antes de que tiemble?\n\nEl terremoto viaja por la roca a unos pocos kilómetros por segundo; el aviso, por internet, miles de veces más rápido. Por eso, lejos del epicentro, la alerta llega unos segundos antes que la sacudida. ¿A quién se lo mandarías para que lo sepa?",
+    "tipo": "actualidad"
   }
 ]
