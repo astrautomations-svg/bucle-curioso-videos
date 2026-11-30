@@ -1023,5 +1023,13 @@
     "historia": "historias/capsula-sin-arder.mp4",
     "caption": "¿Cómo vuelve una cápsula del espacio sin arder como un meteorito? No huye del fuego: lo aparta y deja que se queme su escudo.\n\nAnoche aterrizó en China la Shenzhou 23, con el primer astronauta extranjero que ha visitado la estación espacial china, el paquistaní Muhammad Zeeshan Ali. La cápsula entra en el aire a casi 28.000 km/h, y el aire, que no tiene tiempo de apartarse, se aprieta delante de ella y se calienta a unos 2.000 °C, como el de una bomba de bici al apretar. Por eso baja con su fondo ancho por delante: esa forma roma empuja el aire ardiendo lejos de ella. Y ese fondo es un escudo que se va quemando poco a poco y se lleva el calor con él. A unos 10 km del suelo se abren los paracaídas, que la bajan a unos 7 m/s, y a un metro del suelo cuatro pequeños cohetes la frenan de golpe.\n\nEnvíaselo a quien crea que los astronautas vuelven planeando como un avión.\n\nFuentes: CGTN / Agencia Espacial Tripulada de China (aterrizaje en Dongfeng el 30-11-2026 a las 5:21, hora de Pekín); SpacePolicyOnline (29-11-2026); EFE (30-11-2026); Wikipedia, «Shenzhou (spacecraft)» (escudo ablativo, paracaídas a 10 km, ~7 m/s, cohetes de frenado a ~1 m) y «Atmospheric entry» (el calor viene sobre todo de comprimir el aire; forma roma, Allen y Eggers, 1951).",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-11-30",
+    "hora": "19:00",
+    "video": "videos/ciudad-gelatina.mp4",
+    "historia": "historias/ciudad-gelatina.mp4",
+    "caption": "¿Por qué un terremoto a más de 600 km hace temblar tanto Ciudad de México? Porque la ciudad está sobre una gelatina gigante.\n\nHoy, un terremoto de magnitud 6,8 en Chiapas ha hecho sonar la alerta sísmica en la capital. Las ondas llegan debilitadas por la roca, pero Ciudad de México está sobre el barro blando y empapado del antiguo lago donde los aztecas fundaron su ciudad: al entrar en él, la onda crece y el suelo se balancea mucho más tiempo. Y si un edificio se balancea al mismo ritmo que el suelo, cada vaivén lo empuja más, como un columpio.",
+    "tipo": "actualidad"
   }
 ]
