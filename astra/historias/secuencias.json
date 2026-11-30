@@ -5715,5 +5715,162 @@
     "foco": 0.3
    }
   ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "tema": "Navidad: todos preguntan por el horario de las fiestas",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/26.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Navidad: todos te\npreguntan lo mismo.",
+      "y": 540,
+      "sub": "¿Abrís el 24? ¿Y el 31?",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Pablo",
+      "texto": "Hola, ¿qué horario tenéis\nen Navidad? ¿Abrís el 24?",
+      "y": 870,
+      "hora": "22:35",
+      "w": 760,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Y lo ves al día siguiente",
+      "y": 1095,
+      "cx": 520,
+      "w": 740,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.45
+   },
+   {
+    "img": "banco/25.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "canales/mensaje-entrante",
+      "texto": "Contestas lo mismo veinte veces",
+      "y": 480,
+      "cx": 520,
+      "w": 840,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj",
+      "texto": "Entre cliente y cliente",
+      "y": 675,
+      "cx": 550,
+      "w": 720,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y al que no contestas, va a otro",
+      "y": 870,
+      "cx": 520,
+      "w": 820,
+      "rot": -1.5
+     }
+    ],
+    "osc": 1.0
+   },
+   {
+    "img": "banco/38.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que sabe\ntu horario de fiestas.",
+      "y": 530,
+      "sub": "Y contesta al momento, a cualquier hora.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Pablo! El 24 abrimos hasta las 14:00.\nTengo hueco a las 11:00. ¿Te lo reservo?",
+      "y": 850,
+      "hora": "22:35",
+      "w": 800,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario-con-check",
+      "texto": "Deja la cita hecha",
+      "y": 1095,
+      "cx": 500,
+      "w": 680,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y tú no repites lo mismo",
+      "y": 1285,
+      "cx": 550,
+      "w": 740,
+      "rot": -1.6
+     }
+    ],
+    "foco": 0.4
+   },
+   {
+    "img": "banco/17.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "ANTES DE LAS FIESTAS",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "HORARIOS",
+      "y": 1400,
+      "antes": "¿Cuántas veces te preguntan\nel horario de Navidad?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     520,
+     500,
+     880,
+     950
+    ]
+   }
+  ]
  }
 ]

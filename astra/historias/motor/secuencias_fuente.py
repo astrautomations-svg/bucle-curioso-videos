@@ -430,6 +430,22 @@ SC = [
    FI('sistema/campana', 'Y tú ves quién ha reservado', 675, cx=550, w=780, rot=2.3), foco=0.5),
  gc(39, ET('ANTES DE QUE SE LLENE NAVIDAD', y=300, rot=-2),
    CTAC('VOLVER', 1400, '¿Cuántos clientes de siempre\nno han vuelto este año?', rot=1.2), foco=0.3)]),
+('2026-12-07', 'Navidad: todos preguntan por el horario de las fiestas', [
+ g(26, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Navidad: todos te\npreguntan lo mismo.', 540, '¿Abrís el 24? ¿Y el 31?', rot=1.7),
+   WA('Pablo', 'Hola, ¿qué horario tenéis\nen Navidad? ¿Abrís el 24?', 870, '22:35', w=760, rot=-2.5),
+   FI('estados/x-roja', 'Y lo ves al día siguiente', 1095, cx=520, w=740, rot=2.1), foco=0.45),
+ g(25, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/mensaje-entrante', 'Contestas lo mismo veinte veces', 480, cx=520, w=840, rot=-2.1),
+   FI('tiempo/reloj', 'Entre cliente y cliente', 675, cx=550, w=720, rot=2.4),
+   FI('personas/cliente-perdido', 'Y al que no contestas, va a otro', 870, cx=520, w=820, rot=-1.5), osc=1.0),
+ g(38, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que sabe\ntu horario de fiestas.', 530, 'Y contesta al momento, a cualquier hora.', rot=1.8),
+   WA('Tu negocio', '¡Hola Pablo! El 24 abrimos hasta las 14:00.\nTengo hueco a las 11:00. ¿Te lo reservo?', 850, '22:35', w=800, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Deja la cita hecha', 1095, cx=500, w=680, rot=2.1),
+   FI('sistema/campana', 'Y tú no repites lo mismo', 1285, cx=550, w=740, rot=-1.6), foco=0.4),
+ gc(17, ET('ANTES DE LAS FIESTAS', y=300, rot=-2),
+   CTAC('HORARIOS', 1400, '¿Cuántas veces te preguntan\nel horario de Navidad?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
