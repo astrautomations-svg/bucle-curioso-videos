@@ -1007,5 +1007,13 @@
     "historia": "historias/movil-terremoto.mp4",
     "caption": "¿Cómo puede tu móvil avisarte de un terremoto antes de que tiemble?\n\nEl terremoto viaja por la roca a unos pocos kilómetros por segundo; el aviso, por internet, miles de veces más rápido. Por eso, lejos del epicentro, la alerta llega unos segundos antes que la sacudida. ¿A quién se lo mandarías para que lo sepa?",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-11-30",
+    "hora": "09:00",
+    "video": "videos/encuesta-sopa.mp4",
+    "historia": "historias/encuesta-sopa.mp4",
+    "caption": "¿Cómo puede una encuesta saber lo que votan millones de personas preguntando solo a unos pocos miles? Con el mismo truco que usas para probar la sopa.\n\nEl domingo, a las 20:00 y sin abrir un solo sobre, los sondeos a pie de urna de las elecciones generales ya daban un ganador. Para saber si la sopa está salada basta una cucharada, siempre que antes la remuevas: si no, la sal se queda en el fondo y la cucharada de arriba te engaña. En una encuesta, remover es elegir a la gente al azar, en colegios de todo el país. Y da igual el tamaño de la olla: con mil personas bien elegidas, el margen de error ronda el 3 %, voten 40 millones o 400. El peligro no es preguntar a pocos, sino preguntar mal: solo en un barrio, o a gente que no dice la verdad.\n\nEnvíaselo a quien dice que a él nunca le ha preguntado nadie.\n\nFuentes: Estrella Digital y El Demócrata (29-11-2026: los sondeos de las 20:00 daban ganador); Infobae (29-11-2026: resultado del escrutinio); Scientific American («How can a poll of only 1,004 Americans represent 260 million people with only a 3 percent margin of error?»); margen de error ≈ 1/√n (cálculo propio).",
+    "tipo": "actualidad"
   }
 ]
