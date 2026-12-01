@@ -1031,5 +1031,13 @@
     "historia": "historias/ciudad-gelatina.mp4",
     "caption": "¿Por qué un terremoto a más de 600 km hace temblar tanto Ciudad de México? Porque la ciudad está sobre una gelatina gigante.\n\nHoy, un terremoto de magnitud 6,8 en Chiapas ha hecho sonar la alerta sísmica en la capital. Las ondas llegan debilitadas por la roca, pero Ciudad de México está sobre el barro blando y empapado del antiguo lago donde los aztecas fundaron su ciudad: al entrar en él, la onda crece y el suelo se balancea mucho más tiempo. Y si un edificio se balancea al mismo ritmo que el suelo, cada vaivén lo empuja más, como un columpio.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-01",
+    "hora": "09:00",
+    "video": "videos/valle-frio.mp4",
+    "historia": "historias/valle-frio.mp4",
+    "caption": "¿Por qué estos días hace más frío abajo, en el valle, que arriba en la montaña? Lo normal es lo contrario: unos seis grados menos por cada kilómetro que subes.\n\nCon el anticiclón, las noches despejadas enfrían el suelo, el aire frío pesa más, resbala ladera abajo y se queda en el fondo del valle como el agua en un cuenco. Encima queda una capa más templada que hace de tapa: el humo choca con ella y se extiende de lado, y la contaminación se queda atrapada en el aire que respiramos. Es la inversión térmica, y dura hasta que llegan el viento o la lluvia.\n\nEnvíaselo a quien sube a la sierra para pasar frío.\n\nFuentes: Diario de León y El Folio (30-11-2026: frío y contaminación atrapados por la inversión térmica); SerNoticias (anticiclón de 1.040 hPa); Vozpópuli/AEMET (nieblas y heladas al inicio de diciembre); atmósfera estándar ICAO (unos 6,5 °C menos por km).",
+    "tipo": "actualidad"
   }
 ]
