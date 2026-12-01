@@ -1039,5 +1039,13 @@
     "historia": "historias/valle-frio.mp4",
     "caption": "¿Por qué estos días hace más frío abajo, en el valle, que arriba en la montaña? Lo normal es lo contrario: unos seis grados menos por cada kilómetro que subes.\n\nCon el anticiclón, las noches despejadas enfrían el suelo, el aire frío pesa más, resbala ladera abajo y se queda en el fondo del valle como el agua en un cuenco. Encima queda una capa más templada que hace de tapa: el humo choca con ella y se extiende de lado, y la contaminación se queda atrapada en el aire que respiramos. Es la inversión térmica, y dura hasta que llegan el viento o la lluvia.\n\nEnvíaselo a quien sube a la sierra para pasar frío.\n\nFuentes: Diario de León y El Folio (30-11-2026: frío y contaminación atrapados por la inversión térmica); SerNoticias (anticiclón de 1.040 hPa); Vozpópuli/AEMET (nieblas y heladas al inicio de diciembre); atmósfera estándar ICAO (unos 6,5 °C menos por km).",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-01",
+    "hora": "14:00",
+    "video": "videos/inyeccion-vih.mp4",
+    "historia": "historias/inyeccion-vih.mp4",
+    "caption": "¿Cómo puede una sola inyección protegerte del VIH durante seis meses? El lenacapavir se pone dos veces al año y en el ensayo PURPOSE 1, con más de 2.000 mujeres, ninguna de las que lo recibieron se infectó.\n\nBloquea la cápsula del virus, la cubierta en forma de cono que guarda sus instrucciones, y como casi no se disuelve en agua forma bajo la piel una reserva que se libera poco a poco. Hoy, Día Mundial del Sida, la OMS, ONUSIDA y MSF piden que llegue a quien lo necesita. Fuentes: Bekker et al., NEJM 2024 (PURPOSE 1); OMS y ONUSIDA (30-11 y 1-12-2026).",
+    "tipo": "actualidad"
   }
 ]
