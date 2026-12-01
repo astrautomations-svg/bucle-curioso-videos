@@ -510,5 +510,18 @@
       "astra/historias/2026-12-07/03.jpg",
       "astra/historias/2026-12-07/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-08",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Navidad: mensajes de Instagram sin contestar",
+    "frames": [
+      "astra/historias/2026-12-08/01.jpg",
+      "astra/historias/2026-12-08/02.jpg",
+      "astra/historias/2026-12-08/03.jpg",
+      "astra/historias/2026-12-08/04.jpg",
+      "astra/historias/2026-12-08/05.jpg"
+    ]
   }
 ]
