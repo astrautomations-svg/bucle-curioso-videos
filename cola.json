@@ -1063,5 +1063,13 @@
     "historia": "historias/gaia-distancia.mp4",
     "caption": "¿Cómo se puede saber a qué distancia está una estrella, si nunca podremos ir hasta ella? Mirándola desde dos sitios.\n\nHoy la Agencia Espacial Europea publica el mapa del satélite Gaia, con más de 2.000 millones de estrellas. El truco es el mismo que haces con un dedo delante de la cara: guiñas un ojo y luego el otro, y el dedo salta, más cuanto más cerca está. Con las estrellas, los dos ojos son la Tierra en enero y en julio, a 300 millones de km: las cercanas se mueven un poquito contra las lejanas, y de ese ángulo sale su distancia. Es un salto diminuto, como ver el grosor de un pelo a 1.000 km, y por eso Gaia giraba sin parar con una cámara de 938 millones de píxeles, mirando cada estrella una y otra vez.\n\nEnvíaselo a quien cree que todas las estrellas están igual de lejos.\n\nFuentes: ESA, Gaia DR4 (2-12-2026) y «Cosmic distances» (precisión de 24 microsegundos de arco, como un pelo a 1.000 km); ficha técnica de Gaia (106 sensores, 938 millones de píxeles).",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-02",
+    "hora": "14:00",
+    "video": "videos/bola-buffett.mp4",
+    "historia": "historias/bola-buffett.mp4",
+    "caption": "¿Cómo se hizo Warren Buffett tan rico? Casi toda su fortuna le llegó después de cumplir 65.\n\nWarren Buffett murió ayer a los 96 años. Su secreto fue el interés compuesto: lo que ganas también se pone a ganar, como una bola de nieve que recoge más nieve cuanto más grande es. Berkshire Hathaway creció de media casi un 20 % al año durante décadas, lo que es doblar cada cuatro años, y si doblas diez veces tienes más de mil veces más. Buffett compró sus primeras acciones con 11 años y siguió más de ochenta: por eso su bola se hizo gigante justo al final. Él mismo lo resumía así: el truco es tener una cuesta muy larga.\n\nEnvíaselo a quien cree que para hacerse rico hay que darse prisa.\n\nFuentes: comunicado de Berkshire Hathaway y de la familia (1-12-2026) vía La Nación y El Financiero; Berkshire Hathaway (rentabilidad anual compuesta del 19,9 % frente al 10,4 % del S&P 500); Morgan Housel, «The Psychology of Money» (2020), vía CNBC (81.500 de sus 84.500 millones llegaron después de los 65); Wikipedia, «Warren Buffett» (primeras acciones a los 11 años). «Doblar cada cuatro años» es un cálculo propio. No es una recomendación de inversión. La bola y las monedas del vídeo son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
