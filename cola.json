@@ -1055,5 +1055,13 @@
     "historia": "historias/luna-tapa-jupiter.mp4",
     "caption": "¿Cómo puede la Luna tapar a Júpiter, si Júpiter es 40 veces más grande? Porque está unas 1.500 veces más cerca.\n\nAnoche la Luna se juntó en el cielo con Júpiter, Marte y la estrella Régulo, y desde el sur de América llegó a tapar a Júpiter. La Luna está a unos 384.000 km; Júpiter, a más de 600 millones. Por eso en el cielo la Luna se ve decenas de veces más ancha que él, como una moneda delante del ojo tapa un edificio entero. Y como la Luna avanza entre las estrellas su propio ancho cada hora, cuando Júpiter queda detrás de su borde se va borrando poco a poco, mientras que una estrella, que es solo un punto, se apaga de golpe.\n\nEnvíaselo a quien cree que la Luna es lo más grande del cielo.\n\nFuentes: Star Walk, «La Luna, Júpiter, Marte y Régulo: un encuentro excepcional el 30 de noviembre de 2026»; Telescope Advisor, «Moon and Jupiter Nov 29-30, 2026»; FOMO Era (ocultación de Júpiter desde el sur de América); NASA, fichas de la Luna y Júpiter (diámetros 3.474 y 139.820 km, distancia media a la Luna 384.400 km).",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-02",
+    "hora": "09:00",
+    "video": "videos/gaia-distancia.mp4",
+    "historia": "historias/gaia-distancia.mp4",
+    "caption": "¿Cómo se puede saber a qué distancia está una estrella, si nunca podremos ir hasta ella? Mirándola desde dos sitios.\n\nHoy la Agencia Espacial Europea publica el mapa del satélite Gaia, con más de 2.000 millones de estrellas. El truco es el mismo que haces con un dedo delante de la cara: guiñas un ojo y luego el otro, y el dedo salta, más cuanto más cerca está. Con las estrellas, los dos ojos son la Tierra en enero y en julio, a 300 millones de km: las cercanas se mueven un poquito contra las lejanas, y de ese ángulo sale su distancia. Es un salto diminuto, como ver el grosor de un pelo a 1.000 km, y por eso Gaia giraba sin parar con una cámara de 938 millones de píxeles, mirando cada estrella una y otra vez.\n\nEnvíaselo a quien cree que todas las estrellas están igual de lejos.\n\nFuentes: ESA, Gaia DR4 (2-12-2026) y «Cosmic distances» (precisión de 24 microsegundos de arco, como un pelo a 1.000 km); ficha técnica de Gaia (106 sensores, 938 millones de píxeles).",
+    "tipo": "actualidad"
   }
 ]
