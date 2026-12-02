@@ -465,6 +465,19 @@ SC = [
    FI('canales/instagram', 'Tu Instagram, vendiendo solo', 675, cx=550, w=800, rot=2.3), foco=0.5),
  gc(27, ET('ANTES DE QUE LLEGUE NAVIDAD', y=300, rot=-2),
    CTAC('MENSAJES', 1460, '¿Cuántos mensajes de Instagram\nse te quedan sin contestar?', rot=1.2), foco=0.35)]),
+('2026-12-09', 'Navidad: encargos que se pierden en el WhatsApp', [
+ g(20, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Navidad: los encargos\nte llegan por WhatsApp.', 540, 'Uno aquí, otro en un audio, otro en papel.', rot=1.7),
+   WA('Lola', 'Hola, ¿me apuntas uno\npara recoger el 23?', 870, '22:20', w=740, rot=-2.5),
+   FI('sistema/carpeta', 'Se queda enterrado entre chats', 1095, cx=520, w=800, rot=2.1),
+   FI('estados/x-roja', 'Y el 23 nadie lo tiene preparado', 1285, cx=550, w=820, rot=-1.6), osc=1.0),
+ g(38, ET('LA SOLUCIÓN', x=110, rot=2.3),
+   TIT('Un asistente que apunta\ncada encargo.', 530, 'Por WhatsApp, al momento.', rot=-1.8),
+   WA('Tu negocio', '¡Hola Lola! Apuntado para el 23.\nTe aviso el día antes para recogerlo.', 850, '22:20', w=780, rot=2.3),
+   FI('sistema/documento-con-check', 'Todo en una lista, con fecha y nombre', 1095, cx=520, w=860, rot=-2.1),
+   FI('sistema/campana', 'Y avisa al cliente para recoger', 1285, cx=550, w=800, rot=1.6), foco=0.4),
+ gc(17, ET('ANTES DE LA SEMANA DE NAVIDAD', y=300, rot=-2),
+   CTAC('ENCARGOS', 1400, '¿Cuántos encargos te llegan\npor WhatsApp en diciembre?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

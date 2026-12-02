@@ -523,5 +523,16 @@
       "astra/historias/2026-12-08/04.jpg",
       "astra/historias/2026-12-08/05.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-09",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Navidad: encargos que se pierden en el WhatsApp",
+    "frames": [
+      "astra/historias/2026-12-09/01.jpg",
+      "astra/historias/2026-12-09/02.jpg",
+      "astra/historias/2026-12-09/03.jpg"
+    ]
   }
 ]

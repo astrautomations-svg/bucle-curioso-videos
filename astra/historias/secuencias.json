@@ -6061,5 +6061,131 @@
     "foco": 0.35
    }
   ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "tema": "Navidad: encargos que se pierden en el WhatsApp",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/20.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Navidad: los encargos\nte llegan por WhatsApp.",
+      "y": 540,
+      "sub": "Uno aquí, otro en un audio, otro en papel.",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Lola",
+      "texto": "Hola, ¿me apuntas uno\npara recoger el 23?",
+      "y": 870,
+      "hora": "22:20",
+      "w": 740,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/carpeta",
+      "texto": "Se queda enterrado entre chats",
+      "y": 1095,
+      "cx": 520,
+      "w": 800,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Y el 23 nadie lo tiene preparado",
+      "y": 1285,
+      "cx": 550,
+      "w": 820,
+      "rot": -1.6
+     }
+    ],
+    "osc": 1.0
+   },
+   {
+    "img": "banco/38.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 110,
+      "rot": 2.3
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que apunta\ncada encargo.",
+      "y": 530,
+      "sub": "Por WhatsApp, al momento.",
+      "rot": -1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Lola! Apuntado para el 23.\nTe aviso el día antes para recogerlo.",
+      "y": 850,
+      "hora": "22:20",
+      "w": 780,
+      "rot": 2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/documento-con-check",
+      "texto": "Todo en una lista, con fecha y nombre",
+      "y": 1095,
+      "cx": 520,
+      "w": 860,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y avisa al cliente para recoger",
+      "y": 1285,
+      "cx": 550,
+      "w": 800,
+      "rot": 1.6
+     }
+    ],
+    "foco": 0.4
+   },
+   {
+    "img": "banco/17.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "ANTES DE LA SEMANA DE NAVIDAD",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "ENCARGOS",
+      "y": 1400,
+      "antes": "¿Cuántos encargos te llegan\npor WhatsApp en diciembre?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     520,
+     500,
+     880,
+     950
+    ]
+   }
+  ]
  }
 ]
