@@ -534,5 +534,17 @@
       "astra/historias/2026-12-09/02.jpg",
       "astra/historias/2026-12-09/03.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-10",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "diciembre: cancelaciones de última hora",
+    "frames": [
+      "astra/historias/2026-12-10/01.jpg",
+      "astra/historias/2026-12-10/02.jpg",
+      "astra/historias/2026-12-10/03.jpg",
+      "astra/historias/2026-12-10/04.jpg"
+    ]
   }
 ]

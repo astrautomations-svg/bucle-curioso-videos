@@ -478,6 +478,22 @@ SC = [
    FI('sistema/campana', 'Y avisa al cliente para recoger', 1285, cx=550, w=800, rot=1.6), foco=0.4),
  gc(17, ET('ANTES DE LA SEMANA DE NAVIDAD', y=300, rot=-2),
    CTAC('ENCARGOS', 1400, '¿Cuántos encargos te llegan\npor WhatsApp en diciembre?', rot=1.2))]),
+('2026-12-10', 'diciembre: cancelaciones de última hora', [
+ g(52, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Diciembre: cancelan\na última hora.', 540, 'Y ese hueco se queda vacío.', rot=1.7),
+   WA('Iván', 'Hola, al final mañana\nno podemos ir, lo siento', 870, '21:15', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Sin tiempo de avisar a nadie', 1095, cx=520, w=780, rot=2.1), foco=0.5),
+ g(25, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/whatsapp', 'Ese día te escribió más gente', 480, cx=520, w=800, rot=-2.1),
+   FI('personas/cliente-perdido', 'Les dijiste que estaba lleno', 675, cx=550, w=780, rot=2.4),
+   FI('tiempo/reloj-de-arena', 'Y ahora no sabes a quién avisar', 870, cx=520, w=820, rot=-1.5), osc=1.0),
+ g(41, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente con\nlista de espera.', 530, 'Avisa por WhatsApp al momento.', rot=1.8),
+   WA('Tu negocio', '¡Hola Nuria! Se ha liberado un hueco\nmañana a las 21:00. ¿Lo quieres?', 840, '21:16', w=780, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Si dice que sí, lo deja reservado', 1085, cx=520, w=800, rot=2.1),
+   FI('sistema/campana', 'Y tú te enteras con todo hecho', 1275, cx=540, w=780, rot=-1.6)),
+ gc(39, ET('QUE NO SE QUEDE NINGÚN HUECO', y=300, rot=-2),
+   CTAC('HUECOS', 1400, '¿Cuántos huecos se te quedan\nvacíos por cancelaciones?', rot=1.2), foco=0.3)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
