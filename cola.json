@@ -1095,5 +1095,13 @@
     "historia": "historias/madera-transparente.mp4",
     "caption": "¿Cómo puede la madera volverse transparente como el cristal? Unos químicos de la Universidad de Linköping (Suecia) acaban de conseguirlo sin prensarla.\n\nLe quitan la lignina, el pegamento marrón que se traga la luz, y al secarse los tubitos huecos de la madera se aplastan solos: sin aire dentro, la luz la atraviesa recta.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-03",
+    "hora": "19:00",
+    "video": "videos/mar-rojo.mp4",
+    "historia": "historias/mar-rojo.mp4",
+    "caption": "¿Por qué el mar se ha vuelto rojo como la sangre en la isla de Ormuz (Irán)? No es sangre ni un vertido: es tierra.\n\nLa isla es una cúpula de sal que sube desde muy hondo y arrastra rocas cargadas de hierro. Ese hierro oxidado es hematita, que se traga la luz azul y verde y solo devuelve el rojo, como en Marte. La lluvia la arrastra al mar y sus granos, finísimos, tardan mucho en hundirse.\n\nEnvíaselo a quien pensó que era sangre.\n\nFuentes: Euronews, «Heavy rain turns the sea red on Iran's Hormuz Island» (2-12-2026, vídeo de la televisión iraní IRIB); Daily Jagran (2-12-2026: suelo rico en óxido de hierro, sobre todo hematita, llamado gelak); IFLScience con datos de NASA Earth Observatory (Ormuz es una cúpula de sal activa con rocas volcánicas ricas en hierro). La isla, el clavo, el grano y Marte del vídeo son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
