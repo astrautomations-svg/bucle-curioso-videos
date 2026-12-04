@@ -546,5 +546,18 @@
       "astra/historias/2026-12-10/03.jpg",
       "astra/historias/2026-12-10/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "diciembre: audios de WhatsApp que no da tiempo a escuchar",
+    "frames": [
+      "astra/historias/2026-12-11/01.jpg",
+      "astra/historias/2026-12-11/02.jpg",
+      "astra/historias/2026-12-11/03.jpg",
+      "astra/historias/2026-12-11/04.jpg",
+      "astra/historias/2026-12-11/05.jpg"
+    ]
   }
 ]
