@@ -513,6 +513,22 @@ SC = [
    FI('sistema/campana', 'Y te avisa de cada cita nueva', 675, cx=550, w=780, rot=2.3), foco=0.5),
  gc(17, ET('ANTES DE LA SEMANA DE NAVIDAD', y=300, rot=-2),
    CTAC('AUDIOS', 1400, '¿Cuántos audios tienes\nsin escuchar ahora mismo?', rot=1.2))]),
+('2026-12-12', 'diciembre: los que ya piden cita para enero', [
+ g(59, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Diciembre: ya te piden\ncita para enero.', 540, 'Y tú: «escríbeme después de Reyes».', rot=1.7),
+   WA('Clara', 'Hola, ¿me das cita para\nla segunda semana de enero?', 870, '22:05', w=760, rot=-2.5),
+   FI('estados/x-roja', 'En enero ya no vuelve a escribir', 1095, cx=520, w=820, rot=2.1), foco=0.5),
+ g(61, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('tiempo/calendario', 'Tu agenda de enero, sin abrir', 480, cx=510, w=800, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'Le dices que te escriba luego', 675, cx=550, w=800, rot=2.4),
+   FI('personas/cliente-perdido', 'Y reserva con quien le dio hora', 870, cx=520, w=840, rot=-1.5), foco=0.5),
+ g(41, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente con tu\nagenda de enero abierta.', 530, 'Da la cita hoy, aunque sea para enero.', rot=1.8),
+   WA('Tu negocio', '¡Hola Clara! El martes 12 a las 10:00\nestá libre. ¿Te lo reservo?', 840, '22:05', w=780, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Deja la cita hecha desde hoy', 1085, cx=520, w=780, rot=2.1),
+   FI('sistema/campana', 'Y se la recuerda en enero', 1275, cx=540, w=740, rot=-1.6)),
+ gc(18, ET('QUE ENERO NO EMPIECE VACÍO', y=300, rot=-2),
+   CTAC('ENERO', 1400, '¿Cuántos te piden cita\npara después de fiestas?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

@@ -1,0 +1,155 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-12",
+ "frames": [
+  {
+   "img": "banco/59.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Diciembre: ya te piden\ncita para enero.",
+     "y": 540,
+     "sub": "Y tú: «escríbeme después de Reyes».",
+     "rot": 1.7
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Clara",
+     "texto": "Hola, ¿me das cita para\nla segunda semana de enero?",
+     "y": 870,
+     "hora": "22:05",
+     "w": 760,
+     "rot": -2.5
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "En enero ya no vuelve a escribir",
+     "y": 1095,
+     "cx": 520,
+     "w": 820,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/61.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario",
+     "texto": "Tu agenda de enero, sin abrir",
+     "y": 480,
+     "cx": 510,
+     "w": 800,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "Le dices que te escriba luego",
+     "y": 675,
+     "cx": 550,
+     "w": 800,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y reserva con quien le dio hora",
+     "y": 870,
+     "cx": 520,
+     "w": 840,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/41.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente con tu\nagenda de enero abierta.",
+     "y": 530,
+     "sub": "Da la cita hoy, aunque sea para enero.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Clara! El martes 12 a las 10:00\nestá libre. ¿Te lo reservo?",
+     "y": 840,
+     "hora": "22:05",
+     "w": 780,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario-con-check",
+     "texto": "Deja la cita hecha desde hoy",
+     "y": 1085,
+     "cx": 520,
+     "w": 780,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y se la recuerda en enero",
+     "y": 1275,
+     "cx": 540,
+     "w": 740,
+     "rot": -1.6
+    }
+   ]
+  },
+  {
+   "img": "banco/18.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE ENERO NO EMPIECE VACÍO",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "ENERO",
+     "y": 1400,
+     "antes": "¿Cuántos te piden cita\npara después de fiestas?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    330,
+    860,
+    580,
+    1140
+   ]
+  }
+ ]
+}
