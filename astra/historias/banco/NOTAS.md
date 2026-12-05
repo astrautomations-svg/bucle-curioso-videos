@@ -6,3 +6,7 @@
 
 ## 61 (03-12-2026) — aparcamiento de noche
 - No es navideña: se puede usar en cualquier época. Cielo negro arriba (mucho hueco para texto). Ambiente «sales del trabajo de noche / cierre del día».
+
+## 63 (05-12-2026) — setup de grabación, sin él
+- Mesa con portátil, pared de listones de madera y dos focos softbox (marca Pixetool visible en uno: se deja tal cual, sin mencionarla). Penumbra, ambiente «detrás de las cámaras / trabajando de noche».
+- Se puede usar en cualquier época. Encaja con textos tipo «así preparo el contenido», «mientras otros duermen, el sistema trabaja», constancia o behind the scenes. Hueco para texto arriba (techo) y abajo a la izquierda (mesa oscura).
