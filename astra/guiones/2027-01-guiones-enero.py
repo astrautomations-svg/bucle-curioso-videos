@@ -1,5 +1,5 @@
-# Guiones de enero 2027 · @astra.automations
-# 26 reels (lunes a sábado; el domingo va carrusel): 11 de la tanda nueva de diciembre + 15 nuevos.
+# Guiones del 24 de diciembre de 2026 al 30 de enero de 2027 · @astra.automations
+# 33 reels (lunes a sábado; el domingo va carrusel): 11 de la tanda nueva (7 cierran diciembre) + 22 nuevos.
 # Revisados contra lo publicado desde octubre y lo programado en diciembre para no repetir temas.
 # (n, título, sector, sitio, cta, nota, filas[(t, dice, se_ve)])
 import importlib.util, os
@@ -83,15 +83,53 @@ N = {
 ('3–12 s', '(voz en off) «"¿Me quitáis el límite de 25 por hora?" Muchas tiendas reciben esta pregunta. Y una respuesta mal dada es un problema serio.»', 'Chat con la pregunta.'),
 ('12–22 s', '(voz en off) «El asistente no lo hace y explica por qué: es la ley y es por seguridad. Y en vez de cortar la conversación, te recomienda una bici que se ajuste a lo que buscas.»', 'Respuesta del asistente con una alternativa.'),
 ('22–30 s', '«Un buen asistente también sabe decir que no. Comenta LÍMITE.»', 'Tú a cámara. Pastilla «Comenta LÍMITE».')]),
+'REVISADO': ('REVISADO', 'Un mensaje urgente no se puede quedar en «leído»', 'Clínica de fisio', 'Madera', 'REVISADO', '', [
+('0–3 s', '«Un paciente escribe algo urgente. Alguien lo lee… y se queda ahí. Eso aquí no pasa.»', 'Tú a cámara.'),
+('3–12 s', '(voz en off) «Cuando el asistente detecta una urgencia, avisa al equipo en el panel. Y el aviso no desaparece por leerlo.»', 'Aviso rojo «URGENTE» fijo en el panel (datos de ejemplo).'),
+('12–22 s', '(voz en off) «Solo se quita cuando una persona pulsa «Marcar revisado». Así siempre se sabe quién se ha hecho cargo.»', 'Clic en «Marcar revisado» → aviso verde con nombre y hora.'),
+('22–30 s', '«Leer no es atender. Comenta REVISADO.»', 'Tú a cámara. Pastilla «Comenta REVISADO».')]),
+'SINCERO': ('SINCERO', 'Nuestros asistentes dicen que son una IA. A propósito.', 'Todos', 'Terraza', 'SINCERO', 'COMPROBAR ANTES DE GRABAR el dato legal: obligación de transparencia del Reglamento europeo de IA (art. 50). Si no cuadra, quita la frase de la ley.', [
+('0–3 s', '«Nuestros asistentes dicen que son una inteligencia artificial. Y lo hacemos a propósito.»', 'Tú a cámara.'),
+('3–12 s', '(voz en off) «Podríamos hacer que pareciera una persona. Pero en cuanto el cliente lo descubre, pierdes algo que cuesta mucho recuperar: su confianza.»', 'Chat: «¿Eres una persona?» → «Soy el asistente virtual de…».'),
+('12–22 s', '(voz en off) «Además, la normativa europea ya obliga a avisar de que hablas con una IA. Y lo que importa es que te resuelva, no quién te resuelve.»', 'Rótulo «TRANSPARENCIA».'),
+('22–30 s', '«Un asistente honesto vende más que uno que finge. Comenta SINCERO.»', 'Tú a cámara. Pastilla «Comenta SINCERO».')]),
+'EMPIEZA': ('EMPIEZA', 'No empieces por el chatbot de tu web', 'Todos', 'Madera', 'EMPIEZA', 'Es opinión tuya: dilo como consejo, sin cifras.', [
+('0–3 s', '«Si vas a meter IA en tu negocio, no empieces por el chatbot de tu web.»', 'Tú a cámara.'),
+('3–12 s', '(voz en off) «Tus clientes no te escriben en la web. Te escriben por WhatsApp, te llaman o te mandan un correo. Ahí es donde se te escapan.»', 'Iconos: web apagada; WhatsApp, teléfono y correo encendidos.'),
+('12–22 s', '(voz en off) «Empieza por el canal por el que más te escriben. Cuando eso funcione, lo demás viene solo.»', 'Flecha que va de WhatsApp al resto.'),
+('22–30 s', '«Primero donde están tus clientes, luego donde quieres que estén. Comenta EMPIEZA.»', 'Tú a cámara. Pastilla «Comenta EMPIEZA».')]),
+'PRECIO': ('PRECIO', '¿Cuánto cuesta un sistema así? Depende de tres cosas', 'Todos', 'Terraza', 'PRECIO', 'Sin precios concretos: solo de qué depende.', [
+('0–3 s', '«La pregunta que más me hacen: ¿cuánto cuesta esto? Depende de tres cosas.»', 'Tú a cámara. Rótulo «¿CUÁNTO CUESTA?».'),
+('3–10 s', '(voz en off) «Una: por cuántos sitios te escriben tus clientes. No es lo mismo solo WhatsApp que WhatsApp, llamadas y correo.»', 'Rótulo «1 · CANALES».'),
+('10–17 s', '(voz en off) «Dos: con qué tiene que conectarse. Tu agenda, tu programa de facturas, tu tienda online.»', 'Rótulo «2 · CONEXIONES».'),
+('17–24 s', '(voz en off) «Tres: cuánto tiene que hacer solo y cuánto tiene que avisar a una persona.»', 'Rótulo «3 · AUTONOMÍA».'),
+('24–31 s', '«Si alguien te da un precio sin preguntarte esto, desconfía. Comenta PRECIO.»', 'Tú a cámara. Pastilla «Comenta PRECIO».')]),
+'DERIVA': ('DERIVA', 'Cada paciente, con la psicóloga que le toca', 'Psicología', 'Madera', 'DERIVA', 'Sin nombre de la consulta ni datos de pacientes.', [
+('0–3 s', '«En una consulta con varias psicólogas, ¿quién decide con quién va cada paciente nuevo?»', 'Tú a cámara.'),
+('3–12 s', '(voz en off) «El asistente recoge lo básico: qué le pasa, si es online o presencial, qué horario le viene. Sin pedir detalles íntimos por chat.»', 'Chat con preguntas suaves (datos de ejemplo).'),
+('12–22 s', '(voz en off) «Con eso, el equipo deriva al paciente a la profesional que mejor encaja, y la cita sale en su agenda.»', 'Tarjeta del paciente → agenda de una psicóloga.'),
+('22–30 s', '«Empezar con la persona adecuada ya es parte de la terapia. Comenta DERIVA.»', 'Tú a cámara. Pastilla «Comenta DERIVA».')]),
+'EXPEDIENTE': ('EXPEDIENTE', 'Todo tu expediente, en un solo enlace', 'Despacho', 'Terraza', 'EXPEDIENTE', 'Confirmar antes de grabar cómo funcionan los enlaces de descarga del despacho. Sin datos reales.', [
+('0–3 s', '«"¿Me podéis mandar todos los documentos de mi caso?" Antes era una tarde entera.»', 'Tú a cámara.'),
+('3–12 s', '(voz en off) «Buscar cada archivo, adjuntarlos uno a uno, que el correo pese demasiado…»', 'Carpetas desordenadas y un correo rebotado.'),
+('12–22 s', '(voz en off) «Ahora el cliente recibe un enlace privado y se descarga todo su expediente de una vez.»', 'Enlace → archivo comprimido con documentos de ejemplo.'),
+('22–30 s', '«El cliente no debería tener que perseguir sus papeles. Comenta EXPEDIENTE.»', 'Tú a cámara. Pastilla «Comenta EXPEDIENTE».')]),
+'SENALES': ('SENALES', 'Tres señales de que tu negocio ya necesita automatizar', 'Todos', 'Madera', 'SEÑALES', '', [
+('0–3 s', '«Tres señales de que tu negocio ya necesita automatizar. Si tienes dos, es ya.»', 'Tú a cámara. Rótulo «3 SEÑALES».'),
+('3–10 s', '(voz en off) «Una: contestas mensajes por la noche o en tu día libre.»', 'Rótulo «1 · CONTESTAS FUERA DE HORA».'),
+('10–17 s', '(voz en off) «Dos: alguien de tu equipo pasa horas copiando datos de un sitio a otro.»', 'Rótulo «2 · COPIAR Y PEGAR».'),
+('17–24 s', '(voz en off) «Tres: te enteras tarde de que un cliente se ha ido.»', 'Rótulo «3 · TE ENTERAS TARDE».'),
+('24–31 s', '«¿Cuántas tienes? Comenta SEÑALES y te digo por cuál empezaría.»', 'Tú a cámara. Pastilla «Comenta SEÑALES».')]),
 }
 
 # Calendario (lunes a sábado): sin dos seguidos del mismo sector y alternando técnico / informativo.
 CAL = [
-('vie 1', 'DNI'), ('sáb 2', '01'), ('lun 4', 'DOS'), ('mar 5', 'N03'), ('mié 6', '02'), ('jue 7', 'N04'),
-('vie 8', 'CORREO'), ('sáb 9', '05'), ('lun 11', 'PUBLICAR'), ('mar 12', 'N06'), ('mié 13', '03'), ('jue 14', 'PERMISOS'),
-('vie 15', '09'), ('sáb 16', 'N11'), ('lun 18', 'VUELVE'), ('mar 19', '07'), ('mié 20', 'HOJA'), ('jue 21', '08'),
-('vie 22', 'NOTA'), ('sáb 23', 'SINIA'), ('lun 25', '11'), ('mar 26', 'UNA'), ('mié 27', '13'), ('jue 28', 'PAPEL'),
-('vie 29', '10'), ('sáb 30', '12'),
+('jue 24 dic', '12'), ('vie 25 dic', '09'), ('sáb 26 dic', '02'), ('lun 28 dic', '03'), ('mar 29 dic', '05'), ('mié 30 dic', '08'), ('jue 31 dic', '13'),
+('vie 1 ene', 'DNI'), ('sáb 2 ene', '01'), ('lun 4 ene', 'DOS'), ('mar 5 ene', 'N03'), ('mié 6 ene', 'SINCERO'), ('jue 7 ene', 'N04'),
+('vie 8 ene', 'CORREO'), ('sáb 9 ene', 'REVISADO'), ('lun 11 ene', 'PUBLICAR'), ('mar 12 ene', 'N06'), ('mié 13 ene', 'EXPEDIENTE'), ('jue 14 ene', 'PERMISOS'),
+('vie 15 ene', 'EMPIEZA'), ('sáb 16 ene', 'N11'), ('lun 18 ene', 'VUELVE'), ('mar 19 ene', '07'), ('mié 20 ene', 'HOJA'), ('jue 21 ene', 'SENALES'),
+('vie 22 ene', 'NOTA'), ('sáb 23 ene', 'SINIA'), ('lun 25 ene', '11'), ('mar 26 ene', 'UNA'), ('mié 27 ene', 'DERIVA'), ('jue 28 ene', '10'),
+('vie 29 ene', 'PAPEL'), ('sáb 30 ene', 'PRECIO'),
 ]
 R = []
 for i, (dia, k) in enumerate(CAL, 1):
