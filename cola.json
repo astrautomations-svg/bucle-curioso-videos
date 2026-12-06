@@ -1167,5 +1167,13 @@
     "historia": "historias/avion-fondo-mar.mp4",
     "caption": "¿Cómo se busca un avión en el fondo del mar, donde no llega la luz? No mirando, sino escuchando: con sonido.\n\nHoy se reanuda en el océano Índico la búsqueda del MH370, desaparecido en 2014. A miles de metros todo está a oscuras y la señal del GPS no atraviesa el agua, así que el trabajo lo hacen robots submarinos con forma de torpedo, de unos 6 metros, que bajan solos hasta 6.000 metros. Vuelan cerca del fondo y lanzan pitidos de sonido hacia los lados. El sonido rebota en el suelo y vuelve, como el eco en una montaña, y con cada eco el robot dibuja una línea del fondo: línea a línea sale un mapa. Un trozo de metal devuelve un eco muy fuerte y, detrás, deja una sombra acústica. Si algo parece hecho por el hombre, el robot vuelve, baja casi a tocarlo y lo fotografía con su cámara y sus luces.\n\nEnvíaselo a quien crea que el fondo del mar ya está todo explorado.\n\nFuentes: The Star y Malay Mail, 5-12-2026 (Ocean Infinity reanuda la búsqueda el 6-12, contrato de 12 meses); The New Daily, 23-3-2025 (vehículos de Kongsberg de unos 6,2 m, hasta unos 6.000 m, sonar de barrido lateral, de apertura sintética y multihaz, cámara y luces para confirmar); Kongsberg, «Search for flight MH370 continues» (2018). El robot, el barco, el mapa de sonar y la chapa del vídeo son recreaciones; el contador de profundidad es ilustrativo.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-06",
+    "hora": "19:00",
+    "video": "videos/luz-neurona.mp4",
+    "historia": "historias/luz-neurona.mp4",
+    "caption": "¿Cómo puede un destello de luz encender una neurona, si el cerebro vive a oscuras? Con una puerta que le prestó un alga.\n\nEsta semana se entrega el Nobel de Medicina 2026 a Georg Nagel, Peter Hegemann y Karl Deisseroth por la optogenética. Todo empezó con un alga de una sola célula que nada hacia la luz: en su superficie tiene una proteína, la canalrodopsina, que funciona como una puerta. Cuando le llega luz azul, se abre y entran partículas con carga eléctrica, justo lo que hace disparar a una neurona. Al copiar la receta de esa puerta en neuronas de ratón, cada destello azul llevado con una fibra óptica las hace disparar en milésimas de segundo. Así se enciende un circuito del cerebro con luz y se ve para qué sirve.\n\nEnvíaselo a quien piense que de las algas no se aprende nada.\n\nFuentes: Asamblea Nobel del Instituto Karolinska (premio de Fisiología o Medicina 2026, «canales iónicos activados por la luz y optogenética»), vía The ASCO Post y STAT; EFE, temas del día 6-12-2026. La neurona, el alga, la membrana y la proteína del vídeo son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
