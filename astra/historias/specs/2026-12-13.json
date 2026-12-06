@@ -1,0 +1,188 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-13",
+ "frames": [
+  {
+   "img": "banco/28.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Es domingo.\nTu negocio, cerrado.",
+     "y": 540,
+     "sub": "Pero en diciembre te escriben igual.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Lucía",
+     "texto": "Hola, ¿tenéis hueco esta semana?\nEs antes de Navidad",
+     "y": 870,
+     "hora": "11:20",
+     "w": 760,
+     "rot": -2.5
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Y nadie le contesta hasta el lunes",
+     "y": 1095,
+     "cx": 520,
+     "w": 820,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/13.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "canales/whatsapp",
+     "texto": "O contestas en tu día libre",
+     "y": 480,
+     "cx": 510,
+     "w": 780,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "O lo ves el lunes",
+     "y": 675,
+     "cx": 550,
+     "w": 640,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y ya ha reservado en otro sitio",
+     "y": 870,
+     "cx": 520,
+     "w": 820,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/63.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\natiende los domingos.",
+     "y": 530,
+     "sub": "Con tu agenda real, mientras descansas.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Lucía! El martes a las 17:00\nestá libre. ¿Te lo reservo?",
+     "y": 840,
+     "hora": "11:20",
+     "w": 760,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario-con-check",
+     "texto": "Deja la cita hecha",
+     "y": 1085,
+     "cx": 500,
+     "w": 680,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y el lunes lo ves todo apuntado",
+     "y": 1275,
+     "cx": 540,
+     "w": 800,
+     "rot": -1.6
+    }
+   ],
+   "osc": 1.0
+  },
+  {
+   "img": "banco/42.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "MIENTRAS TANTO",
+     "y": 283,
+     "x": 120,
+     "rot": 1.8
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/check-verde",
+     "texto": "Tú, con tu domingo libre",
+     "y": 480,
+     "cx": 500,
+     "w": 720,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario",
+     "texto": "Tu semana, llenándose sola",
+     "y": 675,
+     "cx": 550,
+     "w": 760,
+     "rot": 2.3
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/27.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE EL DOMINGO SEA DOMINGO",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "DESCANSO",
+     "y": 1460,
+     "antes": "¿Cuántos mensajes contestas\nen tu día libre?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    200,
+    850,
+    560,
+    1250
+   ],
+   "foco": 0.35
+  }
+ ]
+}

@@ -571,5 +571,18 @@
       "astra/historias/2026-12-12/03.jpg",
       "astra/historias/2026-12-12/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "domingo de diciembre: mensajes en tu día de descanso",
+    "frames": [
+      "astra/historias/2026-12-13/01.jpg",
+      "astra/historias/2026-12-13/02.jpg",
+      "astra/historias/2026-12-13/03.jpg",
+      "astra/historias/2026-12-13/04.jpg",
+      "astra/historias/2026-12-13/05.jpg"
+    ]
   }
 ]
