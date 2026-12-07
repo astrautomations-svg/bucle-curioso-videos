@@ -1,0 +1,156 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-14",
+ "frames": [
+  {
+   "img": "banco/31.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Tu cliente sale contento.",
+     "y": 530,
+     "sub": "Y se va sin dejarte una reseña.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/check-verde",
+     "texto": "Le ha encantado",
+     "y": 800,
+     "cx": 500,
+     "w": 600,
+     "rot": -2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Pero en Google no queda nada",
+     "y": 995,
+     "cx": 540,
+     "w": 800,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/33.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente",
+     "texto": "Quien no te conoce, mira las reseñas",
+     "y": 480,
+     "cx": 530,
+     "w": 880,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "Con tanto lío, no las pides",
+     "y": 675,
+     "cx": 540,
+     "w": 740,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y elige al que tiene más",
+     "y": 870,
+     "cx": 520,
+     "w": 720,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/60.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que pide\nla reseña por ti.",
+     "y": 530,
+     "sub": "Por WhatsApp, después de cada cita.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Gracias por venir, Marta! ¿Nos dejas\nuna reseña en Google? Te dejo el enlace.",
+     "y": 850,
+     "hora": "19:40",
+     "w": 800,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Lo envía solo, sin que te acuerdes",
+     "y": 1095,
+     "cx": 530,
+     "w": 840,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/check-verde",
+     "texto": "Tú solo lees las que llegan",
+     "y": 1285,
+     "cx": 520,
+     "w": 760,
+     "rot": -1.6
+    }
+   ],
+   "osc": 1.0
+  },
+  {
+   "img": "banco/18.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE TE ELIJAN ESTA NAVIDAD",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "RESEÑAS",
+     "y": 1400,
+     "antes": "¿Cuántos clientes contentos se van\nsin dejarte una reseña?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    330,
+    860,
+    580,
+    1140
+   ]
+  }
+ ]
+}

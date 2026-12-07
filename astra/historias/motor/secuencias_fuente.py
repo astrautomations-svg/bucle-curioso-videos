@@ -548,6 +548,22 @@ SC = [
    FI('tiempo/calendario', 'Tu semana, llenándose sola', 675, cx=550, w=760, rot=2.3), foco=0.5),
  gc(27, ET('QUE EL DOMINGO SEA DOMINGO', y=300, rot=-2),
    CTAC('DESCANSO', 1460, '¿Cuántos mensajes contestas\nen tu día libre?', rot=1.2), foco=0.35)]),
+('2026-12-14', 'Navidad: clientes contentos que se van sin dejar reseña en Google', [
+ g(31, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Tu cliente sale contento.', 530, 'Y se va sin dejarte una reseña.', rot=1.7),
+   FI('estados/check-verde', 'Le ha encantado', 800, cx=500, w=600, rot=-2.2),
+   FI('estados/x-roja', 'Pero en Google no queda nada', 995, cx=540, w=800, rot=2.1), foco=0.5),
+ g(33, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('personas/cliente', 'Quien no te conoce, mira las reseñas', 480, cx=530, w=880, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'Con tanto lío, no las pides', 675, cx=540, w=740, rot=2.4),
+   FI('personas/cliente-perdido', 'Y elige al que tiene más', 870, cx=520, w=720, rot=-1.5), foco=0.5),
+ g(60, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que pide\nla reseña por ti.', 530, 'Por WhatsApp, después de cada cita.', rot=1.8),
+   WA('Tu negocio', '¡Gracias por venir, Marta! ¿Nos dejas\nuna reseña en Google? Te dejo el enlace.', 850, '19:40', w=800, rot=-2.3),
+   FI('sistema/campana', 'Lo envía solo, sin que te acuerdes', 1095, cx=530, w=840, rot=2.1),
+   FI('estados/check-verde', 'Tú solo lees las que llegan', 1285, cx=520, w=760, rot=-1.6), osc=1.0),
+ gc(18, ET('QUE TE ELIJAN ESTA NAVIDAD', y=300, rot=-2),
+   CTAC('RESEÑAS', 1400, '¿Cuántos clientes contentos se van\nsin dejarte una reseña?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
