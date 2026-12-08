@@ -1199,5 +1199,13 @@
     "historia": "historias/tornado-diciembre.mp4",
     "caption": "¿Cómo puede nacer un tornado en pleno diciembre? No hace falta calor: basta con que arriba haga más frío que abajo.\n\nEl domingo, el sur de Estados Unidos recibió más de cien avisos de tornado en un solo día, un récord para diciembre. El truco está en el viento: arriba sopla mucho más fuerte que abajo, y entre los dos el aire empieza a rodar como un lápiz entre las manos. La corriente que sube dentro de la tormenta pone ese tubo de pie, y al estirarse se estrecha y gira cada vez más rápido, como una patinadora que encoge los brazos. Cuando toca el suelo, ya es un tornado.\n\nMándaselo a quien piense que los tornados solo salen en verano.\n\nFuentes: AP/PBS y CBS, 6-12-2026 (tornado en Siloam Springs, Arkansas, y tornados en Texas, Luisiana, Misisipi y Alabama); recuento de 129 avisos del 6-12 del archivo Iowa Environmental Mesonet, publicado por Ryan Hall (récord de diciembre, no oficial); NOAA NSSL, «Severe Weather 101» (no hay temperatura mínima: importa que arriba haga más frío; 318 mph medidas en Oklahoma en 1999); Penn State METEO 3 (cizalladura, giro horizontal y corriente ascendente). La tormenta, el tornado y los objetos del vídeo son recreaciones.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-08",
+    "hora": "09:00",
+    "video": "videos/roman-cien-veces.mp4",
+    "historia": "historias/roman-cien-veces.mp4",
+    "caption": "El nuevo telescopio de la NASA tiene el mismo espejo que el Hubble y ve cien veces más cielo. ¿Cómo?\n\nSus primeras fotos ya han salido: más de 300 millones de estrellas en una sola imagen, gracias a una cámara de 18 sensores.",
+    "tipo": "actualidad"
   }
 ]
