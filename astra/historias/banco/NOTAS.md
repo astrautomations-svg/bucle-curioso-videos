@@ -10,3 +10,9 @@
 ## 63 (05-12-2026) — setup de grabación, sin él
 - Mesa con portátil, pared de listones de madera y dos focos softbox (marca Pixetool visible en uno: se deja tal cual, sin mencionarla). Penumbra, ambiente «detrás de las cámaras / trabajando de noche».
 - Se puede usar en cualquier época. Encaja con textos tipo «así preparo el contenido», «mientras otros duermen, el sistema trabaja», constancia o behind the scenes. Hueco para texto arriba (techo) y abajo a la izquierda (mesa oscura).
+
+## 64 (08-12-2026) — centro comercial navideño desde arriba
+- Grupo «Navidad centro comercial» (con 54-60 y 62): como máximo una por secuencia, nunca en días seguidos con otra del grupo y solo hasta el 6 de enero.
+- Vista desde la barandilla del piso de arriba: varias plantas con guirnaldas de luces cálidas, pasarelas y la planta baja con puestos tapados y gente montando. Logos de tiendas al fondo: se dejan tal cual, sin mencionarlos.
+- Hueco para texto arriba (techo oscuro, casi un tercio de la foto); abajo la cortina de luces en primer plano tapa bastante, mejor no poner texto ahí.
+- Encaja con «diciembre, la época de más mensajes y pedidos», «fechas fuertes» o «mientras tú estás de compras, el sistema contesta».
