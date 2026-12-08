@@ -1,0 +1,187 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-15",
+ "frames": [
+  {
+   "img": "banco/52.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Te llaman para la\ncomida de empresa.",
+     "y": 540,
+     "sub": "Y tú, en diciembre, con la sala llena.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "fila",
+     "icono": "canales/llamada-perdida",
+     "texto": "Suena el teléfono. No llegas.",
+     "y": 840,
+     "cx": 520,
+     "w": 780,
+     "rot": -2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Una reserva de grupo, sin apuntar",
+     "y": 1035,
+     "cx": 550,
+     "w": 840,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/61.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "No deja mensaje",
+     "y": 480,
+     "cx": 500,
+     "w": 600,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Llama al siguiente de la lista",
+     "y": 675,
+     "cx": 550,
+     "w": 800,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario",
+     "texto": "Y esa fecha la cierra con otro",
+     "y": 870,
+     "cx": 520,
+     "w": 800,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/03.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que coge\ntus llamadas.",
+     "y": 530,
+     "sub": "Y contesta también por WhatsApp.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/atencion-con-auriculares",
+     "texto": "Atiende al momento, a cualquier hora",
+     "y": 840,
+     "cx": 530,
+     "w": 880,
+     "rot": -2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario-con-check",
+     "texto": "Apunta día, hora y cuántos son",
+     "y": 1035,
+     "cx": 520,
+     "w": 800,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y te avisa con la reserva hecha",
+     "y": 1230,
+     "cx": 540,
+     "w": 800,
+     "rot": -1.6
+    }
+   ]
+  },
+  {
+   "img": "banco/09.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "MIENTRAS TANTO",
+     "y": 283,
+     "x": 120,
+     "rot": 1.8
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/check-verde",
+     "texto": "Tú, en sala, sin soltar la bandeja",
+     "y": 480,
+     "cx": 530,
+     "w": 860,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/documento-con-check",
+     "texto": "Las reservas de grupo, en orden",
+     "y": 675,
+     "cx": 550,
+     "w": 800,
+     "rot": 2.3
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/39.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE NINGUNA MESA SE ESCAPE",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "LLAMADAS",
+     "y": 1400,
+     "antes": "¿Cuántas llamadas se te quedan\nsin coger en diciembre?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    220,
+    650,
+    460,
+    950
+   ],
+   "foco": 0.3
+  }
+ ]
+}

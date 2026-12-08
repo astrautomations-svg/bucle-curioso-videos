@@ -596,5 +596,18 @@
       "astra/historias/2026-12-14/03.jpg",
       "astra/historias/2026-12-14/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Navidad: reservas de comidas de empresa que llegan por teléfono",
+    "frames": [
+      "astra/historias/2026-12-15/01.jpg",
+      "astra/historias/2026-12-15/02.jpg",
+      "astra/historias/2026-12-15/03.jpg",
+      "astra/historias/2026-12-15/04.jpg",
+      "astra/historias/2026-12-15/05.jpg"
+    ]
   }
 ]
