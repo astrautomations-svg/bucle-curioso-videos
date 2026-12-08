@@ -1207,5 +1207,13 @@
     "historia": "historias/roman-cien-veces.mp4",
     "caption": "El nuevo telescopio de la NASA tiene el mismo espejo que el Hubble y ve cien veces más cielo. ¿Cómo?\n\nSus primeras fotos ya han salido: más de 300 millones de estrellas en una sola imagen, gracias a una cámara de 18 sensores.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-08",
+    "hora": "14:00",
+    "video": "videos/neutrino-hielo.mp4",
+    "historia": "historias/neutrino-hielo.mp4",
+    "caption": "¿Cómo se caza una partícula fantasma que atraviesa la Tierra entera sin chocar con nada? Con un kilómetro cúbico de hielo en el Polo Sur.\n\nSe llaman neutrinos y cada segundo te atraviesan miles de millones sin que lo notes. Casi nunca chocan con nada, pero de vez en cuando uno da de lleno en un átomo del hielo. El choque lanza una partícula que va más rápido de lo que va la luz dentro del hielo y deja un destello azul (la luz de Cherenkov). Por eso, entre 1.450 y 2.450 metros bajo la nieve de la Antártida, cuelgan 5.160 esferas de cristal en 86 cables: el detector IceCube. Allí abajo todo está a oscuras y el hielo es muy transparente, así que cada esfera ve el destello desde lejos, y según cuáles se encienden y en qué orden se sabe de dónde venía el neutrino. Así se ha seguido su rastro hasta galaxias lejanas, y por eso Francis Halzen recibe esta semana el Nobel de Física.\n\nEnvíaselo a quien crea que el hielo solo sirve para enfriar bebidas.\n\nFuentes: Fundación Nobel (Premio Nobel de Física 2026 a Francis Halzen, «por sus contribuciones decisivas al Observatorio de Neutrinos IceCube y el descubrimiento de neutrinos de alta energía de origen astrofísico»); IceCube, Universidad de Wisconsin-Madison (el detector: 5.160 módulos, 86 cables, de 1.450 a 2.450 m); Sky & Telescope (cómo se detectan); EFE, 8-12-2026. La Tierra, el átomo, el cono de luz, las esferas y la medalla del vídeo son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
