@@ -7222,5 +7222,162 @@
     "foco": 0.3
    }
   ]
+ },
+ {
+  "fecha": "2026-12-16",
+  "tema": "Navidad: el mensaje automático de «te contestamos en breve»",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/64.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Diciembre: te escriben\nmás que nunca.",
+      "y": 520,
+      "sub": "Y les salta «te contestamos en breve».",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Elena",
+      "texto": "Hola, ¿tenéis hueco el sábado\npor la mañana?",
+      "y": 820,
+      "hora": "12:10",
+      "w": 740,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Ese mensaje no le resuelve nada",
+      "y": 1040,
+      "cx": 520,
+      "w": 820,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.4
+   },
+   {
+    "img": "banco/46.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj-de-arena",
+      "texto": "Ella sigue sin saber si hay hueco",
+      "y": 480,
+      "cx": 520,
+      "w": 860,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "canales/whatsapp",
+      "texto": "Escribe a otro negocio",
+      "y": 675,
+      "cx": 550,
+      "w": 700,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y reserva con el que contesta",
+      "y": 870,
+      "cx": 520,
+      "w": 820,
+      "rot": -1.5
+     }
+    ],
+    "osc": 1.0
+   },
+   {
+    "img": "banco/41.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que\ncontesta de verdad.",
+      "y": 530,
+      "sub": "Con tu agenda real, al momento.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Elena! El sábado a las 10:30\nestá libre. ¿Te lo reservo?",
+      "y": 840,
+      "hora": "12:10",
+      "w": 760,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario-con-check",
+      "texto": "Deja la cita hecha",
+      "y": 1085,
+      "cx": 500,
+      "w": 680,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y tú te enteras con todo resuelto",
+      "y": 1275,
+      "cx": 540,
+      "w": 820,
+      "rot": -1.6
+     }
+    ]
+   },
+   {
+    "img": "banco/27.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE NADIE SE QUEDE ESPERANDO",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "CONTESTAR",
+      "y": 1460,
+      "antes": "¿Tu WhatsApp responde\no solo dice «en breve»?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     200,
+     850,
+     560,
+     1250
+    ],
+    "foco": 0.35
+   }
+  ]
  }
 ]

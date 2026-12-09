@@ -609,5 +609,17 @@
       "astra/historias/2026-12-15/04.jpg",
       "astra/historias/2026-12-15/05.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-16",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Navidad: el mensaje automático de «te contestamos en breve»",
+    "frames": [
+      "astra/historias/2026-12-16/01.jpg",
+      "astra/historias/2026-12-16/02.jpg",
+      "astra/historias/2026-12-16/03.jpg",
+      "astra/historias/2026-12-16/04.jpg"
+    ]
   }
 ]

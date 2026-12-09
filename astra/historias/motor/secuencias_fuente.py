@@ -583,6 +583,22 @@ SC = [
    FI('sistema/documento-con-check', 'Las reservas de grupo, en orden', 675, cx=550, w=800, rot=2.3), foco=0.5),
  gc(39, ET('QUE NINGUNA MESA SE ESCAPE', y=300, rot=-2),
    CTAC('LLAMADAS', 1400, '¿Cuántas llamadas se te quedan\nsin coger en diciembre?', rot=1.2), foco=0.3)]),
+('2026-12-16', 'Navidad: el mensaje automático de «te contestamos en breve»', [
+ g(64, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Diciembre: te escriben\nmás que nunca.', 520, 'Y les salta «te contestamos en breve».', rot=1.7),
+   WA('Elena', 'Hola, ¿tenéis hueco el sábado\npor la mañana?', 820, '12:10', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Ese mensaje no le resuelve nada', 1040, cx=520, w=820, rot=2.1), foco=0.4),
+ g(46, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('tiempo/reloj-de-arena', 'Ella sigue sin saber si hay hueco', 480, cx=520, w=860, rot=-2.1),
+   FI('canales/whatsapp', 'Escribe a otro negocio', 675, cx=550, w=700, rot=2.4),
+   FI('personas/cliente-perdido', 'Y reserva con el que contesta', 870, cx=520, w=820, rot=-1.5), osc=1.0),
+ g(41, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncontesta de verdad.', 530, 'Con tu agenda real, al momento.', rot=1.8),
+   WA('Tu negocio', '¡Hola Elena! El sábado a las 10:30\nestá libre. ¿Te lo reservo?', 840, '12:10', w=760, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Deja la cita hecha', 1085, cx=500, w=680, rot=2.1),
+   FI('sistema/campana', 'Y tú te enteras con todo resuelto', 1275, cx=540, w=820, rot=-1.6)),
+ gc(27, ET('QUE NADIE SE QUEDE ESPERANDO', y=300, rot=-2),
+   CTAC('CONTESTAR', 1460, '¿Tu WhatsApp responde\no solo dice «en breve»?', rot=1.2), foco=0.35)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
