@@ -621,5 +621,18 @@
       "astra/historias/2026-12-16/03.jpg",
       "astra/historias/2026-12-16/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "diciembre: mensajes que lees con prisa y se quedan en visto",
+    "frames": [
+      "astra/historias/2026-12-17/01.jpg",
+      "astra/historias/2026-12-17/02.jpg",
+      "astra/historias/2026-12-17/03.jpg",
+      "astra/historias/2026-12-17/04.jpg",
+      "astra/historias/2026-12-17/05.jpg"
+    ]
   }
 ]
