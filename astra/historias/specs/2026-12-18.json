@@ -1,0 +1,116 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-18",
+ "frames": [
+  {
+   "img": "banco/56.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Navidad: te preguntan\npor un bono regalo.",
+     "y": 540,
+     "sub": "Y tú lo ves horas después.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Andrea",
+     "texto": "Hola, ¿hacéis bonos regalo?\nEs para mi madre",
+     "y": 870,
+     "hora": "20:30",
+     "w": 740,
+     "rot": -2.5
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Cuando contestas, ya lo ha comprado",
+     "y": 1095,
+     "cx": 530,
+     "w": 880,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/03.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\nvende tus bonos.",
+     "y": 530,
+     "sub": "Contesta por WhatsApp, al momento.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Andrea! Sí, tenemos bonos regalo.\n¿Para qué servicio lo quieres?",
+     "y": 850,
+     "hora": "20:30",
+     "w": 800,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "negocio/ticket-factura",
+     "texto": "Le explica opciones y precios",
+     "y": 1095,
+     "cx": 520,
+     "w": 800,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y te avisa para tenerlo listo",
+     "y": 1285,
+     "cx": 540,
+     "w": 780,
+     "rot": -1.6
+    }
+   ]
+  },
+  {
+   "img": "banco/39.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE NINGÚN REGALO SE VAYA A OTRO",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "REGALO",
+     "y": 1400,
+     "antes": "¿Cuántos te preguntan por\nun bono regalo en diciembre?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    220,
+    650,
+    460,
+    950
+   ],
+   "foco": 0.3
+  }
+ ]
+}

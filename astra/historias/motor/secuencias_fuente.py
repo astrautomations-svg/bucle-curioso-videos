@@ -618,6 +618,18 @@ SC = [
    FI('sistema/documento-con-check', 'Cada conversación, contestada', 675, cx=550, w=800, rot=2.3), foco=0.5),
  gc(17, ET('QUE NINGÚN MENSAJE SE QUEDE EN VISTO', y=300, rot=-2),
    CTAC('VISTO', 1400, '¿Cuántos mensajes tienes\nahora mismo en visto?', rot=1.2))]),
+('2026-12-18', 'Navidad: los que preguntan por un bono regalo por WhatsApp', [
+ g(56, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Navidad: te preguntan\npor un bono regalo.', 540, 'Y tú lo ves horas después.', rot=1.7),
+   WA('Andrea', 'Hola, ¿hacéis bonos regalo?\nEs para mi madre', 870, '20:30', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Cuando contestas, ya lo ha comprado', 1095, cx=530, w=880, rot=2.1), foco=0.5),
+ g(3, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\nvende tus bonos.', 530, 'Contesta por WhatsApp, al momento.', rot=1.8),
+   WA('Tu negocio', '¡Hola Andrea! Sí, tenemos bonos regalo.\n¿Para qué servicio lo quieres?', 850, '20:30', w=800, rot=-2.3),
+   FI('negocio/ticket-factura', 'Le explica opciones y precios', 1095, cx=520, w=800, rot=2.1),
+   FI('sistema/campana', 'Y te avisa para tenerlo listo', 1285, cx=540, w=780, rot=-1.6)),
+ gc(39, ET('QUE NINGÚN REGALO SE VAYA A OTRO', y=300, rot=-2),
+   CTAC('REGALO', 1400, '¿Cuántos te preguntan por\nun bono regalo en diciembre?', rot=1.2), foco=0.3)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
