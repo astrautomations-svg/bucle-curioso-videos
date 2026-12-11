@@ -35,3 +35,7 @@ Archivos: scratchpad/reel*_final.mp4
 - Captura de un comentario real de Instagram.
 - Captura del WhatsApp del cliente (para reelDOS, pixelar el número).
 - Panel de Reclama: lo sacamos nosotros.
+
+## Capturas recibidas (11-12, 13:03)
+- Comentarios de Instagram (referencia de diseño; usuarios y fotos INVENTADOS, nada real): /mnt/user-data/attachments/a906aaeb-b6fe-583b-92b9-177d69f08f0d/eab08f4b-image.jpg
+- WhatsApp del cliente para reelDOS (Ebike Guadarrama IA, número PIXELADO): /mnt/user-data/attachments/a906aaeb-b6fe-583b-92b9-177d69f08f0d/3e99bfc0-image.jpg y 25593391-image.jpg
