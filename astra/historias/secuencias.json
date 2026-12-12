@@ -7684,5 +7684,192 @@
     "foco": 0.3
    }
   ]
+ },
+ {
+  "fecha": "2026-12-19",
+  "tema": "diciembre: citas que se olvidan con el lío de las fiestas",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/26.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Diciembre: te piden cita.\nY luego no aparecen.",
+      "y": 540,
+      "sub": "Con tanto lío, se les olvida.",
+      "rot": 1.7
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Ni avisan",
+      "y": 830,
+      "cx": 480,
+      "w": 520,
+      "rot": -2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj",
+      "texto": "Tú, esperando con el hueco libre",
+      "y": 1025,
+      "cx": 540,
+      "w": 840,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/25.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario",
+      "texto": "Esa hora ya no la recuperas",
+      "y": 480,
+      "cx": 510,
+      "w": 780,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "A otro le dijiste que estaba lleno",
+      "y": 675,
+      "cx": 550,
+      "w": 860,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj-de-arena",
+      "texto": "Y en diciembre, cada hueco cuenta",
+      "y": 870,
+      "cx": 520,
+      "w": 860,
+      "rot": -1.5
+     }
+    ],
+    "osc": 1.0
+   },
+   {
+    "img": "banco/53.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que\nrecuerda cada cita.",
+      "y": 530,
+      "sub": "Por WhatsApp, el día antes.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Paula! Te recuerdo tu cita\nmañana a las 11:00. ¿Te va bien?",
+      "y": 840,
+      "hora": "10:00",
+      "w": 760,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario-con-check",
+      "texto": "Si no puede, la cambia al momento",
+      "y": 1085,
+      "cx": 530,
+      "w": 840,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y tú sabes quién viene",
+      "y": 1275,
+      "cx": 520,
+      "w": 700,
+      "rot": -1.6
+     }
+    ]
+   },
+   {
+    "img": "banco/15.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "MIENTRAS TANTO",
+      "y": 283,
+      "x": 120,
+      "rot": 1.8
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/check-verde",
+      "texto": "Tú, sin perseguir a nadie",
+      "y": 480,
+      "cx": 510,
+      "w": 740,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/documento-con-check",
+      "texto": "Tu agenda, confirmada",
+      "y": 675,
+      "cx": 540,
+      "w": 700,
+      "rot": 2.3
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/18.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE NINGUNA CITA SE OLVIDE",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "CITAS",
+      "y": 1400,
+      "antes": "¿Cuántas citas se te quedan\nvacías porque se olvidan?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     330,
+     860,
+     580,
+     1140
+    ]
+   }
+  ]
  }
 ]
