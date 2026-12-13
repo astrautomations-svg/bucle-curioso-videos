@@ -39,3 +39,8 @@ Archivos: scratchpad/reel*_final.mp4
 ## Capturas recibidas (11-12, 13:03)
 - Comentarios de Instagram (referencia de diseño; usuarios y fotos INVENTADOS, nada real): /mnt/user-data/attachments/a906aaeb-b6fe-583b-92b9-177d69f08f0d/eab08f4b-image.jpg
 - WhatsApp del cliente para reelDOS (Ebike Guadarrama IA, número PIXELADO): /mnt/user-data/attachments/a906aaeb-b6fe-583b-92b9-177d69f08f0d/3e99bfc0-image.jpg y 25593391-image.jpg
+
+## Estado 13-12 (v2 en scratchpad/reel*_v2.mp4)
+- Aprobados (17): 01_tres_tandas, 03_word_zip, 09_sistema_se_equivoco, 13_quien_lleva_mi_caso, DNI, DOS, REVISADO, CORREO, N03_roscon, EMPIEZA, LIMITE, REGLAS, NOTA, UNA, SENALES, REGLA, MANANA.
+- Pendiente de revisar: DERIVA.
+- Todos grabados en madera. Próximo de terraza según el calendario de guiones de enero: 12 (24-12), 02 (26-12), 08 (30-12)…
