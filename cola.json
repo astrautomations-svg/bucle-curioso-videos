@@ -1311,5 +1311,13 @@
     "historia": "historias/estrellas-fugaces-colores.mp4",
     "caption": "¿Por qué algunas estrellas fugaces son de colores? Cada metal de la piedra que se quema brilla con el suyo.\n\nSodio amarillo, níquel verde, magnesio azul, calcio violeta y el aire en rojo: esta noche, con las Gemínidas, puedes buscarlos en el cielo.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "14:00",
+    "video": "videos/comida-de-aire.mp4",
+    "historia": "historias/comida-de-aire.mp4",
+    "caption": "¿Cómo se puede hacer comida con aire? Unas bacterias comen hidrógeno y dióxido de carbono y se convierten en un polvo con un 80 % de proteína.\n\nLa empresa finlandesa Solar Foods ya tiene el visto bueno de la seguridad alimentaria europea y espera venderla en Europa en 2027.",
+    "tipo": "actualidad"
   }
 ]
