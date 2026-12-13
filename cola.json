@@ -1319,5 +1319,13 @@
     "historia": "historias/comida-de-aire.mp4",
     "caption": "¿Cómo se puede hacer comida con aire? Unas bacterias comen hidrógeno y dióxido de carbono y se convierten en un polvo con un 80 % de proteína.\n\nLa empresa finlandesa Solar Foods ya tiene el visto bueno de la seguridad alimentaria europea y espera venderla en Europa en 2027.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-13",
+    "hora": "19:00",
+    "video": "videos/ventanas-onda-expansiva.mp4",
+    "historia": "historias/ventanas-onda-expansiva.mp4",
+    "caption": "¿Por qué una explosión puede romper las ventanas de todo un pueblo? En Serbia, la explosión de una fábrica de explosivos ha dejado 13 muertos y casi 1.800 heridos, la mayoría por cristales rotos.\n\nAl estallar, el explosivo se convierte de golpe en gas muy caliente que empuja el aire hacia fuera. Ese aire apretado forma una pared invisible, la onda expansiva, que corre a la velocidad del sonido o más: más de 1.200 km/h. Cuanto más lejos llega, más débil es, pero a un cristal le basta muy poco: un empujón de una centésima de la presión del aire. En una ventana de un metro cuadrado, eso es como si cien kilos la golpearan de repente. El cristal no se dobla: estalla en trozos afilados que salen disparados hacia dentro de la casa. Por eso, lejos de una explosión, lo que más heridos causa no es el fuego, sino las ventanas.\n\nAllí hubo diez explosiones en un cuarto de hora: si oyes una gran explosión, apártate de las ventanas, porque puede haber más.\n\nFuentes: La Región, 13-12-2026 (fábrica Prva Iskra de Barič, Serbia: 13 muertos y cerca de 1.800 heridos, la mayoría por cortes y contusiones por cristales y escombros; diez detonaciones en 15 minutos; la causa se investiga y no está confirmada); CBS News, 12-12-2026; NOAA, umbrales de sobrepresión de ALOHA/CAMEO (unos 0,15 psi, cerca de 1 kPa, rompen un cristal típico; la presión del aire es de unos 101 kPa); 1 kPa en 1 m² son 1.000 newtons, el peso de unos 100 kg (cálculo propio). La ventana, el pueblo y la onda del vídeo son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
