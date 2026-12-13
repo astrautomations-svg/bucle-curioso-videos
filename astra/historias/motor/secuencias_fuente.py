@@ -649,6 +649,22 @@ SC = [
    FI('sistema/documento-con-check', 'Tu agenda, confirmada', 675, cx=540, w=700, rot=2.3), foco=0.5),
  gc(18, ET('QUE NINGUNA CITA SE OLVIDE', y=300, rot=-2),
    CTAC('CITAS', 1400, '¿Cuántas citas se te quedan\nvacías porque se olvidan?', rot=1.2))]),
+('2026-12-20', 'Navidad: los que preguntan qué días abres en fiestas', [
+ g(46, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Diciembre:\n«¿abrís el 24?»', 540, 'Y la misma pregunta, una y otra vez.', rot=1.7),
+   WA('Sara', 'Hola, ¿abrís el 24 por la mañana?\n¿Y el 31?', 870, '22:15', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Y tú lo ves al día siguiente', 1095, cx=520, w=800, rot=2.1), osc=1.0),
+ g(33, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/whatsapp', 'Contestas lo mismo cada vez', 480, cx=510, w=780, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'O tardas y no te espera', 675, cx=550, w=720, rot=2.4),
+   FI('personas/cliente-perdido', 'Y va al que le contesta antes', 870, cx=520, w=820, rot=-1.5), foco=0.5),
+ g(41, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que se\nsabe tu horario.', 530, 'El de fiestas también.', rot=1.8),
+   WA('Tu negocio', '¡Hola Sara! El 24 abrimos\nde 9:00 a 14:00. ¿Te reservo hora?', 850, '22:15', w=800, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Si quiere cita, la deja hecha', 1095, cx=520, w=800, rot=2.1),
+   FI('sistema/campana', 'Y tú no repites el horario más', 1285, cx=540, w=800, rot=-1.6)),
+ gc(39, ET('QUE NADIE SE QUEDE CON LA DUDA', y=300, rot=-2),
+   CTAC('FIESTAS', 1400, '¿Cuántas veces te preguntan\nqué días abres en Navidad?', rot=1.2), foco=0.3)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
