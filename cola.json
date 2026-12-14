@@ -1351,5 +1351,13 @@
     "historia": "historias/cuenta-ia.mp4",
     "caption": "Nadie edita estos vídeos: los hace una IA sola, de la idea a la publicación, tres veces al día.\n\nSi quieres montar el tuyo, el sistema está en el enlace del perfil.",
     "tipo": "venta"
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "19:00",
+    "video": "videos/alcoholimetro.mp4",
+    "historia": "historias/alcoholimetro.mp4",
+    "caption": "¿Cómo sabe un alcoholímetro cuánto has bebido solo con soplar? Convierte en electricidad el alcohol que tu sangre deja en el aire de los pulmones.\n\nEl alcohol pasa del estómago a la sangre, y en los pulmones parte se evapora dentro de los alvéolos: por eso el aliento lleva alcohol, unas dos mil veces menos que la sangre pero siempre en la misma proporción, y por eso te piden soplar largo. Dentro del aparato, una pila con dos placas convierte ese alcohol en ácido acético, lo mismo que el vinagre, y suelta electrones: cuanto más alcohol, más corriente. Esta semana, Tráfico hará más de 30.000 pruebas al día.\n\nEnvíaselo a quien conduce estas fiestas.\n\nFuentes: DGT vía EFE, 14-12-2026 (más de 30.000 controles diarios del 14 al 20 de diciembre); ChemistryViews, «How Does a Breath Analyzer Test for Alcohol Work?» (proporción aliento-sangre 1:2.100); McGill Office for Science and Society (pila de combustible: el etanol se oxida a ácido acético y la corriente es proporcional al alcohol); Reglamento General de Circulación, art. 20 (0,25 mg/l en aire espirado para la mayoría de conductores).",
+    "tipo": "actualidad"
   }
 ]
