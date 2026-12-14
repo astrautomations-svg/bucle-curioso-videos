@@ -1335,5 +1335,13 @@
     "historia": "historias/alzheimer-borra-lo-reciente.mp4",
     "caption": "¿Por qué el alzhéimer borra primero lo que hiciste ayer, y no tu infancia? Pasqual Maragall, que murió ayer a los 85 años, convivió con esta enfermedad casi veinte años.\n\nCada recuerdo nuevo entra por una puerta pequeña del cerebro: el hipocampo. Allí se guarda primero, como un borrador, y con los meses y los años se copia a la corteza, la capa arrugada de fuera. El alzhéimer empieza justo en esa puerta: unas proteínas (beta-amiloide) se pegan entre las neuronas formando placas, y otras (tau) se enredan dentro formando ovillos. Las neuronas mueren y el hipocampo encoge, así que lo nuevo ya no se guarda. Los recuerdos de la infancia llevan décadas copiados fuera, y por eso aguantan más, hasta que el daño llega también a la corteza. Estos cambios pueden empezar veinte años o más antes de que se note nada.\n\nCompártelo con quien cuida de alguien que ya no recuerda lo de ayer.\n\nFuentes: Infobae, 13-12-2026 (muerte de Pasqual Maragall a los 85 años, comunicado de la Fundación Pasqual Maragall y la Fundación Catalunya Europa; anunció su alzhéimer en 2007); Alzheimer's Association, «Inside the brain» (placas de beta-amiloide entre las neuronas, ovillos de tau dentro, el cerebro encoge, cambios hasta 20 años o más antes del diagnóstico); Alzheimer Society of Canada, «How Alzheimer's disease changes the brain» (el sistema límbico se afecta pronto; primero se pierden los recuerdos recientes); de Leon et al. vía Psychiatric News (la corteza entorrinal, a la entrada del hipocampo, es la primera zona dañada). El cerebro, las neuronas y la taza del vídeo son recreaciones.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-14",
+    "hora": "14:00",
+    "video": "videos/caida-meta.mp4",
+    "historia": "historias/caida-meta.mp4",
+    "caption": "¿Cómo puede caerse WhatsApp en todo el mundo a la vez? Instagram, Facebook y WhatsApp viven en los mismos edificios.\n\nEsta madrugada las tres dejaron de funcionar durante horas en muchos países, y Meta aún no ha explicado por qué. En 2021 pasó algo parecido: una sola orden de mantenimiento desconectó la red privada que une sus centros de datos, y sus servidores se borraron solos del mapa de internet. Los ordenadores seguían encendidos, pero nadie sabía cómo llegar hasta ellos.\n\nFuentes: Euronews y Moncloa.com, 14-12-2026 (caída desde la madrugada, más de 30.000 avisos en Downdetector; Meta pidió disculpas y dio el fallo por resuelto sin explicar la causa); Meta Engineering, «More details about the Oct. 4 outage» (5-10-2021). El móvil, el centro de datos y el mapa del vídeo son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
