@@ -1343,5 +1343,13 @@
     "historia": "historias/caida-meta.mp4",
     "caption": "¿Cómo puede caerse WhatsApp en todo el mundo a la vez? Instagram, Facebook y WhatsApp viven en los mismos edificios.\n\nEsta madrugada las tres dejaron de funcionar durante horas en muchos países, y Meta aún no ha explicado por qué. En 2021 pasó algo parecido: una sola orden de mantenimiento desconectó la red privada que une sus centros de datos, y sus servidores se borraron solos del mapa de internet. Los ordenadores seguían encendidos, pero nadie sabía cómo llegar hasta ellos.\n\nFuentes: Euronews y Moncloa.com, 14-12-2026 (caída desde la madrugada, más de 30.000 avisos en Downdetector; Meta pidió disculpas y dio el fallo por resuelto sin explicar la causa); Meta Engineering, «More details about the Oct. 4 outage» (5-10-2021). El móvil, el centro de datos y el mapa del vídeo son recreaciones.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "09:00",
+    "video": "videos/cuenta-ia.mp4",
+    "historia": "historias/cuenta-ia.mp4",
+    "caption": "Nadie edita estos vídeos: los hace una IA sola, de la idea a la publicación, tres veces al día.\n\nSi quieres montar el tuyo, el sistema está en el enlace del perfil.",
+    "tipo": "venta"
   }
 ]
