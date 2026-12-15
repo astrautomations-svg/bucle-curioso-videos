@@ -1359,5 +1359,13 @@
     "historia": "historias/alcoholimetro.mp4",
     "caption": "¿Cómo sabe un alcoholímetro cuánto has bebido solo con soplar? Convierte en electricidad el alcohol que tu sangre deja en el aire de los pulmones.\n\nEl alcohol pasa del estómago a la sangre, y en los pulmones parte se evapora dentro de los alvéolos: por eso el aliento lleva alcohol, unas dos mil veces menos que la sangre pero siempre en la misma proporción, y por eso te piden soplar largo. Dentro del aparato, una pila con dos placas convierte ese alcohol en ácido acético, lo mismo que el vinagre, y suelta electrones: cuanto más alcohol, más corriente. Esta semana, Tráfico hará más de 30.000 pruebas al día.\n\nEnvíaselo a quien conduce estas fiestas.\n\nFuentes: DGT vía EFE, 14-12-2026 (más de 30.000 controles diarios del 14 al 20 de diciembre); ChemistryViews, «How Does a Breath Analyzer Test for Alcohol Work?» (proporción aliento-sangre 1:2.100); McGill Office for Science and Society (pila de combustible: el etanol se oxida a ácido acético y la corriente es proporcional al alcohol); Reglamento General de Circulación, art. 20 (0,25 mg/l en aire espirado para la mayoría de conductores).",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-15",
+    "hora": "14:00",
+    "video": "videos/inflacion-compra.mp4",
+    "historia": "historias/inflacion-compra.mp4",
+    "caption": "¿Por qué baja la inflación y tu compra no? Porque la inflación no es el precio: es la velocidad a la que sube.\n\nHoy se ha sabido que en noviembre pasó del 4,9 al 4 %. Es como un coche que frena de 49 a 40: va más lento, pero sigue avanzando. Lo que hace un año costaba 100 euros cuesta, de media, 104. En noviembre la gasolina tiró de los precios hacia abajo (un 0,6 % menos que en octubre), pero los alimentos siguen un 2,1 % más caros que hace un año.\n\nEnvíaselo a quien hace la compra en tu casa.\n\nFuentes: INE, IPC definitivo de noviembre de 2026, publicado hoy (vía El Independiente y El Español, 15-12-2026); INE, Metodología del IPC base 2025 (unos 200.000 precios al mes en 177 municipios; cada producto pesa según lo que gastan los hogares). El carro, las monedas y las etiquetas son recreaciones.",
+    "tipo": "actualidad"
   }
 ]
