@@ -684,6 +684,22 @@ SC = [
    FI('sistema/documento-con-check', 'Cada cliente nuevo, con seguimiento', 675, cx=550, w=880, rot=2.3), foco=0.5),
  gc(27, ET('QUE EL DE DICIEMBRE VUELVA EN ENERO', y=300, rot=-2),
    CTAC('VOLVER', 1460, '¿Cuántos clientes nuevos de\ndiciembre volverán en enero?', rot=1.2), foco=0.35)]),
+('2026-12-22', 'Navidad: los que piden hueco a última hora y tú ya estás lleno', [
+ g(30, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Te piden hueco\nantes de Nochebuena.', 540, 'Y tú ya lo tienes todo lleno.', rot=1.7),
+   WA('Silvia', 'Hola, ¿te queda algo\nantes del 24?', 870, '19:30', w=740, rot=-2.5),
+   FI('estados/x-roja', '«Lo siento, estoy completo»', 1095, cx=520, w=760, rot=2.1), foco=0.45),
+ g(13, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/mensaje-entrante', 'Le dices que no, y ahí se acaba', 480, cx=520, w=840, rot=-2.1),
+   FI('tiempo/calendario', 'No le ofreces otro día', 675, cx=540, w=700, rot=2.4),
+   FI('personas/cliente-perdido', 'Y después de fiestas, va a otro', 870, cx=520, w=820, rot=-1.5), foco=0.5),
+ g(38, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que no\ndice solo «no».', 530, 'Ofrece el siguiente hueco, al momento.', rot=1.8),
+   WA('Tu negocio', '¡Hola Silvia! Antes del 24 está completo.\nEl lunes 28 a las 17:00, libre. ¿Te va?', 850, '19:30', w=820, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Si le va bien, deja la cita hecha', 1095, cx=520, w=840, rot=2.1),
+   FI('sistema/campana', 'Y tú no sueltas lo que haces', 1285, cx=540, w=780, rot=-1.6), foco=0.4),
+ gc(17, ET('QUE UN «NO» ACABE EN CITA', y=300, rot=-2),
+   CTAC('AGENDA', 1400, '¿A cuántos les dices que no\nestos días sin darles otra fecha?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

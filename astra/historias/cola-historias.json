@@ -683,5 +683,17 @@
       "astra/historias/2026-12-21/04.jpg",
       "astra/historias/2026-12-21/05.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-22",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Navidad: los que piden hueco a última hora y tú ya estás lleno",
+    "frames": [
+      "astra/historias/2026-12-22/01.jpg",
+      "astra/historias/2026-12-22/02.jpg",
+      "astra/historias/2026-12-22/03.jpg",
+      "astra/historias/2026-12-22/04.jpg"
+    ]
   }
 ]
