@@ -695,5 +695,19 @@
       "astra/historias/2026-12-22/03.jpg",
       "astra/historias/2026-12-22/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-23",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Nochebuena: el móvil del negocio en la mesa, sin desconectar",
+    "frames": [
+      "astra/historias/2026-12-23/01.jpg",
+      "astra/historias/2026-12-23/02.jpg",
+      "astra/historias/2026-12-23/03.jpg",
+      "astra/historias/2026-12-23/04.jpg",
+      "astra/historias/2026-12-23/05.jpg",
+      "astra/historias/2026-12-23/06.jpg"
+    ]
   }
 ]
