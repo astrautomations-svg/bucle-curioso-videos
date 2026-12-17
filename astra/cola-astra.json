@@ -416,29 +416,11 @@
   },
   {
     "fecha": "2026-12-19",
-    "hora": "11:30",
-    "estado": "aprobado",
-    "video": "astra/reel-tres-preguntas.mp4",
-    "portada": "astra/portada-tres-preguntas.jpg",
-    "caption": "Si alguien te pide la contraseña de tu negocio por WhatsApp para montarte un bot: huye 🔑\n\nAntes de que te monten nada, hazle 3 preguntas:\n\n1. ¿Dónde guardas mis claves? Deben ir cifradas y nunca dentro del flujo.\n2. ¿Dónde están mis datos? En servidores en Europa, y cada persona ve solo lo suyo.\n3. ¿Puedo coger yo la conversación? Tienes que poder tomar el control en cualquier momento.\n\nSi a alguna te dice que no, ese bot no es seguro. Que funcione no significa que sea seguro.\n\n👉 Comenta SEGURO y te paso las preguntas por escrito.\n\n#automatizacion #inteligenciaartificial #pymes #n8n #negocios",
-    "musica": "Locked In Freestyle"
-  },
-  {
-    "fecha": "2026-12-19",
     "hora": "19:30",
     "estado": "aprobado",
     "video": "astra/reel-onda-cero-ia-no-te-conoce.mp4",
     "portada": "astra/portada-onda-cero-ia-no-te-conoce.jpg",
     "caption": "En Onda Cero me preguntaron cómo consigue una IA parecer que te conoce. La respuesta corta: no te conoce 🎙️\n\nNo se acuerda de ti. Cada vez que te contesta vuelve a leer sus instrucciones y lo que sabe de ti, y por eso parece que tiene memoria.\n\nGracias a @lovinyouradio, @ondacero y @silviasanzpsicologa por invitarme 🙌\n\n🎙️ Con @josealvarez.business\n\n👉 Comenta IA y te cuento cómo se aplica a tu negocio.\n\n#inteligenciaartificial #ondacero #chatbots #automatizacion #ia"
-  },
-  {
-    "fecha": "2026-12-21",
-    "hora": "11:30",
-    "estado": "aprobado",
-    "video": "astra/reel-yo-contesto-todos.mp4",
-    "portada": "astra/portada-yo-contesto-todos.jpg",
-    "caption": "«No, José, es que yo contesto todos los mensajes.» Me lo dicen en casi todas las primeras reuniones. Vamos a comprobarlo 🔍\n\nAbrimos el WhatsApp de la academia: un padre pregunta precios y horarios el martes a las 21:30. Contestado el miércoles a mediodía. Para entonces ya había escrito a otras dos academias.\n\nSegún Foundever, el 66 % de la gente deja de comprar tras una atención lenta. No es que no contestes. Es que contestas tarde. Y tarde hoy es no contestar.\n\nLa solución: un sistema que responde al momento con tus horarios, tus precios y tu tono, y te pasa a una persona cuando hace falta.\n\n👉 Comenta ALUMNOS y te digo cómo sería en tu negocio.\n\n#academias #formacion #whatsappbusiness #automatizacion #inteligenciaartificial",
-    "musica": "NEMZZZ x Airplane Mode"
   },
   {
     "fecha": "2026-12-21",
@@ -465,5 +447,23 @@
     "portada": "astra/portada-control.jpg",
     "caption": "«Si pongo una IA en mi WhatsApp, dejo de controlar lo que dice, ¿no?» Mira esto 👇\n\n• Ves todas las conversaciones en directo, en una sola bandeja.\n• Pulsas «tomar el control» y la IA se calla en esa conversación. Escribes tú y, cuando terminas, se la devuelves.\n• Las conversaciones sensibles se marcan y ahí la IA no entra.\n• Todo queda guardado, palabra por palabra.\n\n¿Sabrías decirme ahora mismo qué le contestó tu empleado a un cliente ayer a las 8 de la tarde? Con esto, sí.\n\nAsí que no: no pierdes el control. Lo tienes por primera vez.\n\n👉 Comenta CONTROL y te enseñamos cómo funcionaría en tu negocio.\n\n#automatizacion #inteligenciaartificial #pymes #whatsappbusiness #negocios",
     "musica": "Future Solo"
+  },
+  {
+    "fecha": "2026-12-24",
+    "hora": "11:30",
+    "estado": "aprobado",
+    "video": "astra/reel-tres-preguntas.mp4",
+    "portada": "astra/portada-tres-preguntas.jpg",
+    "caption": "Si alguien te pide la contraseña de tu negocio por WhatsApp para montarte un bot: huye 🔑\n\nAntes de que te monten nada, hazle 3 preguntas:\n\n1. ¿Dónde guardas mis claves? Deben ir cifradas y nunca dentro del flujo.\n2. ¿Dónde están mis datos? En servidores en Europa, y cada persona ve solo lo suyo.\n3. ¿Puedo coger yo la conversación? Tienes que poder tomar el control en cualquier momento.\n\nSi a alguna te dice que no, ese bot no es seguro. Que funcione no significa que sea seguro.\n\n👉 Comenta SEGURO y te paso las preguntas por escrito.\n\n#automatizacion #inteligenciaartificial #pymes #n8n #negocios",
+    "musica": "Locked In Freestyle"
+  },
+  {
+    "fecha": "2026-12-26",
+    "hora": "11:30",
+    "estado": "aprobado",
+    "video": "astra/reel-yo-contesto-todos.mp4",
+    "portada": "astra/portada-yo-contesto-todos.jpg",
+    "caption": "«No, José, es que yo contesto todos los mensajes.» Me lo dicen en casi todas las primeras reuniones. Vamos a comprobarlo 🔍\n\nAbrimos el WhatsApp de la academia: un padre pregunta precios y horarios el martes a las 21:30. Contestado el miércoles a mediodía. Para entonces ya había escrito a otras dos academias.\n\nSegún Foundever, el 66 % de la gente deja de comprar tras una atención lenta. No es que no contestes. Es que contestas tarde. Y tarde hoy es no contestar.\n\nLa solución: un sistema que responde al momento con tus horarios, tus precios y tu tono, y te pasa a una persona cuando hace falta.\n\n👉 Comenta ALUMNOS y te digo cómo sería en tu negocio.\n\n#academias #formacion #whatsappbusiness #automatizacion #inteligenciaartificial",
+    "musica": "NEMZZZ x Airplane Mode"
   }
 ]
