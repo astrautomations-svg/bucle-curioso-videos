@@ -709,5 +709,16 @@
       "astra/historias/2026-12-23/05.jpg",
       "astra/historias/2026-12-23/06.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Nochebuena: llamadas que entran con el local ya cerrado",
+    "frames": [
+      "astra/historias/2026-12-24/01.jpg",
+      "astra/historias/2026-12-24/02.jpg",
+      "astra/historias/2026-12-24/03.jpg"
+    ]
   }
 ]

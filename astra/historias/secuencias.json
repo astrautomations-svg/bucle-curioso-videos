@@ -8602,5 +8602,131 @@
     "foco": 0.3
    }
   ]
+ },
+ {
+  "fecha": "2026-12-24",
+  "tema": "Nochebuena: llamadas que entran con el local ya cerrado",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/52.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Hoy cierras antes.\nEl teléfono no.",
+      "y": 520,
+      "sub": "Y en el local ya no queda nadie.",
+      "rot": 1.7
+     },
+     {
+      "tipo": "fila",
+      "icono": "canales/llamada-perdida",
+      "texto": "Llaman para pedir cita",
+      "y": 825,
+      "cx": 500,
+      "w": 680,
+      "rot": -2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/luna",
+      "texto": "Nadie lo coge hasta después de fiestas",
+      "y": 1045,
+      "cx": 540,
+      "w": 900,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y llaman al siguiente de la lista",
+      "y": 1272,
+      "cx": 520,
+      "w": 820,
+      "rot": -1.5
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/43.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que coge\nel teléfono por ti.",
+      "y": 530,
+      "sub": "También con la persiana bajada.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/atencion-con-auriculares",
+      "texto": "Atiende la llamada y busca hueco",
+      "y": 868,
+      "cx": 530,
+      "w": 840,
+      "rot": -2.1
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Raquel! Tu cita queda para\nel lunes 28 a las 12:00.",
+      "y": 1085,
+      "hora": "18:20",
+      "w": 760,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y tú lo ves todo apuntado al volver",
+      "y": 1300,
+      "cx": 530,
+      "w": 860,
+      "rot": -1.6
+     }
+    ],
+    "osc": 0.86
+   },
+   {
+    "img": "banco/18.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE CERRAR NO SEA PERDER CITAS",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "TELÉFONO",
+      "y": 1400,
+      "antes": "¿Quién coge tus llamadas\ncuando el local está cerrado?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     330,
+     860,
+     580,
+     1140
+    ]
+   }
+  ]
  }
 ]

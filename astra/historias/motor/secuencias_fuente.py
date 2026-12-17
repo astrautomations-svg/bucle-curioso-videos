@@ -723,6 +723,19 @@ SC = [
    FI('tiempo/calendario', 'Y tu agenda, llenándose sola', 675, cx=550, w=780, rot=2.3), foco=0.5),
  gc(39, ET('QUE EN LA MESA ESTÉS TÚ', y=300, rot=-2),
    CTAC('DESCONECTAR', 1400, '¿Cuántos mensajes de clientes\ncontestas en plenas fiestas?', rot=1.2), foco=0.3)]),
+('2026-12-24', 'Nochebuena: llamadas que entran con el local ya cerrado', [
+ g(52, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Hoy cierras antes.\nEl teléfono no.', 520, 'Y en el local ya no queda nadie.', rot=1.7),
+   FI('canales/llamada-perdida', 'Llaman para pedir cita', 825, cx=500, w=680, rot=-2.2),
+   FI('tiempo/luna', 'Nadie lo coge hasta después de fiestas', 1045, cx=540, w=900, rot=2.1),
+   FI('personas/cliente-perdido', 'Y llaman al siguiente de la lista', 1272, cx=520, w=820, rot=-1.5), foco=0.5),
+ g(43, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que coge\nel teléfono por ti.', 530, 'También con la persiana bajada.', rot=1.8),
+   FI('personas/atencion-con-auriculares', 'Atiende la llamada y busca hueco', 868, cx=530, w=840, rot=-2.1),
+   WA('Tu negocio', '¡Hola Raquel! Tu cita queda para\nel lunes 28 a las 12:00.', 1085, '18:20', w=760, rot=2.2),
+   FI('sistema/campana', 'Y tú lo ves todo apuntado al volver', 1300, cx=530, w=860, rot=-1.6), osc=0.86),
+ gc(18, ET('QUE CERRAR NO SEA PERDER CITAS', y=300, rot=-2),
+   CTAC('TELÉFONO', 1400, '¿Quién coge tus llamadas\ncuando el local está cerrado?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
