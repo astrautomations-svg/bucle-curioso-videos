@@ -1,0 +1,157 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-25",
+ "frames": [
+  {
+   "img": "banco/57.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Hoy es Navidad.\nTu negocio, cerrado.",
+     "y": 540,
+     "sub": "Tu WhatsApp, no.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Elena",
+     "texto": "Hola, ¿cuándo volvéis a abrir?\nQuiero pedir cita",
+     "y": 870,
+     "hora": "12:40",
+     "w": 740,
+     "rot": -2.5
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Nadie le contesta hasta mañana",
+     "y": 1095,
+     "cx": 520,
+     "w": 820,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/20.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "canales/mensaje-entrante",
+     "texto": "Mañana vuelves con todo pendiente",
+     "y": 480,
+     "cx": 530,
+     "w": 860,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "Contestas por orden, como puedes",
+     "y": 675,
+     "cx": 540,
+     "w": 840,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y alguno ya ha reservado en otro sitio",
+     "y": 870,
+     "cx": 530,
+     "w": 900,
+     "rot": -1.5
+    }
+   ],
+   "osc": 1.0
+  },
+  {
+   "img": "banco/05.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\ncontesta en festivo.",
+     "y": 530,
+     "sub": "Y tú vuelves sin pendientes.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Elena! Abrimos mañana.\nTengo hueco a las 11:00. ¿Te lo guardo?",
+     "y": 850,
+     "hora": "12:40",
+     "w": 800,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario-con-check",
+     "texto": "Deja la cita hecha",
+     "y": 1095,
+     "cx": 500,
+     "w": 680,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/documento-con-check",
+     "texto": "Y al volver, lo tienes todo apuntado",
+     "y": 1285,
+     "cx": 540,
+     "w": 880,
+     "rot": -1.6
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/27.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE VOLVER NO SEA PONERSE AL DÍA",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "PENDIENTES",
+     "y": 1460,
+     "antes": "¿Con cuántos mensajes sin\ncontestar vuelves tras un festivo?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    200,
+    850,
+    560,
+    1250
+   ],
+   "foco": 0.35
+  }
+ ]
+}

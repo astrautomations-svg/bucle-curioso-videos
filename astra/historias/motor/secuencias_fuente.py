@@ -736,6 +736,22 @@ SC = [
    FI('sistema/campana', 'Y tú lo ves todo apuntado al volver', 1300, cx=530, w=860, rot=-1.6), osc=0.86),
  gc(18, ET('QUE CERRAR NO SEA PERDER CITAS', y=300, rot=-2),
    CTAC('TELÉFONO', 1400, '¿Quién coge tus llamadas\ncuando el local está cerrado?', rot=1.2))]),
+('2026-12-25', 'Navidad: volver al trabajo con el WhatsApp lleno de pendientes', [
+ g(57, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Hoy es Navidad.\nTu negocio, cerrado.', 540, 'Tu WhatsApp, no.', rot=1.7),
+   WA('Elena', 'Hola, ¿cuándo volvéis a abrir?\nQuiero pedir cita', 870, '12:40', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Nadie le contesta hasta mañana', 1095, cx=520, w=820, rot=2.1), foco=0.5),
+ g(20, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/mensaje-entrante', 'Mañana vuelves con todo pendiente', 480, cx=530, w=860, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'Contestas por orden, como puedes', 675, cx=540, w=840, rot=2.4),
+   FI('personas/cliente-perdido', 'Y alguno ya ha reservado en otro sitio', 870, cx=530, w=900, rot=-1.5), osc=1.0),
+ g(5, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncontesta en festivo.', 530, 'Y tú vuelves sin pendientes.', rot=1.8),
+   WA('Tu negocio', '¡Hola Elena! Abrimos mañana.\nTengo hueco a las 11:00. ¿Te lo guardo?', 850, '12:40', w=800, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Deja la cita hecha', 1095, cx=500, w=680, rot=2.1),
+   FI('sistema/documento-con-check', 'Y al volver, lo tienes todo apuntado', 1285, cx=540, w=880, rot=-1.6), foco=0.5),
+ gc(27, ET('QUE VOLVER NO SEA PONERSE AL DÍA', y=300, rot=-2),
+   CTAC('PENDIENTES', 1460, '¿Con cuántos mensajes sin\ncontestar vuelves tras un festivo?', rot=1.2), foco=0.35)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
