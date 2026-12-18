@@ -406,15 +406,6 @@
     "musica": "Fancy Spinnin"
   },
   {
-    "fecha": "2026-12-18",
-    "hora": "11:30",
-    "estado": "aprobado",
-    "video": "astra/reel-24-a-las-7.mp4",
-    "portada": "astra/portada-24-a-las-7.jpg",
-    "caption": "Mañana es el día más fuerte del año en un obrador. Y la hoja ya está hecha 🥐\n\nCada pedido que entró por WhatsApp, en audio o en texto, ya está en la hoja de producción de su día. Agrupado por producto: el obrador no lee cien mensajes, lee cuánto de cada cosa.\n\nEn octubre, en uno de nuestros obradores, eran unas 940 líneas de pedido al día. Ninguna escrita a mano.\n\nY si a las nueve alguien cambia su pedido, la hoja se actualiza sola.\n\nEl día más fuerte del año, sin papeles.\n\n👉 Comenta NAVIDAD y te digo cómo sería en tu obrador.\n\n#panaderia #obrador #navidad #roscondereyes #whatsappbusiness #automatizacion",
-    "musica": "9 to 5"
-  },
-  {
     "fecha": "2026-12-19",
     "hora": "11:30",
     "estado": "aprobado",
@@ -444,10 +435,10 @@
     "fecha": "2026-12-23",
     "hora": "11:30",
     "estado": "aprobado",
-    "video": "astra/reel-tres-preguntas.mp4",
-    "portada": "astra/portada-tres-preguntas.jpg",
-    "caption": "Si alguien te pide la contraseña de tu negocio por WhatsApp para montarte un bot: huye 🔑\n\nAntes de que te monten nada, hazle 3 preguntas:\n\n1. ¿Dónde guardas mis claves? Deben ir cifradas y nunca dentro del flujo.\n2. ¿Dónde están mis datos? En servidores en Europa, y cada persona ve solo lo suyo.\n3. ¿Puedo coger yo la conversación? Tienes que poder tomar el control en cualquier momento.\n\nSi a alguna te dice que no, ese bot no es seguro. Que funcione no significa que sea seguro.\n\n👉 Comenta SEGURO y te paso las preguntas por escrito.\n\n#automatizacion #inteligenciaartificial #pymes #n8n #negocios",
-    "musica": "Locked In Freestyle"
+    "video": "astra/reel-24-a-las-7.mp4",
+    "portada": "astra/portada-24-a-las-7.jpg",
+    "caption": "Mañana es el día más fuerte del año en un obrador. Y la hoja ya está hecha 🥐\n\nCada pedido que entró por WhatsApp, en audio o en texto, ya está en la hoja de producción de su día. Agrupado por producto: el obrador no lee cien mensajes, lee cuánto de cada cosa.\n\nEn octubre, en uno de nuestros obradores, eran unas 940 líneas de pedido al día. Ninguna escrita a mano.\n\nY si a las nueve alguien cambia su pedido, la hoja se actualiza sola.\n\nEl día más fuerte del año, sin papeles.\n\n👉 Comenta NAVIDAD y te digo cómo sería en tu obrador.\n\n#panaderia #obrador #navidad #roscondereyes #whatsappbusiness #automatizacion",
+    "musica": "9 to 5"
   },
   {
     "fecha": "2026-12-24",
@@ -457,6 +448,15 @@
     "portada": "astra/portada-yo-contesto-todos.jpg",
     "caption": "«No, José, es que yo contesto todos los mensajes.» Me lo dicen en casi todas las primeras reuniones. Vamos a comprobarlo 🔍\n\nAbrimos el WhatsApp de la academia: un padre pregunta precios y horarios el martes a las 21:30. Contestado el miércoles a mediodía. Para entonces ya había escrito a otras dos academias.\n\nSegún Foundever, el 66 % de la gente deja de comprar tras una atención lenta. No es que no contestes. Es que contestas tarde. Y tarde hoy es no contestar.\n\nLa solución: un sistema que responde al momento con tus horarios, tus precios y tu tono, y te pasa a una persona cuando hace falta.\n\n👉 Comenta ALUMNOS y te digo cómo sería en tu negocio.\n\n#academias #formacion #whatsappbusiness #automatizacion #inteligenciaartificial",
     "musica": "NEMZZZ x Airplane Mode"
+  },
+  {
+    "fecha": "2026-12-26",
+    "hora": "11:30",
+    "estado": "aprobado",
+    "video": "astra/reel-tres-preguntas.mp4",
+    "portada": "astra/portada-tres-preguntas.jpg",
+    "caption": "Si alguien te pide la contraseña de tu negocio por WhatsApp para montarte un bot: huye 🔑\n\nAntes de que te monten nada, hazle 3 preguntas:\n\n1. ¿Dónde guardas mis claves? Deben ir cifradas y nunca dentro del flujo.\n2. ¿Dónde están mis datos? En servidores en Europa, y cada persona ve solo lo suyo.\n3. ¿Puedo coger yo la conversación? Tienes que poder tomar el control en cualquier momento.\n\nSi a alguna te dice que no, ese bot no es seguro. Que funcione no significa que sea seguro.\n\n👉 Comenta SEGURO y te paso las preguntas por escrito.\n\n#automatizacion #inteligenciaartificial #pymes #n8n #negocios",
+    "musica": "Locked In Freestyle"
   },
   {
     "fecha": "2026-12-28",
