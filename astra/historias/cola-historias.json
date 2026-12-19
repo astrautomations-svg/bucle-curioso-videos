@@ -732,5 +732,18 @@
       "astra/historias/2026-12-25/03.jpg",
       "astra/historias/2026-12-25/04.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-26",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "entre fiestas: cancelaciones de última hora y el hueco que se queda vacío",
+    "frames": [
+      "astra/historias/2026-12-26/01.jpg",
+      "astra/historias/2026-12-26/02.jpg",
+      "astra/historias/2026-12-26/03.jpg",
+      "astra/historias/2026-12-26/04.jpg",
+      "astra/historias/2026-12-26/05.jpg"
+    ]
   }
 ]
