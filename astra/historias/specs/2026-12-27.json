@@ -1,0 +1,156 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2026-12-27",
+ "frames": [
+  {
+   "img": "banco/59.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Estas fiestas has tenido\nclientes contentos.",
+     "y": 540,
+     "sub": "Se van encantados.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente",
+     "texto": "Te dicen «¡qué bien, volveré!»",
+     "y": 830,
+     "cx": 530,
+     "w": 820,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Y ninguno te deja reseña",
+     "y": 1025,
+     "cx": 520,
+     "w": 740,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/31.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "negocio/tienda",
+     "texto": "Te buscan en Google antes de venir",
+     "y": 480,
+     "cx": 530,
+     "w": 880,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario",
+     "texto": "Ven pocas reseñas, y antiguas",
+     "y": 675,
+     "cx": 530,
+     "w": 800,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y eligen al que tiene más",
+     "y": 870,
+     "cx": 510,
+     "w": 740,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/25.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que pide\nla reseña por ti.",
+     "y": 530,
+     "sub": "Por WhatsApp, al día siguiente.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Irene! Gracias por venir ayer.\n¿Nos dejas tu opinión en Google?",
+     "y": 850,
+     "hora": "11:00",
+     "w": 800,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/check-verde",
+     "texto": "Con el enlace directo, sin buscar",
+     "y": 1095,
+     "cx": 530,
+     "w": 840,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y tú no tienes que acordarte",
+     "y": 1285,
+     "cx": 530,
+     "w": 780,
+     "rot": -1.6
+    }
+   ]
+  },
+  {
+   "img": "banco/39.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE TU BUEN TRABAJO SE VEA",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "RESEÑAS",
+     "y": 1400,
+     "antes": "¿Cuántos clientes contentos\nte han dejado reseña este mes?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    220,
+    650,
+    460,
+    950
+   ],
+   "foco": 0.3
+  }
+ ]
+}

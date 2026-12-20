@@ -745,5 +745,17 @@
       "astra/historias/2026-12-26/04.jpg",
       "astra/historias/2026-12-26/05.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-27",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "después de fiestas: clientes contentos que nunca dejan reseña",
+    "frames": [
+      "astra/historias/2026-12-27/01.jpg",
+      "astra/historias/2026-12-27/02.jpg",
+      "astra/historias/2026-12-27/03.jpg",
+      "astra/historias/2026-12-27/04.jpg"
+    ]
   }
 ]
