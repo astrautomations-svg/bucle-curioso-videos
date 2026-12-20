@@ -1,4 +1,18 @@
 [
- {"fecha":"2026-12-20","hora":"20:30","estado":"aprobado","video":"astra/trials/trial-despacho-reclamaciones.mp4","portada":"astra/trials/portada-trial-despacho-reclamaciones.jpg",
-  "caption":"Así firma clientes un despacho de reclamaciones mientras su abogado duerme 🌙\n\nUn cliente escribe a las 11 de la noche. El asistente le contesta al momento, lee su contrato, abre el expediente y le manda la hoja de encargo para firmar desde el móvil. El abogado solo revisa.\n\nResultado: 39 firmas en un mes y 6 horas de media hasta la firma.\n\n👉 Comenta DESPACHO y te enseño cómo sería en el tuyo.\n\n#abogados #despachos #automatizacion #inteligenciaartificial #legaltech"}
+ {
+  "fecha": "2026-12-20",
+  "hora": "20:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-despacho-reclamaciones.mp4",
+  "portada": "astra/trials/portada-trial-despacho-reclamaciones.jpg",
+  "caption": "Así firma clientes un despacho de reclamaciones mientras su abogado duerme 🌙\n\nUn cliente escribe a las 11 de la noche. El asistente le contesta al momento, lee su contrato, abre el expediente y le manda la hoja de encargo para firmar desde el móvil. El abogado solo revisa.\n\nResultado: 39 firmas en un mes y 6 horas de media hasta la firma.\n\n👉 Comenta DESPACHO y te enseño cómo sería en el tuyo.\n\n#abogados #despachos #automatizacion #inteligenciaartificial #legaltech"
+ },
+ {
+  "fecha": "2026-12-21",
+  "hora": "14:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-obrador.mp4",
+  "portada": "astra/trials/portada-trial-obrador.jpg",
+  "caption": "Así recibe pedidos por WhatsApp un obrador sin que nadie los apunte 🥖\n\nLas tiendas escriben a cualquier hora. Normalmente alguien lo copia a mano en una libreta… y alguno se pierde.\n\nAquí un asistente lee cada mensaje, entiende el pedido y lo apunta solo en la hoja de producción del día, agrupado por producto. Por la mañana, los encargos de cada tienda ya están listos para imprimir.\n\n👉 Comenta OBRADOR y te enseño cómo sería en el tuyo.\n\n#obrador #panaderia #automatizacion #inteligenciaartificial #whatsapp"
+ }
 ]
