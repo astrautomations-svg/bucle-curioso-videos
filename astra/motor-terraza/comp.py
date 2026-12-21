@@ -50,7 +50,7 @@ for p in PIEZAS:
         continue
     if man: continue
     for w in src_words:
-        if p['s'] - 0.45 <= w['t'] < p['e'] - 0.05 and not any(abs(x['src'] - w['t']) < 1e-6 for x in WORDS if 'src' in x):
+        if p['s'] - CFG.get('slack', 0.45) <= w['t'] < p['e'] - 0.05 and not any(abs(x['src'] - w['t']) < 1e-6 for x in WORDS if 'src' in x):
             WORDS.append(dict(w=w['w'], t=max(p['t0'] + 0.02, p['t0'] + (w['t'] + 0.2 - p['s'])), src=w['t']))
 fix = CFG.get('fix', {})
 for w in WORDS: w['w'] = fix.get(w['w'], w['w'])
@@ -272,7 +272,9 @@ def comment_spr(word, user, when):
     ad.ellipse((10, 10, 169, 169), fill=(120, 132, 150)); ad.ellipse((62, 36, 118, 92), fill=(220, 225, 232)); ad.ellipse((38, 100, 142, 200), fill=(220, 225, 232))
     m = Image.new('L', (180, 180), 0); ImageDraw.Draw(m).ellipse((0, 0, 179, 179), fill=255); av.putalpha(Image.fromarray(np.minimum(np.array(av.split()[3]), np.array(m))))
     im.alpha_composite(av.resize((92, 92), Image.LANCZOS), (30, 30))
-    d.text((142, 34), user, font=F(700, 30), fill=(15, 15, 15)); d.text((142 + F(700, 30).getlength(user) + 14, 36), when, font=F(600, 28), fill=(140, 140, 140))
+    uw = int(F(700, 30).getlength(user)) + 24; um = Image.new('RGBA', (uw, 52), (255, 255, 255, 255))
+    ImageDraw.Draw(um).text((12, 8), user, font=F(700, 30), fill=(15, 15, 15))
+    im.paste(um.resize((max(1, uw // 11), 5), Image.BOX).resize((uw, 52), Image.BICUBIC).filter(ImageFilter.GaussianBlur(3)), (130, 26)); d.text((142 + F(700, 30).getlength(user) + 14, 36), when, font=F(600, 28), fill=(140, 140, 140))
     d.text((142, 76), word, font=F(800, 44), fill=(15, 15, 15))
     d.text((142, 140), 'Responder', font=F(700, 26), fill=(140, 140, 140))
     hx, hy = w - 60, 70
