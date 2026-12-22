@@ -54,6 +54,11 @@ for p in PIEZAS:
             WORDS.append(dict(w=w['w'], t=max(p['t0'] + 0.02, p['t0'] + (w['t'] + 0.2 - p['s'])), src=w['t']))
 fix = CFG.get('fix', {})
 for w in WORDS: w['w'] = fix.get(w['w'], w['w'])
+for tt, old, new in CFG.get('edit', []):   # correcciones puntuales: (segundo, palabra, nueva) ; '' la quita, lista = varias
+    w = min((x for x in WORDS if x['w'].lower().strip('.,¿?¡!:«»"') == old), key=lambda x: abs(x['t'] - tt)); assert abs(w['t'] - tt) < 0.8, (K, old)
+    if isinstance(new, str): w['w'] = new
+    else:
+        j = WORDS.index(w); WORDS[j:j + 1] = [dict(w=n, t=w['t'] + dt) for n, dt in new]
 WORDS = [w for w in WORDS if w['w']]
 for i, w in enumerate(WORDS): w['end'] = WORDS[i + 1]['t'] if i + 1 < len(WORDS) else DUR
 def norm(s): return s.lower().strip('.,¿?¡!:«»"')
@@ -125,7 +130,7 @@ def card(kind, d, w=900):
         else:
             c = d.get('col', (230, 236, 250)); dr.ellipse((28, 28, 112, 112), fill=c)
             dr.text((70, 70), d.get('ini', '·'), font=F(800, 40), fill=(30, 40, 70), anchor='mm')
-        dr.text((138, 30), d['title'], font=F(800, 38), fill=(15, 18, 30))
+        dr.text((138, 30 if d.get('sub') else 46), d['title'], font=F(800, 38), fill=(15, 18, 30))
         if d.get('sub'): dr.text((138, 80), d['sub'], font=F(600, 28), fill=(110, 115, 130))
         x1 = w - 34
         if d.get('mark'): im.alpha_composite(check_icon(58, VERDE if d['mark'] == 'ok' else ROJO, d['mark'] == 'x'), (x1 - 58, 41)); x1 -= 74
@@ -145,7 +150,7 @@ def card(kind, d, w=900):
         return shadow(im, 14, (0, 8), 0.35)
     if kind == 'big':      # gran número / frase en blanco sobre la pantalla
         f = F(900, d.get('size', 120)); lines = d['txt'].split('\n')
-        ims = [text_img(l, f, fill=(255, 255, 255, 255)) for l in lines]
+        ims = [text_img(l, f, fill=d.get('col', (255, 255, 255)) + (255,)) for l in lines]
         w2 = max(i.size[0] for i in ims); h2 = sum(i.size[1] for i in ims) + 10 * len(ims)
         im = Image.new('RGBA', (w2, h2), (0, 0, 0, 0)); y = 0
         for i in ims: im.alpha_composite(i, ((w2 - i.size[0]) // 2, y)); y += i.size[1] + 10
@@ -158,13 +163,16 @@ def card(kind, d, w=900):
         return shadow(im, 12, (0, 6), 0.3)
     raise ValueError(kind)
 
-def title_spr(txt, size=82):
+MAYUS = {'ia': 'IA', 'whatsapp': 'WhatsApp', 'navidad': 'Navidad'}
+AZT = (2, 62, 214); NAVY = (12, 20, 48)
+@lru_cache(None)
+def title_spr(txt, size=82, claro=False):
     f = OSW(size); lines = wrap(txt.upper(), f, 960)
-    ims = [text_img(l, f, fill=AMA + (255,)) for l in lines]
+    ims = [text_img(l, f, fill=(AZT if claro else AMA) + (255,)) for l in lines]
     w2 = max(i.size[0] for i in ims); h2 = sum(i.size[1] for i in ims) + 8 * len(ims)
     im = Image.new('RGBA', (w2, h2), (0, 0, 0, 0)); y = 0
     for i in ims: im.alpha_composite(i, ((w2 - i.size[0]) // 2, y)); y += i.size[1] + 8
-    return NP(shadow(im, 12, (0, 6), 0.35))
+    return NP(shadow(im, 12, (0, 6), 0.12 if claro else 0.5))
 
 # ---------- compositing ----------
 def paste(fr, spr, cx, cy, sc=1., al=1.):
@@ -214,8 +222,49 @@ def fondo_q(t):
         FONDO_CACHE[k] = fondo(k).astype(np.float32)
     return FONDO_CACHE[k].copy()
 
+# ---------- fondos variados: 'azul', 'cuadros' (blanco), 'humo', 'humoclaro' o un clip de stock/ ----------
+CLAROS = {'cuadros', 'humoclaro'}
+_g = np.full((H + 90, W + 90, 3), (250, 251, 254), np.uint8)
+for v in range(0, H + 91, 90): cv2.line(_g, (0, v), (W + 90, v), (218, 227, 244), 2)
+for v in range(0, W + 91, 90): cv2.line(_g, (v, 0), (v, H + 90), (218, 227, 244), 2)
+_gl = (0.30 * np.exp(-(((xx - 1000) / 520) ** 2 + ((yy - 120) / 520) ** 2)) + 0.26 * np.exp(-(((xx - 60) / 520) ** 2 + ((yy - 1800) / 560) ** 2)))[..., None]
+def cuadros(t):
+    o = int(t * 16) % 90; f = _g[o:o + H, o:o + W].astype(np.float32); return f * (1 - _gl) + np.array([70, 140, 255], np.float32) * _gl
+VEL = (0.50 + 0.10 * np.clip(1 - np.abs(yy - 1000) / 700, 0, 1))[..., None]
+class Clip:
+    def __init__(s, n): s.c = cv2.VideoCapture(f'/home/claude/terraza/stock/n_{n}.mp4'); s.n = int(s.c.get(7)); s.i = -1; s.f = None
+    def at(s, t):
+        k = int(round(t * 30)) % (2 * s.n - 2); k = k if k < s.n else 2 * s.n - 2 - k
+        if k != s.i:
+            if k != s.i + 1: s.c.set(1, k)
+            ok, f = s.c.read()
+            if ok: s.f = f[..., ::-1].astype(np.float32); s.i = k
+        return s.f
+CLIPS = {}
+def clip(n, t):
+    if n not in CLIPS: CLIPS[n] = Clip(n)
+    return CLIPS[n].at(t)
+def pinta(n, t):
+    if n == 'azul': return fondo_q(t)
+    if n == 'cuadros': return cuadros(t)
+    if n == 'humo':
+        l = cv2.cvtColor(clip('humo3', t), cv2.COLOR_RGB2GRAY)[..., None] / 255.; return np.clip(BG0 * 0.55 + l * np.array([70, 150, 255]) * 0.85, 0, 255).astype(np.float32)
+    if n == 'humoclaro':
+        l = cv2.cvtColor(clip('humo3', t), cv2.COLOR_RGB2GRAY)[..., None] / 255.; return np.clip(np.array([250, 251, 254]) - l * np.array([190, 110, 12]) * 0.75, 0, 255).astype(np.float32)
+    return clip(n, t) * VEL + np.array([2, 10, 34], np.float32)
+def fondos(p):   # [(desde, nombre)...] de la pantalla p
+    b = CFG['screens'].get(p['n'], {}).get('bg', 'azul'); a = min(q['t0'] for q in PIEZAS if q['n'] == p['n'])
+    if isinstance(b, str): return [(a, b)]
+    return [(a if w is None else T(w, 1, p['n']) - 0.15, n) for w, n in b]
+def fondo_de(p, t):
+    L = fondos(p); i = max(k for k, (a, n) in enumerate(L) if a <= t + 1e-6); a, n = L[i]; f = pinta(n, t - a)
+    k = eio((t - a) / 0.3)
+    if i and k < 1: f = pinta(L[i - 1][1], t - L[i - 1][0]) * (1 - k) + f * k
+    return f, n in CLAROS
+
 # ---------- encuadre ----------
 FACE = json.load(open('/home/claude/terraza/caras.json'))[K]
+if CFG.get('derecho'): FACE = [W - FACE[0], *FACE[1:]]
 ZOOMS = [(1.42, 0.355), (1.58, 0.345)]
 FACE_PIECES = [p for p in PIEZAS if p['n'] not in VO]
 ZST = []
@@ -230,6 +279,7 @@ def zoom_at(t):
     return z * (1 + 0.012 * clamp((t - ZST[i]) / 4)), hf
 VIG = (1 - 0.28 * np.clip(((xx - 540) / 760) ** 2 + ((yy - 900) / 1150) ** 2, 0, 1))[..., None]
 def crop(img, t):
+    if CFG.get('derecho'): img = np.ascontiguousarray(img[:, ::-1])
     z, hf = zoom_at(t); cw, ch = W / z, H / z
     y0 = clamp(FACE[1] - hf * ch, 0, H - ch); x0 = clamp(FACE[0] - cw / 2, 0, W - cw)
     M = np.array([[z, 0, -x0 * z], [0, z, -y0 * z]], np.float32)
@@ -239,6 +289,7 @@ def crop(img, t):
 FUNC = {'de', 'la', 'los', 'las', 'el', 'que', 'a', 'y', 'en', 'tu', 'tus', 'un', 'una', 'me', 'te', 'se', 'mi', 'no', 'es', 'lo', 'por', 'para', 'del', 'si', 'al', 'su', 'sus', 'con'}
 groups = []; cur = []
 for w in WORDS:
+    if cur and len(' '.join(norm(x['w']) for x in cur + [w])) > 21: groups.append(cur); cur = []
     cur.append(w); txt = ' '.join(norm(x['w']) for x in cur); last = norm(w['w'])
     brk = w['w'][-1] in '.,?:' or ((len(cur) >= 2 or len(txt) >= 11) and last not in FUNC) or len(cur) >= 3 or len(txt) >= 16
     nxt_gap = False
@@ -251,35 +302,47 @@ for i, g in enumerate(groups):
 SUBF = F(800, 70)
 KEYS = set(norm(x) for x in CFG.get('keys', []))
 @lru_cache(None)
-def sub_spr(txt):
-    parts = txt.split(); ims = []
+def sub_spr(txt, claro=False):
+    parts = txt.split(); ims = []; asc = SUBF.getmetrics()[0] + 14; hh = asc + SUBF.getmetrics()[1] + 10
     for p in parts:
-        col = AMA + (255,) if norm(p) in KEYS else (255, 255, 255, 255)
-        ims.append(text_img(p, SUBF, fill=col, stroke=4, sf=(10, 10, 20, 255)))
-    w2 = sum(i.size[0] for i in ims) + 16 * (len(ims) - 1); h2 = max(i.size[1] for i in ims)
-    im = Image.new('RGBA', (w2, h2), (0, 0, 0, 0)); x = 0
-    for i in ims: im.alpha_composite(i, (x, h2 - i.size[1])); x += i.size[0] + 16
-    return NP(shadow(im, 10, (0, 5), 0.55, 24))
+        k = norm(p) in KEYS; col = ((AZT if k else NAVY) if claro else (AMA if k else (255, 255, 255))) + (255,)
+        p = MAYUS.get(norm(p), p); l, _, r, _ = SUBF.getbbox(p, stroke_width=4, anchor='ls')
+        q = Image.new('RGBA', (r - l + 4, hh), (0, 0, 0, 0))   # todas las palabras sobre la misma línea base
+        ImageDraw.Draw(q).text((2 - l, asc), p, font=SUBF, fill=col, stroke_width=4, stroke_fill=(255, 255, 255, 255) if claro else (10, 10, 20, 255), anchor='ls'); ims.append(q)
+    w2 = sum(i.size[0] for i in ims) + 12 * (len(ims) - 1); im = Image.new('RGBA', (w2, hh), (0, 0, 0, 0)); x = 0
+    for i in ims: im.alpha_composite(i, (x, 0)); x += i.size[0] + 12
+    if w2 > 980: im = im.resize((980, int(hh * 980 / w2)), Image.LANCZOS)
+    return NP(shadow(im, 10, (0, 5), 0.12 if claro else 0.55, 24))
 
 # ---------- comentario de Instagram (CTA) y Seguir ----------
-def comment_spr(word, user, when):
-    w, h = 860, 190; im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    d.rounded_rectangle((0, 0, w - 1, h - 1), 36, fill=(255, 255, 255, 250))
-    av = Image.new('RGBA', (180, 180), (0, 0, 0, 0)); ad = ImageDraw.Draw(av)
-    for i in range(90):
-        c = tuple(int(a + (b - a) * i / 90) for a, b in zip((255, 160, 80), (200, 60, 150)))
-        ad.ellipse((i, i, 179 - i, 179 - i), outline=c, width=2)
-    ad.ellipse((10, 10, 169, 169), fill=(120, 132, 150)); ad.ellipse((62, 36, 118, 92), fill=(220, 225, 232)); ad.ellipse((38, 100, 142, 200), fill=(220, 225, 232))
-    m = Image.new('L', (180, 180), 0); ImageDraw.Draw(m).ellipse((0, 0, 179, 179), fill=255); av.putalpha(Image.fromarray(np.minimum(np.array(av.split()[3]), np.array(m))))
-    im.alpha_composite(av.resize((92, 92), Image.LANCZOS), (30, 30))
-    uw = int(F(700, 30).getlength(user)) + 24; um = Image.new('RGBA', (uw, 52), (255, 255, 255, 255))
-    ImageDraw.Draw(um).text((12, 8), user, font=F(700, 30), fill=(15, 15, 15))
-    im.paste(um.resize((max(1, uw // 11), 5), Image.BOX).resize((uw, 52), Image.BICUBIC).filter(ImageFilter.GaussianBlur(3)), (130, 26)); d.text((142 + F(700, 30).getlength(user) + 14, 36), when, font=F(600, 28), fill=(140, 140, 140))
-    d.text((142, 76), word, font=F(800, 44), fill=(15, 15, 15))
-    d.text((142, 140), 'Responder', font=F(700, 26), fill=(140, 140, 140))
-    hx, hy = w - 60, 70
-    d.line([(hx, hy + 22), (hx - 22, hy), (hx - 22, hy - 10), (hx - 12, hy - 18), (hx, hy - 8), (hx + 12, hy - 18), (hx + 22, hy - 10), (hx + 22, hy), (hx, hy + 22)], fill=(140, 140, 140), width=4, joint='curve')
-    return NP(shadow(im, 14, (0, 8), 0.4))
+def cta_spr(word):
+    f1, f2 = F(700, 44), F(900, 104)
+    a, b = text_img('Comenta la palabra', f1), text_img(word, f2)
+    w = max(a.size[0], b.size[0]); im = Image.new('RGBA', (w, a.size[1] + b.size[1] + 18), (0, 0, 0, 0))
+    im.alpha_composite(a, ((w - a.size[0]) // 2, 0)); im.alpha_composite(b, ((w - b.size[0]) // 2, a.size[1] + 18))
+    return NP(shadow(im, 9, (0, 4), 0.55, 24))
+@lru_cache(4)
+def lente(w, h, r):
+    """máscara, desplazamiento de borde y brillo del cristal"""
+    m = rr(w, h, r); d = cv2.distanceTransform((np.pad(m, 1) > 0.5).astype(np.uint8), cv2.DIST_L2, 5)[1:-1, 1:-1]
+    e = np.clip(1 - d / 46, 0, 1) ** 2; sm = cv2.GaussianBlur(np.minimum(d, 46), (0, 0), 5)
+    gx = cv2.Sobel(sm, cv2.CV_32F, 1, 0) / 8; gy = cv2.Sobel(sm, cv2.CV_32F, 0, 1) / 8
+    rim = np.exp(-((d - 2.5) / 2.2) ** 2); luz = np.clip(0.45 + 0.75 * (gx + gy) * 0.7, 0.12, 1)
+    lu2 = np.clip(-(gx + gy) * 0.7, 0, 1) * 0.5
+    return m[..., None], gx * e * 58, gy * e * 58, (rim * np.maximum(luz, lu2))[..., None], (e * 0.16)[..., None]
+def liquido(fr, cx, cy, w, h, al, age):
+    w, h = int(w), int(h); x0, y0 = int(cx - w / 2), int(cy - h / 2)
+    if al <= 0 or w < 60 or h < 60 or x0 < 0 or y0 < 0 or x0 + w > W or y0 + h > H: return
+    sh = np.zeros((h + 120, w + 120), np.float32); sh[60:60 + h, 60:60 + w] = rr(w, h, min(h // 2, 78)); sh = cv2.GaussianBlur(sh, (0, 0), 20)[..., None] * 0.34 * al
+    X0, Y0, X1, Y1 = max(0, x0 - 60), max(0, y0 - 48), min(W, x0 + w + 60), min(H, y0 + h + 72)
+    q = sh[Y0 - (y0 - 48):Y1 - (y0 - 48), X0 - (x0 - 60):X1 - (x0 - 60)]; src = fr.copy(); fr[Y0:Y1, X0:X1] *= (1 - q)
+    m, dx, dy, rim, ed = lente(w, h, min(h // 2, 78)); gy, gx = np.mgrid[0:h, 0:w].astype(np.float32)
+    g = cv2.remap(src, gx + x0 + dx, gy + y0 + dy, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    g = cv2.GaussianBlur(g, (0, 0), 5); g = g * 0.62 + np.array([10, 52, 150]) * 0.24 + 255 * 0.05
+    g = g + (255 - g) * ed; k = eio((age - 0.1) / 0.9)
+    if 0 < k < 1: g = g + (255 - g) * (np.exp(-(((gx + 0.55 * gy) - (-0.3 * w + 1.7 * w * k)) / 60) ** 2)[..., None] * 0.45)
+    g = g + (255 - g) * rim * 0.95
+    a = m * al; reg = fr[y0:y0 + h, x0:x0 + w]; reg[:] = reg * (1 - a) + np.clip(g, 0, 255) * a
 def follow_spr(state):
     im = Image.new('RGBA', (860, 230), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle((0, 0, 859, 229), 44, fill=(255, 255, 255, 250))
@@ -304,9 +367,9 @@ reels.build(sys.modules[__name__])
 
 CTA = CFG.get('cta')
 if CTA:
-    tc = T(CTA.get('at', 'comenta'), 1, CTA.get('piece')); CSPR = comment_spr(CTA['word'], CTA.get('user', 'clinica.ejemplo'), CTA.get('when', '2 min'))
+    tc = T(CTA.get('at', 'comenta'), 1, CTA.get('piece')); CSPR = cta_spr(CTA['word'])
     tce = CTA.get('t1') or (T('síguenos') - 0.1 if any(norm(w['w']) == 'síguenos' for w in WORDS) else DUR)
-    EL.append(dict(t0=tc - 0.05, t1=tce, spr=CSPR, x=W / 2, y=CTA.get('y', 1290), glass=False, sfx='aviso', cta=True))
+    EL.append(dict(t0=tc - 0.05, t1=tce, spr=CSPR, x=W / 2, y=CTA.get('y', 1290), glass=True, sfx='toque', vol=0.4, cta=True))
 SIG = [w['t'] for w in WORDS if norm(w['w']) == 'síguenos']
 F0, F1 = follow_spr(0), follow_spr(1)
 
@@ -319,7 +382,7 @@ def draw_el(fr, t, onscreen):
         y = e['y'] + 40 * (1 - eo((t - e['t0']) / 0.35))
         sc = max(0.01, 0.88 + 0.12 * k)
         if e['glass']:
-            glass_pill(fr, e['x'], y, e['spr'].shape[1] * sc - 60, e['spr'].shape[0] * sc - 60, a, t - e['t0'])
+            liquido(fr, e['x'], y, (max(e['spr'].shape[1], 520) + 70) * sc, (e['spr'].shape[0] + 26) * sc, a, t - e['t0'])
         paste(fr, e['spr'], e['x'], y, sc, a)
     if SIG:
         ts = SIG[0] - 0.05; tap = ts + 0.75
@@ -332,16 +395,16 @@ def draw_el(fr, t, onscreen):
                 al = 0.45 * (1 - kk); fr[:] = fr * (1 - al) + ov * al
 
 def render(raw, t):
-    i, p = pieza(t); onscreen = p['n'] in VO
+    i, p = pieza(t); onscreen = p['n'] in VO; claro = False
     if onscreen:
-        fr = fondo_q(t)
+        fr, claro = fondo_de(p, t)
         # entrada de la pantalla
         ka = eo((t - p['t0']) / 0.14) if (i == 0 or PIEZAS[i - 1]['n'] not in VO) else 1
         if ka < 1: fr = crop(raw, t) * (1 - ka) + fr * ka
         st = CFG['screens'].get(p['n'])
         if st and st.get('title'):
             ts = [q['t0'] for q in PIEZAS if q['n'] == p['n']][0]
-            sp = title_spr(st['title']); k = eo((t - ts - 0.05) / 0.3)
+            sp = title_spr(st['title'], 82, claro); k = eo((t - ts - 0.05) / 0.3)
             paste(fr, sp, W / 2, st.get('ty', 330) + 30 * (1 - k), 1, k)
     else:
         fr = crop(raw, t)
@@ -349,7 +412,7 @@ def render(raw, t):
     if not in_cta(t):
         for a, b, txt in SUBS:
             if a <= t < b:
-                paste(fr, sub_spr(txt), W / 2, 1520 if onscreen else 1480, 1, 1); break
+                paste(fr, sub_spr(txt, claro), W / 2, 1520 if onscreen else 1480, 1, 1); break
     return np.clip(fr, 0, 255).astype(np.uint8)
 
 def frames(path):
