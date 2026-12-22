@@ -1,3 +1,4 @@
+import os
 """comp.py <reel> [t1 t2 ...]  -> render (sin args) o fotogramas de prueba.
 Lee <reel>/plan_final.json, base.mov, cfg de reels.py y las palabras de la fuente."""
 import json, subprocess, sys, math, os, numpy as np, cv2
@@ -413,7 +414,7 @@ def render(raw, t):
         fr, claro = fondo_de(p, t)
         # entrada de la pantalla
         ka = eo((t - p['t0']) / 0.14) if (i == 0 or PIEZAS[i - 1]['n'] not in VO) else 1
-        if ka < 1: fr = crop(raw, t) * (1 - ka) + fr * ka
+        if ka < 1 and i: fr = crop(ANTES.get(i, raw), p['t0'] - 1 / FPS) * (1 - ka) + fr * ka   # se funde con el último plano bueno, nunca con el trozo en el que lee
         st = CFG['screens'].get(p['n'])
         if st and st.get('title'):
             ts = [q['t0'] for q in PIEZAS if q['n'] == p['n']][0]
@@ -421,12 +422,36 @@ def render(raw, t):
             paste(fr, sp, W / 2, st.get('ty', 330) + 30 * (1 - k), 1, k)
     else:
         fr = crop(raw, t)
+    pon_escenas(fr, t)
     draw_el(fr, t, onscreen)
     if not in_cta(t):
         for a, b, txt in SUBS:
             if a <= t < b:
                 paste(fr, sub_spr(txt, claro), W / 2, 1520 if onscreen else 1480, 1, 1); break
     return np.clip(fr, 0, 255).astype(np.uint8)
+
+ANTES = {}
+class Escena:   # animación con transparencia hecha en escenas/ (escenas/render.py)
+    def __init__(s, a, b, f): s.a, s.b, s.f, s.p, s.i, s.im = a, b, f, None, -1, None
+    def en(s, t):
+        i = round(t * FPS) - round(s.a * FPS)
+        if i < 0 or t >= s.b - 1e-6: return None
+        if s.p is None or i < s.i:
+            s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{i / FPS:.4f}', '-i', s.f, '-f', 'rawvideo', '-pix_fmt', 'rgba', '-'], stdout=subprocess.PIPE); s.i = i - 1
+        while s.i < i:
+            b = s.p.stdout.read(W * H * 4); s.i += 1
+            if len(b) == W * H * 4: s.im = np.frombuffer(b, np.uint8).reshape(H, W, 4)
+        return s.im
+ESC = [Escena(a, b, f'/home/claude/terraza/escenas/{K}_{i}.mov') for i, (a, b) in enumerate(CFG.get('escenas', []))]
+json.dump(dict(words=[dict(w=w['w'], t=round(w['t'], 3), p=pieza(w['t'])[1]['n']) for w in WORDS], piezas=[[p['n'], round(p['t0'], 3), round(p['t1'], 3)] for p in PIEZAS]), open(f'/home/claude/terraza/escenas/{K}.json', 'w'), ensure_ascii=False)
+def pon_escenas(fr, t):
+    for e in ESC:
+        im = e.en(t)
+        if im is None: continue
+        ys = np.flatnonzero(im[..., 3].any(1))
+        if not len(ys): continue
+        y0, y1 = ys[0], ys[-1] + 1; q = im[y0:y1]; a = q[..., 3:4].astype(np.float32) / 255
+        fr[y0:y1] = fr[y0:y1] * (1 - a) + q[..., :3].astype(np.float32) * a
 
 def frames(path):
     pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
@@ -446,6 +471,7 @@ FX.sort(key=lambda x: x[1]); FX2 = []
 for f in FX:
     if FX2 and f[1] - FX2[-1][1] < 0.25 and f[0] != 'aviso': continue
     FX2.append(f)
+if os.path.exists(f'/home/claude/terraza/escenas/{K}_fx.json') and ESC: FX2 += [tuple(x) for x in json.load(open(f'/home/claude/terraza/escenas/{K}_fx.json'))]
 json.dump(FX2, open(f'{D}/fx.json', 'w'))
 
 if __name__ == '__main__':
@@ -460,5 +486,7 @@ if __name__ == '__main__':
         for i, raw in enumerate(frames(f'{D}/base.mov')):
             if i in HOLD.values(): ult[i] = raw
             raw = ult.get(HOLD.get(i), raw)
+            j = pieza(i / FPS)[0]
+            if PIEZAS[j]['n'] not in VO: ANTES[j + 1] = raw
             enc.stdin.write(render(raw, i / FPS).tobytes())
         enc.stdin.close(); enc.wait(); print(K, 'ok', round(DUR, 2), 'cta', round(tc, 2) if CTA else None)

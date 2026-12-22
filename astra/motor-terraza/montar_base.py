@@ -5,7 +5,8 @@ plan = json.load(open(f'{D}/plan_final.json')); os.makedirs(f'{D}/seg5', exist_o
 files = []; prev = None
 for i, (p, s, e, n) in enumerate(plan):
     s2 = round(s * FPS) / FPS; e2 = round(e * FPS) / FPS; nf = int(round((e2 - s2) * FPS)); d = nf / FPS
-    o = f'{D}/seg5/{i:02d}.mov'
+    o = f'{D}/seg5/{i:02d}.mov'; src = f'{D}/src.mp4'
+    if s >= 1000: src = f'{D}/src2.mp4'; s2 -= 1000   # trozo prestado de otro bruto (tiempo + 1000)
     a_part = ['-ss', f'{s2:.4f}', '-t', f'{d:.4f}', '-i', src]
     if d < 0.4 and prev:
         vf = f'[0:v]trim=start_frame=0:end_frame=1,setpts=PTS-STARTPTS,loop=loop={nf}:size=1,trim=end_frame={nf},setpts=N/{FPS}/TB,format=yuv420p[v]'

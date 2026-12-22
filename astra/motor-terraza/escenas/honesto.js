@@ -1,0 +1,39 @@
+const P=(i,k)=>D.piezas.filter(p=>p[0]==i)[k?D.piezas.filter(p=>p[0]==i).length-1:0][k?2:1];
+const z=P('b'),sv0=null;
+// robot + máscara
+const g1=box('abs','left:0;top:0;width:1080px;height:1920px');
+const rob=box('abs','left:260px;top:300px;width:560px;height:560px',`<svg width=560 height=560 viewBox="0 0 200 200"><circle cx=100 cy=100 r=98 fill="#0b3fd6"/><path d="M100 22v22" stroke="#fff" stroke-width=7 /><circle class=luz cx=100 cy=20 r=9 fill="#ffc91f"/><rect x=42 y=44 width=116 height=98 rx=30 fill="#fff"/><rect x=56 y=66 width=88 height=46 rx=23 fill="#11203f"/><circle class=ojo cx=80 cy=89 r=10 fill="#4fe0ff"/><circle class=ojo cx=120 cy=89 r=10 fill="#4fe0ff"/><path d="M82 124h36" stroke="#0b3fd6" stroke-width=6 stroke-linecap=round /><rect x=28 y=78 width=12 height=32 rx=6 fill="#c9d6ff"/><rect x=160 y=78 width=12 height=32 rx=6 fill="#c9d6ff"/><path d="M66 192c0-52 68-52 68 0q-34 14-68 0z" fill="#c9d6ff"/></svg>`,g1);
+const mas=box('abs','left:260px;top:300px;width:560px;height:560px',`<svg width=560 height=560 viewBox="0 0 200 200"><circle cx=100 cy=100 r=98 fill="#ffe3b0"/><clipPath id=q><circle cx=100 cy=100 r=98 /></clipPath><g clip-path="url(#q)"><path d="M46 92c-8-78 116-78 108 0l8 74q-62 22-124 0z" fill="#33241c"/><path d="M36 210c0-70 128-70 128 0z" fill="#0f8f6a"/><rect x=86 y=122 width=28 height=36 fill="#e8b48d"/><circle cx=100 cy=88 r=46 fill="#f2c6a2"/><path d="M52 90c-10-64 106-68 96 0-5-22-20-30-34-31-20 8-46 2-62 31z" fill="#33241c"/><circle cx=84 cy=92 r=5 fill="#2a1c14"/><circle cx=116 cy=92 r=5 fill="#2a1c14"/><path d="M84 110c8 9 24 9 32 0" fill=none stroke="#a2543c" stroke-width=5 stroke-linecap=round /></g></svg>`,g1);
+pop(rob,z+.05,{d:.45});son('pop',z+.1,.28);
+const mt=W('muchísimo',1,'b')-.1;tl.fromTo(mas,{y:-900,rotation:-25},{y:0,rotation:0,duration:.5,ease:'back.out(1.1)'},mt);son('aire',mt,.2);son('toque',mt+.36,.35);
+const ho=box('bub','left:170px;top:930px;width:740px;max-width:740px;font-size:50px;padding:30px 36px 56px;border-radius:34px','¡Hola! Soy <b>Laura</b>, de la clínica<small style="font-size:26px">18:02</small>',g1);pop(ho,W('persona',1,'b')-.15);son('aviso',W('persona',1,'b')-.12,.28);
+const ch=box('chip','left:290px;top:1180px;width:500px;text-align:center;background:#5b6478;font-size:42px;padding:18px 0','sin decir que es una IA',g1);ch.style.width='600px';ch.style.left='240px';pop(ch,W('sin',1,'b')-.05);
+// se cae la máscara
+const tdc=W('descubre')-.1;tl.to(mas,{rotation:38,y:-60,x:330,duration:.28,ease:'power2.out'},tdc);tl.to(mas,{rotation:120,y:1500,x:520,duration:.6,ease:'power2.in'},tdc+.28);tl.set(mas,{autoAlpha:0},tdc+.88);tl.fromTo(rob,{x:-8},{x:8,duration:.05,yoyo:true,repeat:7,immediateRender:false},tdc+.05);son('golpe',tdc+.02,.35);
+tl.fromTo('.ojo',{scaleY:.1,transformOrigin:'center'},{scaleY:1,duration:.12,yoyo:true,repeat:3,immediateRender:false},tdc+.3);tl.to(ho,{backgroundColor:'#ffd6d9',duration:.15},tdc+.1);
+// confianza
+const tp=W('pierdes')-.05;tl.to(g1,{y:-1300,duration:.3,ease:'power3.in'},tp-.1);
+const g2=box('abs','left:0;top:0;width:1080px;height:1920px');
+box('abs','left:0;top:300px;width:1080px;text-align:center;font-weight:900;font-size:74px;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.6)','Confianza',g2);
+const nu=box('abs','left:0;top:380px;width:1080px;text-align:center;font-weight:900;font-size:260px;color:#fff;letter-spacing:-10px;text-shadow:0 10px 40px rgba(0,0,0,.6)','100%',g2);
+const ba=box('abs','left:110px;top:760px;width:860px;height:120px;border-radius:60px;background:rgba(255,255,255,.2);border:8px solid #fff;overflow:hidden','<div id=re style="height:100%;width:100%;background:#18c063;border-radius:50px"></div>',g2);
+tl.fromTo(g2,{y:1300},{y:0,duration:.4,ease:'back.out(1.1)'},tp+.14);desde(g2,tp+.14);const o={v:100};const cd=W('algo',1,'b')+.1;
+tl.to(o,{v:9,duration:.6,ease:'power4.in',onUpdate(){nu.innerText=Math.round(o.v)+'%';gsap.set('#re',{width:o.v+'%',backgroundColor:o.v>55?'#18c063':o.v>25?'#ffb020':'#e8202e'})}},cd);tl.to(nu,{color:'#ff5a63',duration:.1},cd+.55);tl.to(g2,{x:12,duration:.04,yoyo:true,repeat:7},cd+.6);son('golpe',cd+.58,.4);
+tl.to(o,{v:14,duration:1.6,ease:'none',onUpdate(){nu.innerText=Math.round(o.v)+'%';gsap.set('#re',{width:o.v+'%'})}},cd+.95);
+const le=box('chip','left:190px;top:960px;width:700px;text-align:center;background:#fff;color:#0c1430;font-size:46px;padding:22px 0','Recuperarla cuesta muchísimo',g2);le.style.left='130px';le.style.width='820px';pop(le,W('cuesta')-.05);son('toque',W('cuesta')-.05,.25);
+tl.set(g2,{autoAlpha:0},P('c')-.001);
+// normativa europea
+const c=P('c'),g3=box('abs','left:0;top:0;width:1080px;height:1920px');const ue=box('abs','left:215px;top:270px;width:650px;height:650px;border-radius:50%;background:#003399;box-shadow:0 30px 80px rgba(0,40,140,.45)','',g3);
+tl.set(g3,{autoAlpha:0},0);tl.set(g3,{autoAlpha:1},c);const tn=W('normativa')-.25;pop(ue,Math.max(c+.05,tn),{d:.45});son('pop',tn+.05,.25);
+for(let i=0;i<12;i++){const a=i/12*Math.PI*2-Math.PI/2,e=el('<svg class=abs width=90 height=90 viewBox="0 0 100 100"><path d="M50 4l12 33h35L69 58l11 34-30-21-30 21 11-34L3 37h35z" fill="#ffcc00"/></svg>',`left:${325+Math.cos(a)*235-45}px;top:${325+Math.sin(a)*235-45}px`,ue);tl.fromTo(e,{x:-Math.cos(a)*235,y:-Math.sin(a)*235,scale:0,rotation:-180},{x:0,y:0,scale:1,rotation:0,duration:.4,ease:'back.out(1.6)'},W('europea')-.2+i*.035)}
+son('toque',W('europea'),.25);const av=box('abs','left:125px;top:215px;width:400px;height:220px;text-align:center;color:#fff;font-weight:900;font-size:70px;line-height:1.1','Hay que<br>avisar',ue);pop(av,W('obliga')-.05);son('golpe',W('obliga'),.22);
+const so=box('bub','left:120px;top:1010px;width:840px;max-width:840px;font-size:50px;padding:34px 40px 62px;border-radius:36px',`¡Hola! Soy el <b id=ia style="border-radius:10px;padding:0 8px">asistente virtual (IA)</b> de la clínica<small style="font-size:26px">18:02</small>`,g3);pop(so,W('hablas')-.05);son('aviso',W('hablas'),.3);tl.to('#ia',{backgroundColor:'#ffe07a',color:'#0a3fd0',duration:.2},W('inteligencia',2)-.05);
+const okk=box('abs','left:860px;top:1190px;width:140px;height:140px',OK(140),g3);pop(okk,W('inteligencia',2)+.2);
+tl.set(g3,{autoAlpha:0},P('d')-.001);
+// a tiempo
+const d=P('d'),g4=box('abs','left:0;top:0;width:1080px;height:1920px');tl.set(g4,{autoAlpha:0},0);tl.set(g4,{autoAlpha:1},d);
+const cr=box('abs','left:265px;top:270px;width:550px;height:600px',`<svg width=550 height=600 viewBox="0 0 220 240"><rect x=92 y=2 width=36 height=20 rx=6 fill="#fff"/><rect x=102 y=18 width=16 height=20 fill="#c9d6ff"/><circle cx=110 cy=134 r=98 fill="#fff"/><circle cx=110 cy=134 r=82 fill="#eef3ff"/><circle id=arc cx=110 cy=134 r=82 fill=none stroke="#18c063" stroke-width=16 transform="rotate(-90 110 134)" stroke-dasharray="515.2" stroke-dashoffset="515.2"/><g id=ag><path d="M110 134V72" stroke="#e8202e" stroke-width=7 stroke-linecap=round /></g><circle cx=110 cy=134 r=9 fill="#11203f"/></svg>`,g4);
+pop(cr,d+.1,{d:.45});son('pop',d+.12,.25);const ti=W('tiempo',1,'d');tl.to('#ag',{rotation:300,svgOrigin:'110 134',duration:ti-d-.5,ease:'none'},d+.45);tl.to('#arc',{strokeDashoffset:515.2*.17,duration:ti-d-.5,ease:'none'},d+.45);
+const r1=box('bub','left:90px;top:920px;font-size:46px','¿Tenéis hueco mañana?<small>18:02</small>',g4),r2=box('bub out','right:90px;top:1075px;font-size:46px','Sí, a las 10:00 o a las 12:30<small>18:02</small>',g4);pop(r1,W('cliente',1,'d')-.05);son('aviso',W('cliente',1,'d'),.25);pop(r2,W('conteste')-.02);son('aviso',W('conteste'),.3);
+const oc=box('chip','left:330px;top:760px;font-size:62px;padding:16px 44px;background:#18c063','8 segundos',g4);oc.style.left='315px';pop(oc,ti-.12);son('exito',ti-.1,.3);
+const qu=box('chip','left:150px;top:1270px;width:780px;text-align:center;font-size:48px;padding:20px 0;background:#fff;color:#0c1430','No quién le contesta',g4);pop(qu,W('quien',1,'d')-.1);son('toque',W('quien',1,'d')-.1,.25);

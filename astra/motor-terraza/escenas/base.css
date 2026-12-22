@@ -1,0 +1,11 @@
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;background:transparent;overflow:hidden;font-family:Montserrat,Inter,sans-serif;color:#0c1430;-webkit-font-smoothing:antialiased}
+#s{position:absolute;inset:0}.abs{position:absolute}
+.win{position:absolute;background:#fff;border-radius:26px;box-shadow:0 30px 70px rgba(8,20,60,.28),0 4px 14px rgba(8,20,60,.14);overflow:hidden}
+.bar{height:58px;background:#eef1f7;display:flex;align-items:center;padding:0 22px;gap:11px;font-weight:700;font-size:25px;color:#3b4662;border-bottom:1px solid #dfe4ee}
+.bar i{width:16px;height:16px;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840;margin-right:12px}
+.bub{position:absolute;max-width:640px;padding:20px 26px 34px;border-radius:26px;font-weight:600;font-size:36px;line-height:1.25;background:#fff;box-shadow:0 12px 30px rgba(8,20,60,.22)}
+.bub.out{background:#d5fbd0}.bub small{position:absolute;right:20px;bottom:9px;font-size:20px;color:#7c879d;font-weight:600}
+.chip{position:absolute;padding:14px 26px;border-radius:99px;font-weight:800;font-size:34px;background:#023ed6;color:#fff;white-space:nowrap;box-shadow:0 12px 28px rgba(2,62,214,.35)}
+.av{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;box-shadow:0 8px 20px rgba(8,20,60,.25)}
+svg.abs{overflow:visible}
+@font-face{font-family:Oswald;src:url(oswald.ttf);font-weight:200 700}
