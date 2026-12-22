@@ -806,6 +806,21 @@ SC = [
    FI('personas/apreton-de-manos', 'Y los que dicen sí, a tu agenda', 675, cx=530, w=820, rot=2.3), foco=0.5),
  gc(18, ET('QUE NINGÚN PRESUPUESTO SE ENFRÍE', y=300, rot=-2),
    CTAC('PRESUPUESTO', 1400, '¿Cuántos presupuestos tienes\nsin respuesta ahora mismo?', rot=1.2))]),
+('2026-12-29', 'Año nuevo: los que escriben «quiero empezar en enero» y esperan respuesta', [
+ g(32, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Llega enero.\nTodos quieren empezar.', 540, 'Y te escriben a cualquier hora.', rot=1.7),
+   WA('Lucía', 'Hola, ¿cuánto cuesta empezar?\nMe quiero apuntar en enero', 860, '23:12', w=760, rot=-2.4),
+   FI('tiempo/luna', 'Y tú lo ves a la mañana siguiente', 1085, cx=530, w=820, rot=2.1), foco=0.5),
+ g(33, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('tiempo/reloj-de-arena', 'Contestas cuando puedes', 480, cx=500, w=720, rot=-2.1),
+   FI('canales/mensaje-entrante', 'Ella pregunta en otros sitios', 675, cx=550, w=800, rot=2.4),
+   FI('personas/cliente-perdido', 'Y empieza donde le contestaron antes', 870, cx=530, w=900, rot=-1.5), osc=1.0),
+ g(38, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncontesta al momento.', 530, 'Precios, horarios y primera cita.', rot=1.8),
+   WA('Tu negocio', '¡Hola Lucía! Te cuento las opciones.\n¿Te reservo una primera visita?', 850, '23:12', w=800, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Y la cita, directa a tu agenda', 1095, cx=520, w=820, rot=2.1), foco=0.5),
+ gc(17, ET('QUE ENERO NO SE TE ESCAPE', y=300, rot=-2),
+   CTAC('ENERO', 1400, '¿Cuántos te escriben en enero\ny se quedan sin respuesta?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

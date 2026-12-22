@@ -770,5 +770,17 @@
       "astra/historias/2026-12-28/04.jpg",
       "astra/historias/2026-12-28/05.jpg"
     ]
+  },
+  {
+    "fecha": "2026-12-29",
+    "hora": "13",
+    "estado": "aprobado",
+    "tema": "Año nuevo: los que escriben «quiero empezar en enero» y esperan respuesta",
+    "frames": [
+      "astra/historias/2026-12-29/01.jpg",
+      "astra/historias/2026-12-29/02.jpg",
+      "astra/historias/2026-12-29/03.jpg",
+      "astra/historias/2026-12-29/04.jpg"
+    ]
   }
 ]
