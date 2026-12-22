@@ -30,5 +30,21 @@
   "video": "astra/trials/trial-restaurante.mp4",
   "portada": "astra/trials/portada-trial-restaurante.jpg",
   "caption": "Así coge reservas un restaurante en plena hora punta 🍽️\n\nSuena el teléfono y no hay manos para cogerlo. Un agente de voz contesta en el primer tono, pregunta cuántos son, qué día y a qué hora, mira las mesas libres, apunta la reserva y manda la confirmación por WhatsApp.\n\n👉 Comenta MESA y te enseño cómo sería en el tuyo.\n\n#restaurante #hosteleria #reservas #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "14:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-clinica.mp4",
+  "portada": "astra/trials/portada-trial-clinica.jpg",
+  "caption": "Así llena una clínica el hueco que deja una cancelación 🩺\n\nUn paciente cancela por WhatsApp. En vez de perder esa hora, el asistente mira la lista de espera, escribe al primero que encaja y, en cuanto dice que sí, la cita queda apuntada.\n\n👉 Comenta HUECO y te enseño cómo sería en la tuya.\n\n#clinica #fisioterapia #odontologia #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "18:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-obra.mp4",
+  "portada": "astra/trials/portada-trial-obra.jpg",
+  "caption": "Así prepara un presupuesto una empresa de reformas sin salir de la obra 🔨\n\nEl cliente manda una foto y un audio de su baño. El asistente escucha el audio, saca las medidas y los trabajos, y con tu tarifa monta un borrador partida por partida. Tú lo revisas y le das a enviar.\n\n👉 Comenta REFORMA y te enseño cómo sería en la tuya.\n\n#reformas #construccion #obras #automatizacion #inteligenciaartificial"
  }
 ]
