@@ -46,5 +46,53 @@
   "video": "astra/trials/trial-obra.mp4",
   "portada": "astra/trials/portada-trial-obra.jpg",
   "caption": "Así prepara un presupuesto una empresa de reformas sin salir de la obra 🔨\n\nEl cliente manda una foto y un audio de su baño. El asistente escucha el audio, saca las medidas y los trabajos, y con tu tarifa monta un borrador partida por partida. Tú lo revisas y le das a enviar.\n\n👉 Comenta REFORMA y te enseño cómo sería en la tuya.\n\n#reformas #construccion #obras #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-23",
+  "hora": "20:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-asesoria.mp4",
+  "portada": "astra/trials/portada-trial-asesoria.jpg",
+  "caption": "Así junta una asesoría las facturas de sus clientes sin perseguir a nadie 🧾\n\nEl cliente manda una foto por WhatsApp. El asistente lee fecha, importe y proveedor, lo guarda en su carpeta y marca lo que falta. Y lo que falta, lo pide él antes de que acabe el plazo.\n\n👉 Comenta FACTURAS y te enseño cómo sería en la tuya.\n\n#asesoria #gestoria #autonomos #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "14:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-peluqueria.mp4",
+  "portada": "astra/trials/portada-trial-peluqueria.jpg",
+  "caption": "Así da citas una peluquería sin soltar las tijeras ✂️\n\nCon las manos ocupadas, el móvil no para. Un asistente contesta, sabe cuánto dura cada servicio, busca un hueco donde quepa y manda el recordatorio. Y si alguien cancela, ese hueco se vuelve a ofrecer.\n\n👉 Comenta CITA y te enseño cómo sería en la tuya.\n\n#peluqueria #estetica #barberia #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-24",
+  "hora": "17:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-taller.mp4",
+  "portada": "astra/trials/portada-trial-taller.jpg",
+  "caption": "Así avisa un taller a sus clientes sin coger el teléfono 🔧\n\n«¿Está ya mi coche?» una y otra vez, y cada llamada para al mecánico. Aquí el mecánico cambia el estado y el cliente recibe el aviso por WhatsApp. Si hay que cambiar una pieza, le pide permiso con el precio delante, y queda escrito.\n\n👉 Comenta TALLER y te enseño cómo sería en el tuyo.\n\n#taller #mecanico #coches #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-25",
+  "hora": "18:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-hotel.mp4",
+  "portada": "astra/trials/portada-trial-hotel.jpg",
+  "caption": "Así atiende un hotel a sus huéspedes a las 3 de la madrugada 🛎️\n\nLa clave del wifi, la hora del desayuno, cómo salir del parking. Un asistente contesta al momento y en su idioma. Lo sencillo lo resuelve él; si es urgente, avisa a la persona de guardia.\n\n👉 Comenta HOTEL y te enseño cómo sería en el tuyo.\n\n#hotel #turismo #casarural #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-26",
+  "hora": "14:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-gimnasio.mp4",
+  "portada": "astra/trials/portada-trial-gimnasio.jpg",
+  "caption": "Así recupera un gimnasio a los socios que dejan de venir 🏋️\n\nNadie avisa de que se va: deja de aparecer. El sistema ve quién lleva dos semanas sin venir, le escribe un mensaje cercano y, si contesta, le propone una clase que le encaje.\n\n👉 Comenta SOCIOS y te enseño cómo sería en el tuyo.\n\n#gimnasio #crossfit #fitness #automatizacion #inteligenciaartificial"
+ },
+ {
+  "fecha": "2026-12-26",
+  "hora": "18:30",
+  "estado": "aprobado",
+  "video": "astra/trials/trial-academia.mp4",
+  "portada": "astra/trials/portada-trial-academia.jpg",
+  "caption": "Así llena sus clases una academia sin pasarse el día al teléfono 📚\n\nLos padres preguntan precio, horario y nivel. Un asistente responde con tus tarifas, pregunta la edad, el curso y la asignatura, y reserva la clase de prueba en el grupo que toca.\n\n👉 Comenta ACADEMIA y te enseño cómo sería en la tuya.\n\n#academia #clasesparticulares #educacion #automatizacion #inteligenciaartificial"
  }
 ]
