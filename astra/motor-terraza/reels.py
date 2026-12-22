@@ -1,16 +1,16 @@
 # Configuración de los 10 reels de la terraza (árbol de Navidad)
 A = '/home/claude/asr/'
 R = {
- 'cuidar': dict(derecho=True, edit=[(8.4, 'nadie', [('absolutamente', -0.75), ('nadie', 0)]), (12.5, 'a', ''), (12.6, 'que', '')], words=A + 'u1.json', vo=['b'], keys=['martes', 'viernes', 'nadie', 'tres', 'sistema', 'cuidar', 'olvida'],
+ 'cuidar': dict(edit=[(8.4, 'nadie', [('absolutamente', -0.75), ('nadie', 0)]), (12.5, 'a', ''), (12.6, 'que', '')], words=A + 'u1.json', vo=['b'], keys=['martes', 'viernes', 'nadie', 'tres', 'sistema', 'cuidar', 'olvida'],
      manual={'c': 'De esta forma se le envía este mensaje que no cuesta absolutamente nada, pero que el paciente no olvida.'},
      fix={'cuidar.': 'CUIDAR.'}, cta=dict(word='CUIDAR', user='fisio.marta_', when='3 min', y=360, at='quieres'), screens={'b': dict(title='Lo apunta solo', bg='fisio1')}),
- 'vale': dict(derecho=True, words=A + 't2.json', vo=['b'], keys=['vale', 'entender', 'persona'], fix={'vale': 'VALE'},
+ 'vale': dict(words=A + 't2.json', vo=['b'], keys=['vale', 'entender', 'persona'], fix={'vale': 'VALE'},
      cta=dict(word='VALE', user='clinica.dentalsol', when='1 min', y=360), screens={'b': dict(title='¿Vale a qué?', bg=[(None, 'recep1'), ('duda', 'cuadros')])}),
- 'movil': dict(derecho=True, words=A + 't3.json', vo=['c'], keys=['móvil', 'whatsapp', 'ficha', 'nadie'],
+ 'movil': dict(words=A + 't3.json', vo=['c'], keys=['móvil', 'whatsapp', 'ficha', 'nadie'],
      cta=dict(word='MÓVIL', user='peluqueria.alba_', when='4 min', y=360), screens={'c': dict(title='Antes y ahora', bg=[(None, 'movil2'), ('ahora', 'fisio2')])}),
- 'programa': dict(derecho=True, words=A + 't4.json', vo=['c'], keys=['no.', 'programa', 'contestar', 'recordar', 'avisar'], fix={'recientes': 'recurrentes'},
+ 'programa': dict(words=A + 't4.json', vo=['c'], keys=['no.', 'programa', 'contestar', 'recordar', 'avisar'], fix={'recientes': 'recurrentes'},
      cta=dict(word='PROGRAMA', user='fisioterapia.ruiz', when='2 min'), screens={'c': dict(title='Tu programa de siempre', bg=[(None, 'cuadros'), ('tocamos', 'fisio1')])}),
- 'honesto': dict(derecho=True, words=A + 't5.json', vo=['b', 'c', 'd'], keys=['propósito', 'confianza', 'honesto', 'tiempo'], fix={'ella,': 'IA,'},
+ 'honesto': dict(words=A + 't5.json', vo=['b', 'c', 'd'], keys=['propósito', 'confianza', 'honesto', 'tiempo'], fix={'ella,': 'IA,'},
      cta=dict(word='HONESTO', user='estetica.nerea', when='5 min', y=360),
      screens={'b': dict(title='¿Y si fingiera ser una persona?', bg='movil2'), 'c': dict(title='Normativa europea', bg='cuadros'), 'd': dict(title='Lo que importa al cliente', bg='humo')}),
  'talla': dict(edit=[(13.6, 'si', 'sí')], words=A + 'n2.json', vo=['b', 'c'], keys=['talla', 'otra', 'vendido', 'alternativa', 'no.'],

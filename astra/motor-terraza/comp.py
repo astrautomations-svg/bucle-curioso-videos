@@ -264,7 +264,19 @@ def fondo_de(p, t):
 
 # ---------- encuadre ----------
 FACE = json.load(open('/home/claude/terraza/caras.json'))[K]
-if CFG.get('derecho'): FACE = [W - FACE[0], *FACE[1:]]
+CENTROS = json.load(open(f'/home/claude/terraza/{K}/centros.json'))   # x de la cara en cada trozo
+GIRO = {'vuelve': 2.8, 'hoja': 2.8, 'pedido': 2.8, 'papel': 2.8}.get(K, 3.6)   # la cámara estaba inclinada
+def quietos():   # fotogramas en los que el trozo acaba parpadeando -> último fotograma con los ojos abiertos
+    o = json.load(open(f'/home/claude/terraza/{K}/ojos.json')); h = {}; t = 0
+    for p, a, b, n in json.load(open(f'{D}/plan_final.json')):
+        d = round(b * 30) - round(a * 30); j = t + d - 1
+        if n not in VO and o[j] > 0.3:
+            while o[j] > 0.13: j -= 1
+            j -= 1
+            for q in range(j + 1, t + d): h[q] = j
+        t += d
+    return h
+HOLD = quietos()
 ZOOMS = [(1.42, 0.355), (1.58, 0.345)]
 FACE_PIECES = [p for p in PIEZAS if p['n'] not in VO]
 ZST = []
@@ -272,17 +284,18 @@ for p in FACE_PIECES:
     if not ZST or p['t0'] - ZST[-1] >= 0.6: ZST.append(p['t0'])
 def zoom_at(t):
     i = max([k for k, s in enumerate(ZST) if s <= t + 1e-6] or [0])
-    cur = ZOOMS[i % 2]; prev = ZOOMS[(i - 1) % 2] if i > 0 else (1.08, 0.40)
+    cur = ZOOMS[i % 2]; prev = ZOOMS[(i - 1) % 2] if i > 0 else (1.2, 0.40)
     dur = 1.1 if i == 0 else 0.5
     k = eio((t - ZST[i]) / dur)
     z = prev[0] + (cur[0] - prev[0]) * k; hf = prev[1] + (cur[1] - prev[1]) * k
     return z * (1 + 0.012 * clamp((t - ZST[i]) / 4)), hf
 VIG = (1 - 0.28 * np.clip(((xx - 540) / 760) ** 2 + ((yy - 900) / 1150) ** 2, 0, 1))[..., None]
 def crop(img, t):
-    if CFG.get('derecho'): img = np.ascontiguousarray(img[:, ::-1])
     z, hf = zoom_at(t); cw, ch = W / z, H / z
-    y0 = clamp(FACE[1] - hf * ch, 0, H - ch); x0 = clamp(FACE[0] - cw / 2, 0, W - cw)
-    M = np.array([[z, 0, -x0 * z], [0, z, -y0 * z]], np.float32)
+    fx = CENTROS[pieza(t)[0]]; mx = min(60, (W - cw) / 2)
+    y0 = clamp(FACE[1] - hf * ch, min(30, (H - ch) / 2), H - ch - min(30, (H - ch) / 2)); x0 = clamp(fx - cw / 2, mx, W - cw - mx)
+    G = np.vstack([cv2.getRotationMatrix2D((float(fx), float(FACE[1])), GIRO, 1), [0, 0, 1]])
+    M = (np.array([[z, 0, -x0 * z], [0, z, -y0 * z], [0, 0, 1]]) @ G)[:2].astype(np.float32)
     return cv2.warpAffine(img, M, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT).astype(np.float32) * VIG
 
 # ---------- subtítulos ----------
@@ -443,5 +456,9 @@ if __name__ == '__main__':
     else:
         enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                                 '-c:v', 'libx264', '-preset', 'medium', '-crf', '16', '-pix_fmt', 'yuv420p', f'{D}/video.mp4'], stdin=subprocess.PIPE)
-        for i, raw in enumerate(frames(f'{D}/base.mov')): enc.stdin.write(render(raw, i / FPS).tobytes())
+        ult = {}
+        for i, raw in enumerate(frames(f'{D}/base.mov')):
+            if i in HOLD.values(): ult[i] = raw
+            raw = ult.get(HOLD.get(i), raw)
+            enc.stdin.write(render(raw, i / FPS).tobytes())
         enc.stdin.close(); enc.wait(); print(K, 'ok', round(DUR, 2), 'cta', round(tc, 2) if CTA else None)
