@@ -9567,5 +9567,162 @@
     ]
    }
   ]
+ },
+ {
+  "fecha": "2026-12-30",
+  "tema": "Nochevieja: reservas de mesa sin señal que luego no se presentan",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/52.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Para Nochevieja,\ntodos quieren mesa.",
+      "y": 540,
+      "sub": "Y no todos se presentan.",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Marta",
+      "texto": "Hola, ¿os queda mesa para 6\nel 31 por la noche?",
+      "y": 870,
+      "hora": "18:45",
+      "w": 740,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Si no vienen, la mesa se queda vacía",
+      "y": 1095,
+      "cx": 530,
+      "w": 880,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/15.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "canales/whatsapp",
+      "texto": "Pides la señal mensaje a mensaje",
+      "y": 480,
+      "cx": 530,
+      "w": 860,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj-de-arena",
+      "texto": "Unos pagan, otros «luego te lo mando»",
+      "y": 675,
+      "cx": 540,
+      "w": 900,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y el 31 te falta una mesa",
+      "y": 870,
+      "cx": 510,
+      "w": 720,
+      "rot": -1.5
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/03.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que\ncierra la reserva.",
+      "y": 530,
+      "sub": "Con la señal incluida.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Marta! Mesa para 6 el 31 a las 21:30.\nTe paso el enlace para la señal.",
+      "y": 850,
+      "hora": "18:45",
+      "w": 840,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "negocio/tarjeta-de-pago",
+      "texto": "Paga la señal desde el móvil",
+      "y": 1095,
+      "cx": 520,
+      "w": 800,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Y el día antes, le recuerda la cena",
+      "y": 1285,
+      "cx": 540,
+      "w": 860,
+      "rot": -1.6
+     }
+    ]
+   },
+   {
+    "img": "banco/27.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE EL 31 VENGAN TODOS",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "SEÑAL",
+      "y": 1460,
+      "antes": "¿Cómo confirmas tus reservas\nde Nochevieja?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     200,
+     850,
+     560,
+     1250
+    ],
+    "foco": 0.35
+   }
+  ]
  }
 ]

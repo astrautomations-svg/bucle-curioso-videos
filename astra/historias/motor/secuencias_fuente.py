@@ -821,6 +821,22 @@ SC = [
    FI('tiempo/calendario-con-check', 'Y la cita, directa a tu agenda', 1095, cx=520, w=820, rot=2.1), foco=0.5),
  gc(17, ET('QUE ENERO NO SE TE ESCAPE', y=300, rot=-2),
    CTAC('ENERO', 1400, '¿Cuántos te escriben en enero\ny se quedan sin respuesta?', rot=1.2))]),
+('2026-12-30', 'Nochevieja: reservas de mesa sin señal que luego no se presentan', [
+ g(52, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Para Nochevieja,\ntodos quieren mesa.', 540, 'Y no todos se presentan.', rot=1.7),
+   WA('Marta', 'Hola, ¿os queda mesa para 6\nel 31 por la noche?', 870, '18:45', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Si no vienen, la mesa se queda vacía', 1095, cx=530, w=880, rot=2.1), foco=0.5),
+ g(15, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/whatsapp', 'Pides la señal mensaje a mensaje', 480, cx=530, w=860, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'Unos pagan, otros «luego te lo mando»', 675, cx=540, w=900, rot=2.4),
+   FI('personas/cliente-perdido', 'Y el 31 te falta una mesa', 870, cx=510, w=720, rot=-1.5), foco=0.5),
+ g(3, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncierra la reserva.', 530, 'Con la señal incluida.', rot=1.8),
+   WA('Tu negocio', '¡Hola Marta! Mesa para 6 el 31 a las 21:30.\nTe paso el enlace para la señal.', 850, '18:45', w=840, rot=-2.3),
+   FI('negocio/tarjeta-de-pago', 'Paga la señal desde el móvil', 1095, cx=520, w=800, rot=2.1),
+   FI('sistema/campana', 'Y el día antes, le recuerda la cena', 1285, cx=540, w=860, rot=-1.6)),
+ gc(27, ET('QUE EL 31 VENGAN TODOS', y=300, rot=-2),
+   CTAC('SEÑAL', 1460, '¿Cómo confirmas tus reservas\nde Nochevieja?', rot=1.2), foco=0.35)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
