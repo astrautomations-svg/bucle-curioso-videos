@@ -453,6 +453,17 @@ def pon_escenas(fr, t):
         y0, y1 = ys[0], ys[-1] + 1; q = im[y0:y1]; a = q[..., 3:4].astype(np.float32) / 255
         fr[y0:y1] = fr[y0:y1] * (1 - a) + q[..., :3].astype(np.float32) * a
 
+BR = {}
+def tapa_brazo(i, raw):   # 'brazo': fotograma en que empieza a levantarlo; de cuello para abajo se queda el cuerpo quieto, con un desenfoque suave en la zona del gesto
+    b = CFG.get('brazo')
+    if not b or i < b: return raw
+    if 'f' not in BR:
+        BR['f'] = raw.astype(np.float32); y, x = np.mgrid[0:H, 0:W].astype(np.float32); y0 = FACE[1] + CFG.get('cuello', 200)
+        BR['m'] = np.clip((y - y0) / 70, 0, 1)[..., None]
+        z = (np.clip((x - 690) / 160, 0, 1) * np.clip((y - y0 - 150) / 160, 0, 1))[..., None]; BR['b'] = BR['f'] * (1 - z) + cv2.GaussianBlur(BR['f'], (0, 0), 9) * z
+    k = min(1, (i - b + 1) / 4); q = BR['f'] * (1 - k) + BR['b'] * k
+    return np.uint8(raw * (1 - BR['m']) + q * BR['m'])
+
 def frames(path):
     pr = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', path, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], stdout=subprocess.PIPE)
     while True:
@@ -485,7 +496,7 @@ if __name__ == '__main__':
         ult = {}
         for i, raw in enumerate(frames(f'{D}/base.mov')):
             if i in HOLD.values(): ult[i] = raw
-            raw = ult.get(HOLD.get(i), raw)
+            raw = tapa_brazo(i, ult.get(HOLD.get(i), raw))
             j = pieza(i / FPS)[0]
             if PIEZAS[j]['n'] not in VO: ANTES[j + 1] = raw
             enc.stdin.write(render(raw, i / FPS).tobytes())

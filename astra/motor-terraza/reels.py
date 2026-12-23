@@ -1,7 +1,7 @@
 # Configuración de los 10 reels de la terraza (árbol de Navidad)
 A = '/home/claude/asr/'
 R = {
- 'cuidar': dict(escenas=[(9.73, 15.3)], edit=[(8.4, 'nadie', [('absolutamente', -0.75), ('nadie', 0)]), (12.5, 'a', ''), (12.6, 'que', '')], words=A + 'u1b.json', vo=['b'], keys=['martes', 'viernes', 'nadie', 'tres', 'sistema', 'cuidar', 'olvida'],
+ 'cuidar': dict(brazo=931, cuello=320, escenas=[(9.73, 15.3)], edit=[(8.4, 'nadie', [('absolutamente', -0.75), ('nadie', 0)]), (12.5, 'a', ''), (12.6, 'que', '')], words=A + 'u1b.json', vo=['b'], keys=['martes', 'viernes', 'nadie', 'tres', 'sistema', 'cuidar', 'olvida'],
      manual={'c': 'De esta forma se le envía este mensaje que no cuesta absolutamente nada, pero que el paciente no olvida.'},
      fix={'cuidar.': 'CUIDAR.'}, cta=dict(word='CUIDAR', user='fisio.marta_', when='3 min', y=360), screens={'b': dict(bg='fisio1')}),
  'vale': dict(escenas=[(3.6, 14.57)], words=A + 't2.json', vo=['b'], keys=['vale', 'entender', 'persona'], fix={'vale': 'VALE'},
@@ -13,29 +13,29 @@ R = {
  'honesto': dict(escenas=[(4.73, 20.5)], words=A + 't5.json', vo=['b', 'c', 'd'], keys=['propósito', 'confianza', 'honesto', 'tiempo'], fix={'ella,': 'IA,'},
      cta=dict(word='HONESTO', user='estetica.nerea', when='5 min', y=360),
      screens={'b': dict(bg='movil2'), 'c': dict(bg='cuadros'), 'd': dict(bg='humo')}),
- 'talla': dict(edit=[(13.6, 'si', 'sí')], words=A + 'n2.json', vo=['b', 'c'], keys=['talla', 'otra', 'vendido', 'alternativa', 'no.'],
+ 'talla': dict(escenas=[(3.33, 14.67)], edit=[(13.6, 'si', 'sí')], words=A + 'n2.json', vo=['b', 'c'], keys=['talla', 'otra', 'vendido', 'alternativa', 'no.'],
      fix={'mitadla?': 'mi talla?', 'votado.': 'vendido.', 'bromo.': 'no.', 'repite:': 'se repite:'},
-     cta=dict(word='TALLA', user='moda.lucia_', when='2 min', y=360), screens={'b': dict(title='Primer día de rebajas', bg='ropa1'), 'c': dict(title='Con un asistente', bg='cuadros')}),
- 'publicar': dict(edit=[(18.4, 'sistema', '')], words=A + 'n3.json', vo=['b', 'c', 'd', 'e'], keys=['publicar', 'café', 'sistema', 'redes'],
+     cta=dict(word='TALLA', user='moda.lucia_', when='2 min', y=360), screens={'b': dict(bg='ropa1'), 'c': dict(bg='cuadros')}),
+ 'publicar': dict(escenas=[(6, 17.74)], edit=[(18.4, 'sistema', '')], words=A + 'n3.json', vo=['b', 'c', 'd', 'e'], keys=['publicar', 'café', 'sistema', 'redes'],
      fix={'publicar.': 'PUBLICAR.'}, cta=dict(word='PUBLICAR', user='cafeteria.lola', when='3 min', piece='e'),
-     screens={'b': dict(title='Cada mañana', bg='cuadros'), 'c': dict(title='Antes y ahora', bg='cafe1'), 'd': dict(title='', bg='humoclaro'), 'e': dict(title='¿Te lo montamos?', bg='humo')}),
- 'examen': dict(words=A + 'n4.json', vo=['b', 'c'], keys=['exámenes', 'solos', 'avisa', 'importante', 'examen'], fix={'24-7,': '24/7,', 'examen.': 'EXAMEN.'},
-     cta=dict(word='EXAMEN', user='inmo.carlos_', when='1 min'), screens={'b': dict(title='Sin que yo esté delante', bg='estudio1'), 'c': dict(title='Si algo falla', bg='cuadros')}),
- 'expediente': dict(edit=[(2.9, 'podéis', '¿me podéis'), (6.6, 'una', 'esta')], words=A + 'n5.json', vo=['b', 'c', 'd'], keys=['expediente', 'enlace', 'papeles'],
+     screens={'b': dict(bg='cuadros'), 'c': dict(bg='cafe1'), 'd': dict(bg='humoclaro'), 'e': dict(bg='humo')}),
+ 'examen': dict(escenas=[(3.33, 12.17)], words=A + 'n4.json', vo=['b', 'c'], keys=['exámenes', 'solos', 'avisa', 'importante', 'examen'], fix={'24-7,': '24/7,', 'examen.': 'EXAMEN.'},
+     cta=dict(word='EXAMEN', user='inmo.carlos_', when='1 min'), screens={'b': dict(bg='estudio1'), 'c': dict(bg='cuadros')}),
+ 'expediente': dict(escenas=[(2.4, 13.64)], edit=[(2.9, 'podéis', '¿me podéis'), (6.6, 'una', 'esta tarde?')], words=A + 'n5.json', vo=['b', 'c', 'd'], keys=['expediente', 'enlace', 'papeles'],
      cta=dict(word='EXPEDIENTE', user='abogada.irene_', when='2 min', y=360),
-     screens={'b': dict(title='El mensaje', bg='ley1'), 'c': dict(title='Antes', bg='cuadros'), 'd': dict(title='Ahora', bg='firma1')}),
- 'permisos': dict(words=A + 'n6.json', vo=['b', 'c'], keys=['propósito', 'privacidad', 'usuario', 'permisos'],
+     screens={'b': dict(bg='ley1'), 'c': dict(bg='cuadros'), 'd': dict(bg='firma1')}),
+ 'permisos': dict(escenas=[(6.53, 17.14)], words=A + 'n6.json', vo=['b', 'c'], keys=['propósito', 'privacidad', 'usuario', 'permisos'],
      manual={}, fix={'una': 'una'}, cta=dict(word='PERMISOS', user='psico.andrea_', when='4 min'),
-     screens={'b': dict(title='Cada uno ve lo suyo', bg='recep1'), 'c': dict(title='La privacidad, primero', bg='humo')}),
- 'vuelve': dict(edit=[(2.3, 'sobre', 'sobre ti?'), (9.2, 'la', ''), (9.2, 'ia', ''), (21.8, 'cómo', 'como')], slack=0.55, words=A + 'm88.json', vo=['b', 'c', 'd'], keys=['cliente', 'navidad', 'molesto', 'silencio', 'reseña'], fix={'como': 'cómo', 'ti?': 'ti?'},
+     screens={'b': dict(bg='recep1'), 'c': dict(bg='humo')}),
+ 'vuelve': dict(escenas=[(0, 16.34)], edit=[(2.3, 'sobre', 'sobre ti?'), (9.2, 'la', ''), (9.2, 'ia', ''), (21.8, 'cómo', 'como')], slack=0.55, words=A + 'm88.json', vo=['b', 'c', 'd'], keys=['cliente', 'navidad', 'molesto', 'silencio', 'reseña'], fix={'como': 'cómo', 'ti?': 'ti?'},
      cta=dict(word='VUELVE', user='abogado.sergio_', when='3 min', y=360),
-     screens={'b': dict(title='Después de firmar', bg='firma2'), 'c': dict(title='La IA lee cómo está', bg='humoclaro'), 'd': dict(title='Antes de la mala reseña', bg='ley2')}),
- 'hoja': dict(words=A + 'm90.json', vo=['c', 'd'], keys=['autodestruye', 'obrador', 'caduca', 'hoja'], fix={'orador': 'obrador', 'once,': '11,'},
-     cta=dict(word='HOJA', user='obrador.santiago_', when='2 min', y=360), screens={'c': dict(title='Cada noche a las 11', bg='horno1'), 'd': dict(title='El enlace caduca', bg='cuadros')}),
- 'pedido': dict(edit=[(15.0, 'no', '')], words=A + 'm91.json', vo=['b', 'c'], keys=['borra', 'pan', 'duda', 'pregunta', 'pedido'], fix={'trabajando.': 'trabajando.'},
-     cta=dict(word='PEDIDO', user='panaderia.elena', when='1 min', y=360), screens={'b': dict(title='Solo lo de hoy', bg='pan1'), 'c': dict(title='¿Y si duda?', bg='humo')}),
- 'papel': dict(words=A + 'm92.json', vo=['b', 'c'], keys=['firmar', 'casa', 'móvil', 'antes', 'papel'], fix={'a': ''},
-     cta=dict(word='PAPEL', user='psicologia.clara_', when='4 min', y=360), screens={'b': dict(title='Antes de llegar', bg='sofa1'), 'c': dict(title='La primera sesión', bg='psico1')}),
+     screens={'b': dict(bg='firma2'), 'c': dict(bg='humoclaro'), 'd': dict(bg='ley2')}),
+ 'hoja': dict(escenas=[(0, 3.5), (7.4, 17.04)], words=A + 'm90.json', vo=['c', 'd'], keys=['autodestruye', 'obrador', 'caduca', 'hoja'], fix={'orador': 'obrador', 'once,': '11,'},
+     cta=dict(word='HOJA', user='obrador.santiago_', when='2 min', y=360), screens={'c': dict(bg='horno1'), 'd': dict(bg='cuadros')}),
+ 'pedido': dict(escenas=[(7.03, 17.27)], edit=[(15.0, 'no', '')], words=A + 'm91.json', vo=['b', 'c'], keys=['borra', 'pan', 'duda', 'pregunta', 'pedido'], fix={'trabajando.': 'trabajando.'},
+     cta=dict(word='PEDIDO', user='panaderia.elena', when='1 min', y=360), screens={'b': dict(bg='pan1'), 'c': dict(bg='humo')}),
+ 'papel': dict(escenas=[(0, 13.2)], words=A + 'm92.json', vo=['b', 'c'], keys=['firmar', 'casa', 'móvil', 'antes', 'papel'], fix={'a': ''},
+     cta=dict(word='PAPEL', user='psicologia.clara_', when='4 min', y=360), screens={'b': dict(bg='sofa1'), 'c': dict(bg='psico1')}),
 }
 
 def stack(m, items, end, y0=560, gap=24):
@@ -72,81 +72,26 @@ def build(m):
         top(m, T('honesto', 1, 'e') - 0.1, pe('e'), 'pill', dict(txt='Honesto > fingir', size=56))
     elif K == 'talla':
         top(m, T('pregunta') - 0.1, pe('a'), 'bubble', dict(txt='¿Tenéis esta camisa en la M?', side='in', who='Cliente', hora='10:31', sfx='aviso'))
-        stack(m, [(T('tarda') - 0.05, 'row', dict(ini='⏱'.replace('⏱', '3h'), title='La tienda tarda en contestar', sub='3 horas sin respuesta', col=(255, 236, 200))),
-                  (T('otra', 1, 'b') - 0.05, 'row', dict(ini='✗'.replace('✗', 'X'), title='Ya ha comprado en otra tienda', mark='x', col=(255, 220, 220))),
-                  (T('mañana') - 0.05, 'pill', dict(txt='Hoy sin contestar = vendido mañana', style='white', size=40))], pe('b'))
-        stack(m, [(T('stock') - 0.05, 'row', dict(ini='M', title='Camisa azul · talla M', sub='stock: 0 · verde M: 2', right='agotada', rcol=(220, 60, 60))),
-                  (T('propone') - 0.1, 'bubble', dict(txt='En azul se ha agotado la M, pero la tenemos en verde en tu talla. ¿Te la reservo?', side='out', who='Tienda', hora='10:31', sfx='aviso'))], pe('c'))
         top(m, T('cierra') - 0.05, pe('d'), 'pill', dict(txt='Un «no» cierra la venta', style='red', size=44))
         top(m, T('alternativa') - 0.05, pe('d') + 0.01, 'pill', dict(txt='Una alternativa la salva', mark='ok', size=44), y=470)
     elif K == 'publicar':
         top(m, T('publicar', 1, 'a') - 0.05, pe('a'), 'row', dict(ini='📱'.replace('📱', 'IG'), title='Publicar en redes', sub='ya no tiene que acordarse', mark='ok'))
-        stack(m, [(T('recibe', 1, 'b') - 0.05, 'bubble', dict(txt='Buenos días. Aquí tienes el vídeo de hoy, listo para subir.', side='in', who='Astra', hora='08:30', sfx='aviso')),
-                  (T('texto', 1, 'b') - 0.05, 'row', dict(ini='▶'.replace('▶', 'V'), title='video-del-dia.mp4', sub='+ texto del post listo', right='0:28')),
-                  (T('revisa', 1, 'b') + 0.1, 'pill', dict(txt='Publicado', mark='ok', size=48))], pe('b'))
-        stack(m, [(T('antes', 1, 'c') - 0.05, 'row', dict(ini='?', title='«Ya lo haré en otro momento»', mark='x', col=(255, 220, 220))),
-                  (T('ahora', 1, 'c') - 0.05, 'row', dict(ini='2', title='Dos minutos con el café', sub='revisar y publicar', mark='ok'))], pe('c'))
-        stack(m, [(T('constancia') - 0.05, 'big', dict(txt='La constancia no es\nfuerza de voluntad', size=84, col=(12, 20, 48))),
-                  (T('sistema', 1, 'd') - 0.05, 'pill', dict(txt='= un sistema', size=60))], pe('d'), y0=700)
     elif K == 'examen':
         top(m, T('exámenes') - 0.1, pe('a'), 'pill', dict(txt='Mes de exámenes', style='white', size=50))
-        stack(m, [(T('atienden') - 0.05, 'pill', dict(txt='Atienden', mark='ok', size=50)),
-                  (T('apuntan') - 0.05, 'pill', dict(txt='Apuntan', mark='ok', size=50)),
-                  (T('avisan') - 0.05, 'pill', dict(txt='Avisan', mark='ok', size=50))], pe('b'), y0=620, gap=30)
-        stack(m, [(T('falla', 1, 'c') - 0.05, 'row', dict(ini='!', title='Algo falla', sub='y yo, estudiando', mark='x', col=(255, 220, 220))),
-                  (T('aviso') - 0.1, 'row', dict(logo=True, title='Aviso: algo ha fallado', sub='qué ha fallado y dónde', right='ahora', rcol=(220, 60, 60), sfx='aviso'))], pe('c'))
         top(m, T('avisa', 1, 'd') - 0.1, pe('d'), 'pill', dict(txt='Un buen sistema avisa', size=50))
     elif K == 'expediente':
         top(m, T('despacho') - 0.1, pe('a'), 'pill', dict(txt='Despacho de abogados', style='white', size=48))
-        stack(m, [(ps('b') + 0.05, 'bubble', dict(txt='¿Me podéis mandar todos los documentos de mi caso antes de esta tarde?', side='in', who='Cliente', hora='12:47', sfx='aviso'))], pe('b'), y0=700)
-        stack(m, [(T('buscar') - 0.05, 'file', dict(name='contrato_honorarios.pdf', size='2,4 MB')),
-                  (T('archivo') , 'file', dict(name='demanda_firmada.pdf', size='8,1 MB')),
-                  (T('adjuntarlos') - 0.05, 'file', dict(name='pruebas_documentales.pdf', size='14,7 MB')),
-                  (T('pese') - 0.1, 'pill', dict(txt='Correo: demasiado pesado', style='red', size=42, sfx='golpe'))], pe('c'))
-        stack(m, [(T('enlace') - 0.1, 'row', dict(logo=True, title='Enlace privado', sub='expediente completo', mark='ok')),
-                  (T('descarga') - 0.05, 'pill', dict(txt='Descargar todo', mark='ok', size=48))], pe('d'))
         top(m, T('perseguir') - 0.1, T('comenta') - 0.1, 'pill', dict(txt='Sin perseguir papeles', size=50))
     elif K == 'permisos':
         top(m, T('notas') - 0.1, pe('a'), 'row', dict(ini='🔒'.replace('🔒', 'R'), title='Notas de la psicóloga', sub='recepción: sin acceso', mark='x', col=(255, 220, 220)))
-        stack(m, [(T('usuario') - 0.05, 'row', dict(ini='R', title='Recepción', sub='solo la agenda', mark='ok')),
-                  (T('psicóloga', 1, 'b') - 0.05, 'row', dict(ini='P', title='Psicóloga', sub='sus pacientes y sus notas', mark='ok'))], pe('b'))
-        stack(m, [(T('sensibles') - 0.1, 'pill', dict(txt='Datos sensibles', style='white', size=50)),
-                  (T('primero') - 0.05, 'pill', dict(txt='Lo primero que se diseña', mark='ok', size=46))], pe('c'), y0=640)
         top(m, T('privacidad', 1, 'd') - 0.3, T('comenta') - 0.1, 'pill', dict(txt='Privacidad antes que IA', size=50))
     elif K == 'vuelve':
-        top(m, T('cliente') - 0.1, pe('a'), 'row', dict(ini='1', title='1 año después de contratarte', sub='¿sabe algo de ti?', col=(255, 236, 200)))
-        n = [('tres', 'A los 3 días'), ('12', 'A los 12 días'), ('meses', 'A los 3 meses'), ('año', 'Al año'), ('navidad', 'En Navidad')]
-        stack(m, [(T(w, 1, 'b') - (0.4 if w == 'navidad' else 0.05), 'row', dict(ini=str(i + 1), title=x, sub='mensaje enviado', mark='ok')) for i, (w, x) in enumerate(n)], pe('b'), y0=540, gap=16)
-        stack(m, [(ps('c') + 0.1, 'bubble', dict(txt='La verdad, no estoy nada contento. Nadie me coge el teléfono', side='in', who='Cliente', hora='11:20', sfx='aviso')),
-                  (T('bien') - 0.05, 'pill', dict(txt='Bien', style='white', size=44)),
-                  (T('normal') - 0.05, 'pill', dict(txt='Normal', style='white', size=44)),
-                  (T('molesto', 1, 'c') - 0.05, 'pill', dict(txt='Molesto', style='red', size=52))], pe('c'))
-        stack(m, [(T('avisa') - 0.05, 'row', dict(logo=True, title='Aviso al equipo', sub='cliente molesto: llamadle hoy', right='ahora', rcol=(220, 60, 60), sfx='aviso')),
-                  (T('reseña') - 0.3, 'pill', dict(txt='Mala reseña evitada', mark='ok', size=46))], pe('d'))
         top(m, T('silencio') - 0.3, pe('e'), 'pill', dict(txt='Se van en silencio', size=48))
     elif K == 'hoja':
-        top(m, T('autodestruye') - 0.1, pe('a'), 'row', dict(ini='24', title='Se autodestruye en 24 h', sub='hoja-de-produccion', right='23:59:58', rcol=(220, 60, 60), col=(255, 220, 220)))
         top(m, T('obradores') - 0.1, pe('b'), 'pill', dict(txt='Un obrador de pan', style='white', size=48))
-        stack(m, [(T('hoja', 1, 'c') - 0.1, 'file', dict(name='hoja_produccion_martes.pdf', size='23:00')),
-                  (T('siguiente') - 0.1, 'row', dict(ini='B', title='Barra 110 · Integral 44', sub='pedidos de mañana, por producto')),
-                  (T('manda') - 0.05, 'row', dict(logo=True, title='Enviada al obrador', sub='con enlace privado', right='23:00', sfx='aviso'))], pe('c'))
-        stack(m, [(T('enlace', 1, 'd') - 0.05, 'row', dict(ini='1', title='Enlace válido 1 día', sub='pedidos y clientes', mark='ok')),
-                  (T('caduca') - 0.05, 'row', dict(ini='X', title='Enlace caducado', sub='ya no se puede abrir', mark='x', col=(255, 220, 220))),
-                  (T('circulando') - 0.1, 'pill', dict(txt='Nada circulando por ahí', style='white', size=44))], pe('d'))
         top(m, T('guardar') - 0.1, pe('e'), 'pill', dict(txt='Mejor no guardarlo', size=48))
     elif K == 'pedido':
         top(m, T('borra') - 0.05, pe('a'), 'bubble', dict(txt='Borra lo de hoy', side='in', who='Tienda Centro', hora='07:12', sfx='aviso'))
-        stack(m, [(T('tienda', 1, 'b') - 0.05, 'row', dict(ini='?', title='¿Otra tienda? ¿Otro día?', sub='alguien se queda sin pan', mark='x', col=(255, 220, 220))),
-                  (T('resta') - 0.05, 'row', dict(ini='C', title='Tienda Centro · hoy', sub='pedido restado', mark='ok')),
-                  (T('esa') - 0.05, 'row', dict(ini='N', title='El resto de tiendas', sub='sin cambios', mark='ok'))], pe('b'))
-        stack(m, [(T('duda') - 0.05, 'row', dict(ini='?', title='Hay una duda', sub='no anula nada', col=(255, 236, 200))),
-                  (T('pregunta', 1, 'c') - 0.05, 'bubble', dict(txt='¿Te refieres al pedido de hoy de Tienda Centro?', side='out', who='Asistente', hora='07:12', sfx='aviso'))], pe('c'))
         top(m, T('pregunta', 1, 'd') - 0.1, pe('d'), 'pill', dict(txt='Pregunta antes de tocar', size=46))
     elif K == 'papel':
-        top(m, T('empezar') - 0.1, pe('a'), 'row', dict(ini='F', title='Firma aquí… y aquí', sub='antes de la primera sesión', mark='x', col=(255, 220, 220)))
-        stack(m, [(T('consentimiento') - 0.1, 'file', dict(name='consentimiento_informado.pdf', size='enviado')),
-                  (T('lee') - 0.05, 'row', dict(ini='1', title='Lo lee tranquilo en casa', sub='antes de la cita', mark='ok')),
-                  (T('firma', 1, 'b') - 0.05, 'row', dict(ini='2', title='Lo firma desde el móvil', sub='sin papeles en recepción', mark='ok'))], pe('b'))
-        stack(m, [(T('ficha') - 0.1, 'row', dict(logo=True, title='Guardado en su ficha', sub='consentimiento firmado', mark='ok')),
-                  (T('importante') - 0.1, 'pill', dict(txt='Empieza por lo importante', size=46))], pe('c'))
         top(m, T('antes', 1, 'd') - 0.1, pe('d'), 'pill', dict(txt='Antes de llegar, hecho', mark='ok', size=42))
