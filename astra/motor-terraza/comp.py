@@ -329,8 +329,8 @@ def sub_spr(txt, claro=False):
     return NP(shadow(im, 10, (0, 5), 0.12 if claro else 0.55, 24))
 
 # ---------- comentario de Instagram (CTA) y Seguir ----------
-def cta_spr(word):
-    f1, f2 = F(700, 44), F(900, 104)
+def cta_spr(word, s=1.0):
+    f1, f2 = F(700, int(44 * s)), F(900, int(104 * s))
     a, b = text_img('Comenta la palabra', f1), text_img(word, f2)
     w = max(a.size[0], b.size[0]); im = Image.new('RGBA', (w, a.size[1] + b.size[1] + 18), (0, 0, 0, 0))
     im.alpha_composite(a, ((w - a.size[0]) // 2, 0)); im.alpha_composite(b, ((w - b.size[0]) // 2, a.size[1] + 18))
@@ -382,8 +382,10 @@ reels.build(sys.modules[__name__])
 CTA = CFG.get('cta')
 if CTA:
     tc = T(CTA.get('at', 'comenta'), 1, CTA.get('piece')); CSPR = cta_spr(CTA['word'])
+    if CTA.get('w'): CSPR = cta_spr(CTA['word'], min(1.3, (CTA['w'] - 110) / CSPR.shape[1]))
+    if CTA.get('abajo'): CTA['y'] = CTA['abajo'] - (CSPR.shape[0] + 26) / 2
     tce = CTA.get('t1') or (T('síguenos') - 0.1 if any(norm(w['w']) == 'síguenos' for w in WORDS) else DUR)
-    EL.append(dict(t0=tc - 0.05, t1=tce, spr=CSPR, x=W / 2, y=CTA.get('y', 1290), glass=True, sfx='toque', vol=0.4, cta=True))
+    EL.append(dict(t0=tc - 0.05, t1=tce, spr=CSPR, x=CTA.get('x', W / 2), y=CTA.get('y', 1290), bw=CTA.get('w'), glass=True, sfx='toque', vol=0.4, cta=True))
 SIG = [w['t'] for w in WORDS if norm(w['w']) == 'síguenos']
 F0, F1 = follow_spr(0), follow_spr(1)
 
@@ -396,13 +398,13 @@ def draw_el(fr, t, onscreen):
         y = e['y'] + 40 * (1 - eo((t - e['t0']) / 0.35))
         sc = max(0.01, 0.88 + 0.12 * k)
         if e['glass']:
-            liquido(fr, e['x'], y, (max(e['spr'].shape[1], 520) + 70) * sc, (e['spr'].shape[0] + 26) * sc, a, t - e['t0'])
+            liquido(fr, e['x'], y, (e.get('bw') or max(e['spr'].shape[1], 520) + 70) * sc, (e['spr'].shape[0] + 26) * sc, a, t - e['t0'])
         paste(fr, e['spr'], e['x'], y, sc, a)
     if SIG:
         ts = SIG[0] - 0.05; tap = ts + 0.75
         if t >= ts:
             k = back((t - ts) / 0.4); a = clamp((t - ts) / 0.15)
-            yv = 330 - 60 * (1 - eo((t - ts) / 0.4))
+            yv = 400 - 60 * (1 - eo((t - ts) / 0.4))
             paste(fr, F1 if t >= tap + 0.2 else F0, W / 2, yv, max(0.01, 0.9 + 0.1 * k), a)
             if tap <= t <= tap + 0.5:
                 kk = (t - tap) / 0.5; ov = fr.copy(); cv2.circle(ov, (W // 2 - 65, int(yv + 63)), int(18 + 40 * kk), (255, 255, 255), -1, cv2.LINE_AA)
