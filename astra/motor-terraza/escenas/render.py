@@ -5,7 +5,7 @@ E = '/home/claude/terraza/escenas'; k = sys.argv[1]
 def pagina(b):
     pg = b.new_page(viewport=dict(width=1080, height=1920)); pg.on('pageerror', lambda e: print('ERROR', e)); pg.on('console', lambda m: print('log', m.text) if m.type == 'error' else None)
     html = f'<!doctype html><html lang=es><meta charset=utf8><link rel=stylesheet href=base.css><body><div id=s></div><script>window.DATA={open(f"{E}/{k}.json").read()}</script><script src=gsap.min.js></script><script src=lib.js></script><script>{open(f"{E}/{k}.js").read()}\nfin()</script>'
-    open(f'{E}/_{k}.html', 'w').write(html); pg.goto(f'file://{E}/_{k}.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300)
+    open(f'{E}/_{k}.html', 'w').write(html); pg.goto(f'file://{E}/_{k}.html'); pg.evaluate('document.fonts.ready'); pg.wait_for_timeout(300); pg.evaluate('window.LISTO?window.LISTO.then(()=>1):1')
     json.dump(pg.evaluate('window.SONIDOS'), open(f'{E}/{k}_fx.json', 'w')); return pg, pg.context.new_cdp_session(pg)
 with sync_playwright() as p:
     b = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox', '--allow-file-access-from-files', '--force-color-profile=srgb']); pg, c = pagina(b)
