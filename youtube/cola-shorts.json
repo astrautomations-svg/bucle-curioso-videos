@@ -1,26 +1,32 @@
 [
- {
-  "fecha": "2026-12-20",
-  "titulo": "¿Por qué el pájaro bebedor parece moverse para siempre?",
-  "video": "youtube/shorts/pajaro-bebedor.mp4",
-  "caption": "¿Por qué el pájaro bebedor parece moverse para siempre? No tiene pilas, pero tampoco es magia.\n\nEs un motor de calor: el agua se evapora de su cabeza, la enfría y el diclorometano de dentro hace el resto.\n\nFuentes: UCSB Physics Lecture Demonstrations («Drinking birds»); UC Riverside Physics FAQ («The Dippy Bird»)."
- },
- {
-  "fecha": "2026-12-21",
-  "titulo": "¿Por qué una rueda llena de imanes nunca gira sola?",
-  "video": "youtube/shorts/rueda-de-imanes.mp4",
-  "caption": "¿Por qué una rueda llena de imanes nunca gira sola? Los imanes tiran sin parar, pero siempre acaba parada.\n\nLo que gana cada imán al acercarse lo devuelve al alejarse: tras una vuelta entera no ha ganado nada, y el rozamiento hace el resto.\n\nFuentes: University of Illinois, Department of Physics («Ask the Van»: «Magnets Driving a Rotor?» y «Spinning Magnets and Perpetual Motion»)."
- },
- {
-  "fecha": "2026-12-22",
-  "titulo": "¿Cómo puede un giroscopio no caerse?",
-  "video": "youtube/shorts/giroscopio.mp4",
-  "caption": "¿Cómo puede un giroscopio no caerse? Lo apoyas por una punta y, en vez de caer, se pone a dar vueltas.\n\nLa gravedad no lo tumba: tuerce hacia un lado el impulso del disco que gira, una y otra vez. Está cayendo todo el rato… pero de lado.\n\nFuentes: OpenStax, University Physics Volume 1 (Rice University), «11.4 Precession of a Gyroscope»; Ingersoll Physics Museum, University of Wisconsin–Madison («Bicycle Wheel Gyroscope»); ESA/Hubble («Hubble's gyroscopes»)."
- },
- {
-  "fecha": "2026-12-23",
-  "titulo": "¿Cómo aterriza de pie un cohete de 70 metros?",
-  "video": "youtube/shorts/cohete-de-pie.mp4",
-  "caption": "¿Cómo aterriza de pie un cohete de 70 metros? Es como mantener una escoba derecha en la punta del dedo… cayendo desde el cielo.\n\nNo baja despacio: cae casi a plomo y enciende un solo motor en el momento justo para llegar a velocidad cero al tocar la cubierta.\n\nFuentes: SpaceX (página del Falcon 9); Lars Blackmore, «Autonomous Precision Landing of Space Rockets», National Academy of Engineering (Frontiers of Engineering 2016); The Planetary Society («SpaceX Sticks a Landing», 2015); Make: («Why It's So Hard to Land a Rocket on Its Tail»)."
- }
+  {
+    "fecha": "2026-12-20",
+    "titulo": "¿Por qué el pájaro bebedor parece moverse para siempre?",
+    "video": "youtube/shorts/pajaro-bebedor.mp4",
+    "caption": "¿Por qué el pájaro bebedor parece moverse para siempre? No tiene pilas, pero tampoco es magia.\n\nEs un motor de calor: el agua se evapora de su cabeza, la enfría y el diclorometano de dentro hace el resto.\n\nFuentes: UCSB Physics Lecture Demonstrations («Drinking birds»); UC Riverside Physics FAQ («The Dippy Bird»)."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "¿Por qué una rueda llena de imanes nunca gira sola?",
+    "video": "youtube/shorts/rueda-de-imanes.mp4",
+    "caption": "¿Por qué una rueda llena de imanes nunca gira sola? Los imanes tiran sin parar, pero siempre acaba parada.\n\nLo que gana cada imán al acercarse lo devuelve al alejarse: tras una vuelta entera no ha ganado nada, y el rozamiento hace el resto.\n\nFuentes: University of Illinois, Department of Physics («Ask the Van»: «Magnets Driving a Rotor?» y «Spinning Magnets and Perpetual Motion»)."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "¿Cómo puede un giroscopio no caerse?",
+    "video": "youtube/shorts/giroscopio.mp4",
+    "caption": "¿Cómo puede un giroscopio no caerse? Lo apoyas por una punta y, en vez de caer, se pone a dar vueltas.\n\nLa gravedad no lo tumba: tuerce hacia un lado el impulso del disco que gira, una y otra vez. Está cayendo todo el rato… pero de lado.\n\nFuentes: OpenStax, University Physics Volume 1 (Rice University), «11.4 Precession of a Gyroscope»; Ingersoll Physics Museum, University of Wisconsin–Madison («Bicycle Wheel Gyroscope»); ESA/Hubble («Hubble's gyroscopes»)."
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "¿Cómo aterriza de pie un cohete de 70 metros?",
+    "video": "youtube/shorts/cohete-de-pie.mp4",
+    "caption": "¿Cómo aterriza de pie un cohete de 70 metros? Es como mantener una escoba derecha en la punta del dedo… cayendo desde el cielo.\n\nNo baja despacio: cae casi a plomo y enciende un solo motor en el momento justo para llegar a velocidad cero al tocar la cubierta.\n\nFuentes: SpaceX (página del Falcon 9); Lars Blackmore, «Autonomous Precision Landing of Space Rockets», National Academy of Engineering (Frontiers of Engineering 2016); The Planetary Society («SpaceX Sticks a Landing», 2015); Make: («Why It's So Hard to Land a Rocket on Its Tail»)."
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "¿Cómo baja un helicóptero si se le para el motor?",
+    "video": "youtube/shorts/helicoptero-sin-motor.mp4",
+    "caption": "¿Cómo baja un helicóptero si se le para el motor? No cae como una piedra: sus palas siguen girando solas.\n\nAl bajar, el aire sube a través del rotor y lo mantiene girando, como un molinillo; justo antes de tocar, el piloto gasta ese giro para posarse suave.\n\nFuentes: FAA, Helicopter Flying Handbook (FAA-H-8083-21B), cap. 11 «Helicopter Emergencies and Hazards»; Robinson Helicopter Company, manual de vuelo del R44 (sección 3, procedimientos de emergencia)."
+  }
 ]
