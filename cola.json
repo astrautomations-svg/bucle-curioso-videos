@@ -1567,5 +1567,13 @@
     "historia": "historias/superluna-mas-grande.mp4",
     "caption": "¿Por qué la Luna de esta noche se ve más grande y más brillante? Porque está más cerca de nosotros que ninguna luna llena desde enero de 2018.\n\nLa Luna no da vueltas a la Tierra en un círculo, sino en un óvalo. En su punto más lejano se va a unos 406.000 km; esta noche, la luna llena llega a unos 356.740 km, casi 50.000 km más cerca. Por eso se ve hasta un 14 % más grande y un 30 % más brillante que la luna llena más lejana del año.\n\nSi la miras al salir por el horizonte te parecerá todavía más enorme, pero eso ya es la «ilusión lunar»: tu cerebro la compara con los tejados y los árboles. Mídela abajo y luego en lo alto del cielo, y verás que ocupa exactamente lo mismo.\n\nEnvíaselo a quien esta noche va a salir a mirar la Luna.\n\nFuentes: Space.com, «December full moon 2026: When, where and how to see the Cold Moon» (luna llena el 24-12 a las 01:28 GMT, a 356.740 km; hasta un 14 % más grande y un 30 % más brillante que la luna llena más lejana); AccuWeather, «Last supermoon of 2026 will be the closest full moon since 2018»; elDiario.es (apogeo de unos 406.700 km); NASA, «What is a supermoon?» y la ilusión lunar. La Tierra, la Luna, la órbita y el pueblo son recreaciones; el óvalo está exagerado para que se vea.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-24",
+    "hora": "09:00",
+    "video": "videos/radar-eco.mp4",
+    "historia": "historias/radar-eco.mp4",
+    "caption": "¿Cómo puede un radar ver un avión a cientos de kilómetros, de noche y entre nubes? Escuchando su propio eco.\n\nEsta Nochebuena, el NORAD vuelve a «seguir» a Papá Noel por 71.º año, con los radares que vigilan el cielo de Norteamérica.\n\nEl truco es el mismo que cuando gritas frente a una montaña. La antena lanza un pulso corto de ondas de radio, que viaja a la velocidad de la luz, unos 300.000 km por segundo. Si choca con un avión, una pizca rebota y vuelve. El radar mide lo que ha tardado: de un avión a 150 km, ida y vuelta son 300 km, y el eco llega en una milésima de segundo. Como la antena gira, sabe también hacia dónde estaba mirando cuando volvió el eco: cada vuelta, un punto en la pantalla. Y como no usa luz visible, ni la noche ni las nubes le estorban.\n\nEnvíaselo a quien esta noche va a buscar a Papá Noel en el mapa.\n\nFuentes: Stars and Stripes, «NORAD is ready to track Santa's Christmas Eve journey for 71st year» (1-12-2026); WKYT, «NORAD prepares to track Santa for 71st time» (23-12-2026); NOAA/NWS JetStream, «How Radar Works». Tiempo del eco: cálculo propio. El radar, el avión, la montaña y las ondas son recreaciones; el pulso va a cámara lenta y las distancias no están a escala.",
+    "tipo": "actualidad"
   }
 ]
