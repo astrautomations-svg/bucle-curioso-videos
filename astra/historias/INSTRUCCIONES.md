@@ -39,3 +39,9 @@ A partir de las historias posteriores al 21-11 se usa el estilo cristal de `esti
   - laboratorio de la universidad: 44, 45 (osciloscopio y protoboard; buenas para «quién está detrás», «ingeniería», «cómo lo construimos»)
   - pausa y café: 42 (chocolate con churros; buena para «mientras tanto el sistema trabaja», «tu tiempo libre»)
 - No repitas la misma foto dos días seguidos ni el mismo tema en la misma semana. Rota palabras del CTA (SISTEMA, VOLVER, LLAMADAS, CITAS, HORAS, NOCHE, RESEÑAS, TRATO…).
+
+## Historias en vídeo
+Una entrada con `"video": "astra/historias/AAAA-MM-DD/archivo.mp4"` (y `"frames": []`) publica ese vídeo como única historia del día, a la hora de `hora` (siempre a y media).
+
+## Reserva
+`reserva.json` guarda secuencias aprobadas que se quitaron de su día por si sirven otro. No se publican solas. El 25-12-2026 sale solo la felicitación en vídeo: no añadir nada más ese día.

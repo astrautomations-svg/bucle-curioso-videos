@@ -723,15 +723,11 @@
   },
   {
     "fecha": "2026-12-25",
-    "hora": "13",
+    "hora": "09:30",
     "estado": "aprobado",
-    "tema": "Navidad: volver al trabajo con el WhatsApp lleno de pendientes",
-    "frames": [
-      "astra/historias/2026-12-25/01.jpg",
-      "astra/historias/2026-12-25/02.jpg",
-      "astra/historias/2026-12-25/03.jpg",
-      "astra/historias/2026-12-25/04.jpg"
-    ]
+    "tema": "Felicitación de Navidad (vídeo, única historia del día)",
+    "video": "astra/historias/2026-12-25/felicitacion-navidad.mp4",
+    "frames": []
   },
   {
     "fecha": "2026-12-26",
