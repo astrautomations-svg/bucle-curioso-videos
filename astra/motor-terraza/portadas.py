@@ -8,12 +8,16 @@ expediente=(186,'TODO TU CASO','EN UN ENLACE','Sin perseguir papeles'),permisos=
 examen=(66,'ESTOY DE','EXÁMENES','Y mis clientes ni se enteran'),talla=(75,'¿TENÉIS','MI TALLA?','Primer día de rebajas'),hoja=(771,'SE BORRA','EN 24 HORAS','La hoja de un obrador'),
 pedido=(72,'«BORRA','LO DE HOY»','Un pedido, por WhatsApp'),papel=(48,'FIRMA AQUÍ','Y AQUÍ','Antes de la primera cita'))
 C=json.load(open('/tmp/cand.json'))
+SRC=dict(movil=('movil',3284),vale=('vale',1500),honesto=('honesto',2348),cuidar=('vale',1184),examen=('examen',3456),publicar=('publicar',3396),pedido=('pedido',2160),papel=('papel',1592))   # cara relajada, de la grabación entera
 def fit(t,w,s,m):
     while F(w,s).getlength(t)>m:s-=2
     return F(w,s)
 for i,(k,(j,a,b,c)) in enumerate(P.items(),1):
     v=cv2.VideoCapture(f'{k}/base.mov');v.set(1,j);f=v.read()[1]
-    h=[q for n,q in C[k] if n==j][0];x,y0,y1=h[0]*1080,h[1]*1920,h[2]*1920
+    if k in SRC:
+        a0,j=SRC[k];v=cv2.VideoCapture(f'{a0}/src.mp4');v.set(1,j);f=cv2.resize(cv2.flip(v.read()[1],1),(1080,1920));h=next(q['h'] for q in json.load(open(f'/tmp/c2_{a0}.json')) if q['i']==j)
+    else: h=[q for n,q in C[k] if n==j][0]
+    x,y0,y1=h[0]*1080,h[1]*1920,h[2]*1920
     pelo=y0-(y1-y0)*.42;z=max(1.42,850/pelo);g=2.8 if k in('vuelve','hoja','pedido','papel') else 3.6
     M=cv2.getRotationMatrix2D((x,(y0+y1)/2),g,z);M[0,2]+=540-x;M[1,2]+=0
     cy=(y0+y1)/2;pn=cy-(cy-pelo)*z;M[1,2]+=800-pn      # el pelo queda siempre por debajo del texto
