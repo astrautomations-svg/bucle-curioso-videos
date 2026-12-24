@@ -9724,5 +9724,123 @@
     "foco": 0.35
    }
   ]
+ },
+ {
+  "fecha": "2026-12-31",
+  "tema": "Nochevieja: el propósito de 2027, dejar de contestar a mano las mismas preguntas",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/60.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Último día del año.\nY contestas lo mismo.",
+      "y": 540,
+      "sub": "¿Precio? ¿Horario? ¿Hay hueco?",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Sergio",
+      "texto": "Hola, ¿cuánto cuesta?\n¿Y qué horario tenéis en enero?",
+      "y": 870,
+      "hora": "17:05",
+      "w": 740,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj-de-arena",
+      "texto": "La misma pregunta, una y otra vez",
+      "y": 1095,
+      "cx": 530,
+      "w": 860,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/63.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que\nresponde por ti.",
+      "y": 530,
+      "sub": "Precios, horarios y cómo reservar.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Sergio! Te paso precios y horario.\n¿Te reservo hueco la primera semana?",
+      "y": 850,
+      "hora": "17:05",
+      "w": 840,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario-con-check",
+      "texto": "Y si quiere cita, se la da",
+      "y": 1095,
+      "cx": 510,
+      "w": 760,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Tú solo atiendes lo que importa",
+      "y": 1285,
+      "cx": 530,
+      "w": 820,
+      "rot": -1.6
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/39.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE 2027 EMPIECE CON MÁS TIEMPO",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "HORAS",
+      "y": 1400,
+      "antes": "¿Cuánto rato pasas al día\ncontestando las mismas preguntas?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     220,
+     650,
+     460,
+     950
+    ],
+    "foco": 0.3
+   }
+  ]
  }
 ]

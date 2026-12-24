@@ -837,6 +837,18 @@ SC = [
    FI('sistema/campana', 'Y el día antes, le recuerda la cena', 1285, cx=540, w=860, rot=-1.6)),
  gc(27, ET('QUE EL 31 VENGAN TODOS', y=300, rot=-2),
    CTAC('SEÑAL', 1460, '¿Cómo confirmas tus reservas\nde Nochevieja?', rot=1.2), foco=0.35)]),
+('2026-12-31', 'Nochevieja: el propósito de 2027, dejar de contestar a mano las mismas preguntas', [
+ g(60, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Último día del año.\nY contestas lo mismo.', 540, '¿Precio? ¿Horario? ¿Hay hueco?', rot=1.7),
+   WA('Sergio', 'Hola, ¿cuánto cuesta?\n¿Y qué horario tenéis en enero?', 870, '17:05', w=740, rot=-2.5),
+   FI('tiempo/reloj-de-arena', 'La misma pregunta, una y otra vez', 1095, cx=530, w=860, rot=2.1), foco=0.5),
+ g(63, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\nresponde por ti.', 530, 'Precios, horarios y cómo reservar.', rot=1.8),
+   WA('Tu negocio', '¡Hola Sergio! Te paso precios y horario.\n¿Te reservo hueco la primera semana?', 850, '17:05', w=840, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Y si quiere cita, se la da', 1095, cx=510, w=760, rot=2.1),
+   FI('sistema/campana', 'Tú solo atiendes lo que importa', 1285, cx=530, w=820, rot=-1.6), foco=0.5),
+ gc(39, ET('QUE 2027 EMPIECE CON MÁS TIEMPO', y=300, rot=-2),
+   CTAC('HORAS', 1400, '¿Cuánto rato pasas al día\ncontestando las mismas preguntas?', rot=1.2), foco=0.3)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
