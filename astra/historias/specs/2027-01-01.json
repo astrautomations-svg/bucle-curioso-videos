@@ -1,0 +1,155 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2027-01-01",
+ "frames": [
+  {
+   "img": "banco/13.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Empieza enero.\nY la agenda, más floja.",
+     "y": 540,
+     "sub": "Tras las fiestas, cuesta arrancar.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "fila",
+     "icono": "negocio/grafica-bajando",
+     "texto": "Menos citas que en diciembre",
+     "y": 830,
+     "cx": 520,
+     "w": 780,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y clientes que hace meses no vuelven",
+     "y": 1025,
+     "cx": 540,
+     "w": 900,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/25.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "canales/whatsapp",
+     "texto": "Tienes sus números en el móvil",
+     "y": 480,
+     "cx": 520,
+     "w": 820,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "Pero no te da para escribir a todos",
+     "y": 675,
+     "cx": 540,
+     "w": 880,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/x-roja",
+     "texto": "Y poco a poco se olvidan de ti",
+     "y": 870,
+     "cx": 520,
+     "w": 800,
+     "rot": -1.5
+    }
+   ],
+   "osc": 1.0
+  },
+  {
+   "img": "banco/41.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\nles escribe por ti.",
+     "y": 530,
+     "sub": "Por WhatsApp, a cada uno por su nombre.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Andrea! Hace tiempo que no te vemos.\n¿Te busco hueco esta semana?",
+     "y": 850,
+     "hora": "10:15",
+     "w": 840,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario-con-check",
+     "texto": "Si dice que sí, cita hecha",
+     "y": 1095,
+     "cx": 510,
+     "w": 740,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/engranaje",
+     "texto": "Y tú eliges a quién y cuándo",
+     "y": 1285,
+     "cx": 530,
+     "w": 800,
+     "rot": -1.6
+    }
+   ]
+  },
+  {
+   "img": "banco/18.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE ENERO NO SEA UN MES FLOJO",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "VOLVER",
+     "y": 1400,
+     "antes": "¿Cuántos clientes tienes\nque hace meses no vuelven?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    330,
+    860,
+    580,
+    1140
+   ]
+  }
+ ]
+}

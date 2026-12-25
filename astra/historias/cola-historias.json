@@ -801,5 +801,17 @@
    "astra/historias/2026-12-31/02.jpg",
    "astra/historias/2026-12-31/03.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-01",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "cuesta de enero: la agenda floja y los clientes que hace meses no vuelven",
+  "frames": [
+   "astra/historias/2027-01-01/01.jpg",
+   "astra/historias/2027-01-01/02.jpg",
+   "astra/historias/2027-01-01/03.jpg",
+   "astra/historias/2027-01-01/04.jpg"
+  ]
  }
 ]

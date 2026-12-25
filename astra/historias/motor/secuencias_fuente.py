@@ -849,6 +849,22 @@ SC = [
    FI('sistema/campana', 'Tú solo atiendes lo que importa', 1285, cx=530, w=820, rot=-1.6), foco=0.5),
  gc(39, ET('QUE 2027 EMPIECE CON MÁS TIEMPO', y=300, rot=-2),
    CTAC('HORAS', 1400, '¿Cuánto rato pasas al día\ncontestando las mismas preguntas?', rot=1.2), foco=0.3)]),
+('2027-01-01', 'cuesta de enero: la agenda floja y los clientes que hace meses no vuelven', [
+ g(13, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Empieza enero.\nY la agenda, más floja.', 540, 'Tras las fiestas, cuesta arrancar.', rot=1.7),
+   FI('negocio/grafica-bajando', 'Menos citas que en diciembre', 830, cx=520, w=780, rot=-2.1),
+   FI('personas/cliente-perdido', 'Y clientes que hace meses no vuelven', 1025, cx=540, w=900, rot=2.1), foco=0.5),
+ g(25, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/whatsapp', 'Tienes sus números en el móvil', 480, cx=520, w=820, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'Pero no te da para escribir a todos', 675, cx=540, w=880, rot=2.4),
+   FI('estados/x-roja', 'Y poco a poco se olvidan de ti', 870, cx=520, w=800, rot=-1.5), osc=1.0),
+ g(41, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\nles escribe por ti.', 530, 'Por WhatsApp, a cada uno por su nombre.', rot=1.8),
+   WA('Tu negocio', '¡Hola Andrea! Hace tiempo que no te vemos.\n¿Te busco hueco esta semana?', 850, '10:15', w=840, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'Si dice que sí, cita hecha', 1095, cx=510, w=740, rot=2.1),
+   FI('sistema/engranaje', 'Y tú eliges a quién y cuándo', 1285, cx=530, w=800, rot=-1.6)),
+ gc(18, ET('QUE ENERO NO SEA UN MES FLOJO', y=300, rot=-2),
+   CTAC('VOLVER', 1400, '¿Cuántos clientes tienes\nque hace meses no vuelven?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
