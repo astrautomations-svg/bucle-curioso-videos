@@ -813,5 +813,18 @@
    "astra/historias/2027-01-01/03.jpg",
    "astra/historias/2027-01-01/04.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-02",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "Reyes y rebajas: los que escriben para cambiar un regalo",
+  "frames": [
+   "astra/historias/2027-01-02/01.jpg",
+   "astra/historias/2027-01-02/02.jpg",
+   "astra/historias/2027-01-02/03.jpg",
+   "astra/historias/2027-01-02/04.jpg",
+   "astra/historias/2027-01-02/05.jpg"
+  ]
  }
 ]

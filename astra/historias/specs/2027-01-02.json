@@ -1,0 +1,187 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2027-01-02",
+ "frames": [
+  {
+   "img": "banco/56.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Llegan Reyes.\nY con ellos, los cambios.",
+     "y": 540,
+     "sub": "La talla, el color, el ticket regalo.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Carmen",
+     "texto": "Hola, me han regalado unas botas.\n¿Puedo cambiarlas de talla?",
+     "y": 870,
+     "hora": "10:20",
+     "w": 760,
+     "rot": -2.5
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "Y tú, con la tienda llena",
+     "y": 1095,
+     "cx": 520,
+     "w": 720,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/14.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "canales/mensaje-entrante",
+     "texto": "La misma pregunta, cliente tras cliente",
+     "y": 480,
+     "cx": 540,
+     "w": 900,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj",
+     "texto": "Contestas entre cobro y cobro",
+     "y": 675,
+     "cx": 520,
+     "w": 780,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y alguno se cansa de esperar",
+     "y": 870,
+     "cx": 520,
+     "w": 780,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.6
+  },
+  {
+   "img": "banco/20.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\nresuelve los cambios.",
+     "y": 530,
+     "sub": "Por WhatsApp, con tus normas de cambio.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Carmen! Claro, tráelas con el ticket.\n¿Te guardo tu talla para mañana?",
+     "y": 850,
+     "hora": "10:20",
+     "w": 840,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/documento-con-check",
+     "texto": "Explica cómo hacer el cambio",
+     "y": 1095,
+     "cx": 520,
+     "w": 780,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "negocio/tienda",
+     "texto": "Y le guarda la talla para cuando venga",
+     "y": 1285,
+     "cx": 530,
+     "w": 880,
+     "rot": -1.6
+    }
+   ]
+  },
+  {
+   "img": "banco/42.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "MIENTRAS TANTO",
+     "y": 283,
+     "x": 120,
+     "rot": 1.8
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/atencion-con-auriculares",
+     "texto": "Tú atiendes a quien está en la tienda",
+     "y": 480,
+     "cx": 540,
+     "w": 900,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "estados/check-verde",
+     "texto": "Y nadie se queda sin respuesta",
+     "y": 675,
+     "cx": 520,
+     "w": 800,
+     "rot": 2.3
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/27.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE LOS CAMBIOS NO TE PAREN",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "CAMBIOS",
+     "y": 1460,
+     "antes": "¿Cuántos te escriben estos días\npara cambiar un regalo?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    200,
+    850,
+    560,
+    1250
+   ],
+   "foco": 0.35
+  }
+ ]
+}
