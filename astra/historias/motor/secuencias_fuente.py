@@ -884,6 +884,18 @@ SC = [
    FI('estados/check-verde', 'Y nadie se queda sin respuesta', 675, cx=520, w=800, rot=2.3), foco=0.5),
  gc(27, ET('QUE LOS CAMBIOS NO TE PAREN', y=300, rot=-2),
    CTAC('CAMBIOS', 1460, '¿Cuántos te escriben estos días\npara cambiar un regalo?', rot=1.2), foco=0.35)]),
+('2027-01-03', 'último domingo de fiestas: el WhatsApp del negocio en tu día libre', [
+ g(28, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Último domingo\nde fiestas.', 540, 'Y el WhatsApp del negocio, sonando.', rot=1.7),
+   WA('Elena', 'Hola, ¿mañana abrís?\n¿Me das hora para esta semana?', 870, '12:40', w=760, rot=-2.5),
+   FI('tiempo/reloj-de-arena', 'Contestas o lo dejas para mañana', 1095, cx=530, w=840, rot=2.1), foco=0.5),
+ g(4, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncontesta por ti.', 530, 'También en tu día libre.', rot=1.8),
+   WA('Tu negocio', '¡Hola Elena! Sí, mañana abrimos.\n¿Te va bien el martes a las 10:00?', 850, '12:40', w=800, rot=-2.3),
+   FI('tiempo/calendario-con-check', 'La cita, directa a tu agenda', 1095, cx=510, w=780, rot=2.1),
+   FI('sistema/campana', 'Y el lunes lo tienes todo apuntado', 1285, cx=530, w=860, rot=-1.6), foco=0.5),
+ gc(17, ET('QUE DESCANSAR NO TE CUESTE CITAS', y=300, rot=-2),
+   CTAC('DESCANSO', 1400, '¿Cuántos mensajes del negocio\ncontestas en tu día libre?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

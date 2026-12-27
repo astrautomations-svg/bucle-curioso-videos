@@ -826,5 +826,16 @@
    "astra/historias/2027-01-02/04.jpg",
    "astra/historias/2027-01-02/05.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-03",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "último domingo de fiestas: el WhatsApp del negocio en tu día libre",
+  "frames": [
+   "astra/historias/2027-01-03/01.jpg",
+   "astra/historias/2027-01-03/02.jpg",
+   "astra/historias/2027-01-03/03.jpg"
+  ]
  }
 ]

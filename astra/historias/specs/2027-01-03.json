@@ -1,0 +1,116 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2027-01-03",
+ "frames": [
+  {
+   "img": "banco/28.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Último domingo\nde fiestas.",
+     "y": 540,
+     "sub": "Y el WhatsApp del negocio, sonando.",
+     "rot": 1.7
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Elena",
+     "texto": "Hola, ¿mañana abrís?\n¿Me das hora para esta semana?",
+     "y": 870,
+     "hora": "12:40",
+     "w": 760,
+     "rot": -2.5
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "Contestas o lo dejas para mañana",
+     "y": 1095,
+     "cx": 530,
+     "w": 840,
+     "rot": 2.1
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/04.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\ncontesta por ti.",
+     "y": 530,
+     "sub": "También en tu día libre.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu negocio",
+     "texto": "¡Hola Elena! Sí, mañana abrimos.\n¿Te va bien el martes a las 10:00?",
+     "y": 850,
+     "hora": "12:40",
+     "w": 800,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/calendario-con-check",
+     "texto": "La cita, directa a tu agenda",
+     "y": 1095,
+     "cx": 510,
+     "w": 780,
+     "rot": 2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y el lunes lo tienes todo apuntado",
+     "y": 1285,
+     "cx": 530,
+     "w": 860,
+     "rot": -1.6
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/17.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE DESCANSAR NO TE CUESTE CITAS",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "DESCANSO",
+     "y": 1400,
+     "antes": "¿Cuántos mensajes del negocio\ncontestas en tu día libre?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    520,
+    500,
+    880,
+    950
+   ]
+  }
+ ]
+}
