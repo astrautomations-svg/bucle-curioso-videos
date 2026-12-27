@@ -1663,5 +1663,13 @@
     "historia": "historias/barco-encallado.mp4",
     "caption": "¿Cómo se saca un barco que se ha quedado encallado en la arena? No a tirones: se le devuelve al mar.\n\nEn Playa Honda (Lanzarote) siguen los trabajos para sacar un yate que el temporal de Navidad dejó varado a unos 200 metros de la orilla: hace agua, se escora y lleva unos 1.500 litros de gasóleo. Un barco flota porque el mar lo empuja hacia arriba con tanta fuerza como lo que pesa; si toca fondo, la arena aguanta parte de ese peso y además lo frena, y si le entra agua se clava todavía más. Por eso primero se tapa la vía de agua y se achica (aquí, con cuatro motobombas) y se espera a la marea, que en Lanzarote sube más de dos metros en unas seis horas. Cuando el mar vuelve a cargar con él, se remolca, mejor por donde entró.\n\nEnvíaselo a quien cree que todo se arregla con una buena cuerda.\n\nFuentes: EFE (vía Infobae) y La Gaceta de Canarias, 27-12-2026; The Conversation, «What it takes to unwedge a megaship».",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-28",
+    "hora": "09:00",
+    "video": "videos/soplar-cartuchos.mp4",
+    "historia": "historias/soplar-cartuchos.mp4",
+    "caption": "¿Por qué soplábamos los cartuchos de la Nintendo cuando el juego no arrancaba? Soplar no arreglaba nada: lo que funcionaba era la segunda vez que lo metías.\n\nLa consola se conectaba al cartucho por 72 patitas de metal dobladas como muelles, que con el uso se aflojan, y los contactos del cartucho son de cobre, que con los años se oscurece. Si fallaban unas pocas, el chip de seguridad no reconocía el juego y la consola se reiniciaba sin parar: la famosa luz que parpadea. Al sacarlo y volver a meterlo, las patitas tocaban en otro sitio y todo volvía a funcionar. Y el soplido, a la larga, era peor: la humedad del aliento oxida los contactos. Nintendo llegó a escribirlo en sus instrucciones: no soples en tus cartuchos.\n\nEnvíaselo a quien todavía jura que soplar funcionaba.\n\nFuentes: iFixit, «Does blowing into gaming cartridges actually fix them?»; Today I Found Out, «Did blowing into Nintendo cartridges actually do anything?»; ayuda oficial del NES de Nintendo.",
+    "tipo": "actualidad"
   }
 ]
