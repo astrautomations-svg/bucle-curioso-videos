@@ -1671,5 +1671,13 @@
     "historia": "historias/soplar-cartuchos.mp4",
     "caption": "¿Por qué soplábamos los cartuchos de la Nintendo cuando el juego no arrancaba? Soplar no arreglaba nada: lo que funcionaba era la segunda vez que lo metías.\n\nLa consola se conectaba al cartucho por 72 patitas de metal dobladas como muelles, que con el uso se aflojan, y los contactos del cartucho son de cobre, que con los años se oscurece. Si fallaban unas pocas, el chip de seguridad no reconocía el juego y la consola se reiniciaba sin parar: la famosa luz que parpadea. Al sacarlo y volver a meterlo, las patitas tocaban en otro sitio y todo volvía a funcionar. Y el soplido, a la larga, era peor: la humedad del aliento oxida los contactos. Nintendo llegó a escribirlo en sus instrucciones: no soples en tus cartuchos.\n\nEnvíaselo a quien todavía jura que soplar funcionaba.\n\nFuentes: iFixit, «Does blowing into gaming cartridges actually fix them?»; Today I Found Out, «Did blowing into Nintendo cartridges actually do anything?»; ayuda oficial del NES de Nintendo.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-28",
+    "hora": "14:00",
+    "video": "videos/maquina-de-chips.mp4",
+    "historia": "historias/maquina-de-chips.mp4",
+    "caption": "¿Por qué casi nadie en el mundo puede fabricar los chips más avanzados? Porque solo una empresa, ASML, construye la máquina que los imprime.\n\nEs del tamaño de un autobús, pesa 150 toneladas y cuesta unos 250 millones de dólares. Dentro dispara gotitas de estaño fundido a más de 250 km/h, 50.000 por segundo. Un láser golpea cada gota dos veces: primero la aplasta y después la convierte en plasma a unos 500.000 grados, que brilla con luz ultravioleta extrema. Esa luz la absorbe hasta el aire, así que todo ocurre en el vacío y se guía con espejos tan lisos que, si uno fuera del tamaño de Alemania, su bulto más alto mediría una décima de milímetro. Con ella se dibujan en el silicio líneas miles de veces más finas que un pelo.\n\nPor eso estos chips se han vuelto cosa de países: el 1 de enero entra en vigor otra ley de Estados Unidos que limita quién puede comprarlos.\n\nEnvíaselo a quien cree que un chip se hace en cualquier fábrica.\n\nFuentes: ASML, «The hottest thing about ASML machines»; ZEISS SMT, «So does EUV lithography work»; Reuters, «The $250 million ASML 'printer' behind Nvidia's chips»; Moncloa.com y El Debate, 28-12-2026.",
+    "tipo": "actualidad"
   }
 ]
