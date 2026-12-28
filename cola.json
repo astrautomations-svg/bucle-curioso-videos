@@ -1679,5 +1679,13 @@
     "historia": "historias/maquina-de-chips.mp4",
     "caption": "¿Por qué casi nadie en el mundo puede fabricar los chips más avanzados? Porque solo una empresa, ASML, construye la máquina que los imprime.\n\nEs del tamaño de un autobús, pesa 150 toneladas y cuesta unos 250 millones de dólares. Dentro dispara gotitas de estaño fundido a más de 250 km/h, 50.000 por segundo. Un láser golpea cada gota dos veces: primero la aplasta y después la convierte en plasma a unos 500.000 grados, que brilla con luz ultravioleta extrema. Esa luz la absorbe hasta el aire, así que todo ocurre en el vacío y se guía con espejos tan lisos que, si uno fuera del tamaño de Alemania, su bulto más alto mediría una décima de milímetro. Con ella se dibujan en el silicio líneas miles de veces más finas que un pelo.\n\nPor eso estos chips se han vuelto cosa de países: el 1 de enero entra en vigor otra ley de Estados Unidos que limita quién puede comprarlos.\n\nEnvíaselo a quien cree que un chip se hace en cualquier fábrica.\n\nFuentes: ASML, «The hottest thing about ASML machines»; ZEISS SMT, «So does EUV lithography work»; Reuters, «The $250 million ASML 'printer' behind Nvidia's chips»; Moncloa.com y El Debate, 28-12-2026.",
     "tipo": "actualidad"
+  },
+  {
+    "fecha": "2026-12-28",
+    "hora": "19:00",
+    "video": "videos/espera-al-telefono.mp4",
+    "historia": "historias/espera-al-telefono.mp4",
+    "caption": "¿Por qué siempre te toca esperar tanto al teléfono? No es que hablen despacio: es la cola.\n\nDesde hoy, las grandes empresas deben atender el 95 % de las llamadas en menos de tres minutos de media (Ley 10/2025). Pero una cola no funciona como parece: si un operador tarda 10 minutos por llamada y entran casi seis por hora, está ocupado 58 de cada 60 minutos y aun así la espera media se acerca a las cinco horas, porque las llamadas llegan a golpes y el tiempo que pasa sin nadie no se recupera. Cuanto más cerca del límite, más se dispara: ocupado la mitad del tiempo, tardas el doble; tres cuartos, el cuádruple. Con un segundo operador, la espera baja a unos tres minutos.\n\nEnvíaselo a quien hoy lleva media hora escuchando la musiquita.\n\nFuentes: Ley 10/2025 de servicios de atención a la clientela (BOE) y Xataka, «España cambia las normas el 28 de diciembre»; John D. Cook, «What happens when you add a new teller?» y «Server utilization: Joel on queuing» (teoría de colas M/M/1 y M/M/2). El teléfono, las bolas y el raíl son una recreación.",
+    "tipo": "actualidad"
   }
 ]
