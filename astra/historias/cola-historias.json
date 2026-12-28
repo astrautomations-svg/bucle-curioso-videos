@@ -837,5 +837,17 @@
    "astra/historias/2027-01-03/02.jpg",
    "astra/historias/2027-01-03/03.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-04",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "semana de Reyes: el teléfono sonando con la tienda llena",
+  "frames": [
+   "astra/historias/2027-01-04/01.jpg",
+   "astra/historias/2027-01-04/02.jpg",
+   "astra/historias/2027-01-04/03.jpg",
+   "astra/historias/2027-01-04/04.jpg"
+  ]
  }
 ]

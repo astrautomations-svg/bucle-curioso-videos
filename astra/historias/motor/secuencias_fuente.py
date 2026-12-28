@@ -896,6 +896,19 @@ SC = [
    FI('sistema/campana', 'Y el lunes lo tienes todo apuntado', 1285, cx=530, w=860, rot=-1.6), foco=0.5),
  gc(17, ET('QUE DESCANSAR NO TE CUESTE CITAS', y=300, rot=-2),
    CTAC('DESCANSO', 1400, '¿Cuántos mensajes del negocio\ncontestas en tu día libre?', rot=1.2))]),
+('2027-01-04', 'semana de Reyes: el teléfono sonando con la tienda llena', [
+ g(64, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Semana de Reyes.\nLa tienda, llena.', 520, 'Y el teléfono, sin parar.', rot=1.7), foco=0.4),
+ g(61, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/llamada-perdida', 'Suena mientras cobras', 480, cx=500, w=720, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'No llegas a cogerlo', 675, cx=550, w=700, rot=2.4),
+   FI('personas/cliente-perdido', 'Y llama a la siguiente tienda', 870, cx=520, w=820, rot=-1.5), foco=0.5),
+ g(3, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\ncoge tus llamadas.', 530, 'Horarios, encargos y citas.', rot=1.8),
+   WA('Tu asistente', 'Llamada de Rosa: preguntaba si abrís el 5\npor la tarde. Le he dado el horario.', 850, '18:20', w=860, rot=-2.3),
+   FI('sistema/campana', 'Y tú lo lees cuando puedes', 1095, cx=520, w=760, rot=2.1)),
+ gc(39, ET('QUE NINGUNA LLAMADA SE PIERDA', y=300, rot=-2),
+   CTAC('LLAMADAS', 1400, '¿Cuántas llamadas se te quedan\nsin coger estos días?', rot=1.2), foco=0.3)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

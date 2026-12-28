@@ -1,0 +1,129 @@
+{
+ "root": "/home/claude/bucle-curioso-videos/astra/historias",
+ "seed": "2027-01-04",
+ "frames": [
+  {
+   "img": "banco/64.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "EL PROBLEMA",
+     "y": 283,
+     "x": 96,
+     "rot": -2.2
+    },
+    {
+     "tipo": "titular",
+     "texto": "Semana de Reyes.\nLa tienda, llena.",
+     "y": 520,
+     "sub": "Y el teléfono, sin parar.",
+     "rot": 1.7
+    }
+   ],
+   "foco": 0.4
+  },
+  {
+   "img": "banco/61.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LO QUE PASA",
+     "y": 283,
+     "x": 110,
+     "rot": 2.2
+    },
+    {
+     "tipo": "fila",
+     "icono": "canales/llamada-perdida",
+     "texto": "Suena mientras cobras",
+     "y": 480,
+     "cx": 500,
+     "w": 720,
+     "rot": -2.1
+    },
+    {
+     "tipo": "fila",
+     "icono": "tiempo/reloj-de-arena",
+     "texto": "No llegas a cogerlo",
+     "y": 675,
+     "cx": 550,
+     "w": 700,
+     "rot": 2.4
+    },
+    {
+     "tipo": "fila",
+     "icono": "personas/cliente-perdido",
+     "texto": "Y llama a la siguiente tienda",
+     "y": 870,
+     "cx": 520,
+     "w": 820,
+     "rot": -1.5
+    }
+   ],
+   "foco": 0.5
+  },
+  {
+   "img": "banco/03.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "LA SOLUCIÓN",
+     "y": 283,
+     "x": 96,
+     "rot": -2.4
+    },
+    {
+     "tipo": "titular",
+     "texto": "Un asistente que\ncoge tus llamadas.",
+     "y": 530,
+     "sub": "Horarios, encargos y citas.",
+     "rot": 1.8
+    },
+    {
+     "tipo": "wa",
+     "nombre": "Tu asistente",
+     "texto": "Llamada de Rosa: preguntaba si abrís el 5\npor la tarde. Le he dado el horario.",
+     "y": 850,
+     "hora": "18:20",
+     "w": 860,
+     "rot": -2.3
+    },
+    {
+     "tipo": "fila",
+     "icono": "sistema/campana",
+     "texto": "Y tú lo lees cuando puedes",
+     "y": 1095,
+     "cx": 520,
+     "w": 760,
+     "rot": 2.1
+    }
+   ]
+  },
+  {
+   "img": "banco/39.jpg",
+   "bloques": [
+    {
+     "tipo": "etiqueta",
+     "texto": "QUE NINGUNA LLAMADA SE PIERDA",
+     "y": 300,
+     "x": 96,
+     "rot": -2
+    },
+    {
+     "tipo": "cta",
+     "texto": "LLAMADAS",
+     "y": 1400,
+     "antes": "¿Cuántas llamadas se te quedan\nsin coger estos días?",
+     "rot": 1.2
+    }
+   ],
+   "cara": [
+    220,
+    650,
+    460,
+    950
+   ],
+   "foco": 0.3
+  }
+ ]
+}
