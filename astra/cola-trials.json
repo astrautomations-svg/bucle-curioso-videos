@@ -1,5 +1,29 @@
 [
  {
+  "fecha": "2026-12-28",
+  "hora": "13:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-oficina.mp4",
+  "portada": "astra/trials/portada-3d-oficina.jpg",
+  "caption": "Casi la mitad de esta oficina no existe 👀\n\nLos del aro de color en el suelo son agentes de inteligencia artificial. Uno recibe documentos, otro prepara el estudio y otro avisa al cliente de cómo va lo suyo. Los abogados, a decidir y a hablar con la gente.\n\n👉 Comenta OFICINA y te enseño cómo sería la tuya.\n\n(Datos de ejemplo)\n\n#inteligenciaartificial #abogados #automatizacion #agentesia #empresas"
+ },
+ {
+  "fecha": "2026-12-28",
+  "hora": "17:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-cocina.mp4",
+  "portada": "astra/trials/portada-3d-cocina.jpg",
+  "caption": "Esta cocina todavía no existe y ya tiene presupuesto 🔪\n\nEntran las medidas por WhatsApp, se monta en 3D y, si cambias el acabado, cambia el precio. Es un programa a medida para una empresa de cocinas. El nombre nos lo guardamos 😉\n\n👉 Comenta COCINA y te enseño cómo sería para tu negocio.\n\n(Precios de ejemplo)\n\n#cocinas #reformas #diseño3d #inteligenciaartificial #softwareamedida"
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "13:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-noche.mp4",
+  "portada": "astra/trials/portada-3d-noche.jpg",
+  "caption": "Un día entero de tu negocio en veinte segundos ⏱️\n\nLo mejor empieza cuando apagas la luz: siguen escribiendo, y nadie contesta. Hasta que pones a alguien que no duerme.\n\n👉 Comenta NOCHE y te enseño cómo funciona.\n\n#negociolocal #pymes #whatsapp #inteligenciaartificial #automatizacion"
+ },
+ {
   "fecha": "2026-12-20",
   "hora": "20:30",
   "estado": "aprobado",
@@ -94,21 +118,5 @@
   "video": "astra/trials/trial-academia.mp4",
   "portada": "astra/trials/portada-trial-academia.jpg",
   "caption": "Así llena sus clases una academia sin pasarse el día al teléfono 📚\n\nLos padres preguntan precio, horario y nivel. Un asistente responde con tus tarifas, pregunta la edad, el curso y la asignatura, y reserva la clase de prueba en el grupo que toca.\n\n👉 Comenta ACADEMIA y te enseño cómo sería en la tuya.\n\n#academia #clasesparticulares #educacion #automatizacion #inteligenciaartificial"
- },
- {
-  "fecha": "2026-12-28",
-  "hora": "13:30",
-  "estado": "aprobado",
-  "video": "astra/trials/3d-oficina.mp4",
-  "portada": "astra/trials/portada-3d-oficina.jpg",
-  "caption": "Casi la mitad de esta oficina no existe 👀\n\nLos del aro de color en el suelo son agentes de inteligencia artificial. Uno recibe documentos, otro prepara el estudio y otro avisa al cliente de cómo va lo suyo. Los abogados, a decidir y a hablar con la gente.\n\n👉 Comenta OFICINA y te enseño cómo sería la tuya.\n\n(Datos de ejemplo)\n\n#inteligenciaartificial #abogados #automatizacion #agentesia #empresas"
- },
- {
-  "fecha": "2026-12-28",
-  "hora": "17:30",
-  "estado": "aprobado",
-  "video": "astra/trials/3d-cocina.mp4",
-  "portada": "astra/trials/portada-3d-cocina.jpg",
-  "caption": "Esta cocina todavía no existe y ya tiene presupuesto 🔪\n\nEntran las medidas por WhatsApp, se monta en 3D y, si cambias el acabado, cambia el precio. Es un programa a medida para una empresa de cocinas. El nombre nos lo guardamos 😉\n\n👉 Comenta COCINA y te enseño cómo sería para tu negocio.\n\n(Precios de ejemplo)\n\n#cocinas #reformas #diseño3d #inteligenciaartificial #softwareamedida"
  }
 ]
