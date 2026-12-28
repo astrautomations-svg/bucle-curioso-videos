@@ -48,6 +48,38 @@
   "caption": "Cada silla roja es un paciente que no vino 🪑\n\nEl sistema escribe el día antes. El que no puede, lo dice, y ese hueco se le ofrece al primero de la lista de espera.\n\n👉 Comenta SILLA y te enseño cómo funciona.\n\n(Datos y nombres de ejemplo)\n\n#clinica #fisioterapia #dentista #psicologia #automatizacion"
  },
  {
+  "fecha": "2026-12-30",
+  "hora": "17:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-zp.mp4",
+  "portada": "astra/trials/portada-3d-zp.jpg",
+  "caption": "¿Cuántas piscinas hay en este barrio? 🏊\n\nUna inteligencia artificial las cuenta desde el cielo. Para una empresa de mantenimiento, eso es la zona de trabajo: ruta del día ordenada, aviso al cliente antes de llegar y parte hecho al salir.\n\n👉 Comenta PISCINA y te enseño cómo sería en tu zona.\n\n(Datos de ejemplo. Imágenes: PNOA © IGN)\n\n#piscinas #mantenimientodepiscinas #inteligenciaartificial #automatizacion #empresas"
+ },
+ {
+  "fecha": "2026-12-30",
+  "hora": "20:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-rapido.mp4",
+  "portada": "astra/trials/portada-3d-rapido.jpg",
+  "caption": "Un cliente pide precio a cuatro empresas. Gana la primera que contesta bien 🏁\n\nNo era la más barata ni la más grande. Era la que estaba.\n\n👉 Comenta RÁPIDO y te enseño cómo sería en la tuya.\n\n(Datos y nombres de ejemplo)\n\n#pymes #ventas #atencionalcliente #negocios #automatizacion"
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "13:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-factura.mp4",
+  "portada": "astra/trials/portada-3d-factura.jpg",
+  "caption": "Las facturas de una asesoría en un año, una encima de otra 🧾\n\nEl cliente manda la foto por WhatsApp y la factura se lee, se clasifica y se guarda sola. Tú revisas y firmas.\n\n👉 Comenta FACTURA y te enseño cómo funciona.\n\n(Datos y nombres de ejemplo)\n\n#asesoria #gestoria #facturas #autonomos #automatizacion"
+ },
+ {
+  "fecha": "2026-12-31",
+  "hora": "17:30",
+  "estado": "aprobado",
+  "video": "astra/trials/3d-hotel.mp4",
+  "portada": "astra/trials/portada-3d-hotel.jpg",
+  "caption": "Las tres de la mañana y cinco habitaciones despiertas 🛎️\n\nEl wifi, la almohada, el desayuno: contestado al momento y en su idioma. Y lo importante le llega a recepción.\n\n👉 Comenta HOTEL y te enseño cómo funciona.\n\n(Datos y nombres de ejemplo)\n\n#hotel #turismo #hosteleria #inteligenciaartificial #automatizacion"
+ },
+ {
   "fecha": "2026-12-20",
   "hora": "20:30",
   "estado": "aprobado",
