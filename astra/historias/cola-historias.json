@@ -849,5 +849,18 @@
    "astra/historias/2027-01-04/03.jpg",
    "astra/historias/2027-01-04/04.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-05",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "antes de rebajas: los que preguntan «¿me avisas cuando empiecen?»",
+  "frames": [
+   "astra/historias/2027-01-05/01.jpg",
+   "astra/historias/2027-01-05/02.jpg",
+   "astra/historias/2027-01-05/03.jpg",
+   "astra/historias/2027-01-05/04.jpg",
+   "astra/historias/2027-01-05/05.jpg"
+  ]
  }
 ]
