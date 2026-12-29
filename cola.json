@@ -1695,5 +1695,13 @@
   "historia": "historias/anuncio-rueda.mp4",
   "caption": "Casi 900 años intentando que una rueda gire sola… y siempre se para. Lo que sí funciona solo es esta cuenta: cada vídeo lo hace y lo publica una inteligencia artificial 🤖\n\nEl sistema completo (guion, dibujos, voz y publicación automática) ahora por 8 € (antes 29 €), pago único. Enlace en el perfil 👆",
   "tipo": "anuncio"
+ },
+ {
+  "fecha": "2026-12-29",
+  "hora": "09:00",
+  "video": "videos/bola-de-las-campanadas.mp4",
+  "historia": "historias/bola-de-las-campanadas.mp4",
+  "caption": "¿Por qué baja una bola justo antes de las campanadas? Porque nació como un reloj para barcos.\n\nPara saber dónde estás en alta mar necesitas la hora exacta: la Tierra gira un grado cada cuatro minutos, así que un minuto de error puede desviarte hasta casi 30 km. En 1833 el observatorio de Greenwich puso una bola roja en un mástil y la dejaba caer a la una en punto para que los barcos del Támesis pusieran en hora sus cronómetros. La vista era la señal: la luz llega al instante y el sonido de un cañonazo tarda unos 3 segundos por kilómetro. Por eso la hora exacta es el momento en que la bola empieza a caer, no cuando llega abajo. La Puerta del Sol tuvo su bola horaria, y Times Square copió la idea en 1907.\n\nEnvíaselo a quien ya está contando las uvas.\n\nFuentes: Royal Museums Greenwich, «Greenwich Time Ball: one time for all»; Times Square Alliance, «History of New Year's Eve & the Times Square Ball»; Comunidad de Madrid, «El reloj de la Puerta del Sol»; El Debate (21-12-2025), sobre la maquinaria del reloj de Sol; Wikipedia, «Time ball».",
+  "tipo": "actualidad"
  }
 ]
