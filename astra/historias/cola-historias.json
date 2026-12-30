@@ -862,5 +862,17 @@
    "astra/historias/2027-01-05/04.jpg",
    "astra/historias/2027-01-05/05.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-06",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "Reyes, vuelta a la rutina: las citas pedidas antes de fiestas que se olvidan",
+  "frames": [
+   "astra/historias/2027-01-06/01.jpg",
+   "astra/historias/2027-01-06/02.jpg",
+   "astra/historias/2027-01-06/03.jpg",
+   "astra/historias/2027-01-06/04.jpg"
+  ]
  }
 ]

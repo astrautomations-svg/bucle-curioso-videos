@@ -928,6 +928,22 @@ SC = [
    FI('personas/apreton-de-manos', 'Y el primer día ya vienen a por ello', 675, cx=540, w=900, rot=2.3), foco=0.5),
  gc(18, ET('QUE LAS REBAJAS EMPIECEN VENDIENDO', y=300, rot=-2),
    CTAC('AVISO', 1400, '¿Cuántos te preguntan ya\npor las rebajas?', rot=1.2))]),
+('2027-01-06', 'Reyes, vuelta a la rutina: las citas pedidas antes de fiestas que se olvidan', [
+ g(60, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Se acaban las fiestas.\nMañana, a la rutina.', 540, 'Con las citas que te pidieron en diciembre.', rot=1.7),
+   FI('tiempo/calendario', 'Citas cogidas hace semanas', 830, cx=520, w=780, rot=-2.1),
+   FI('estados/x-roja', 'Y con tanto lío, alguna se olvida', 1025, cx=530, w=840, rot=2.1), foco=0.5),
+ g(40, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('tiempo/reloj', 'Llega la hora y no aparece', 480, cx=510, w=760, rot=-2.1),
+   FI('canales/llamada-perdida', 'Le llamas y no lo coge', 675, cx=530, w=720, rot=2.4),
+   FI('personas/cliente-perdido', 'Y ese hueco ya no lo llenas', 870, cx=520, w=800, rot=-1.5), foco=0.5),
+ g(3, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente que\nrecuerda cada cita.', 530, 'Por WhatsApp, el día antes.', rot=1.8),
+   WA('Tu negocio', '¡Hola Javier! Te recuerdo tu cita\nmañana jueves a las 10:00. ¿Te va bien?', 850, '18:00', w=800, rot=-2.3),
+   FI('estados/check-verde', 'Si confirma, todo listo', 1095, cx=510, w=700, rot=2.1),
+   FI('tiempo/calendario-con-check', 'Si no puede, se la cambia', 1285, cx=520, w=760, rot=-1.6)),
+ gc(27, ET('QUE NINGUNA CITA SE OLVIDE', y=300, rot=-2),
+   CTAC('CITAS', 1460, '¿Cuántos clientes se olvidan\nde su cita tras las fiestas?', rot=1.2), foco=0.35)]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],

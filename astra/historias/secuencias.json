@@ -10620,5 +10620,162 @@
     ]
    }
   ]
+ },
+ {
+  "fecha": "2027-01-06",
+  "tema": "Reyes, vuelta a la rutina: las citas pedidas antes de fiestas que se olvidan",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/60.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Se acaban las fiestas.\nMañana, a la rutina.",
+      "y": 540,
+      "sub": "Con las citas que te pidieron en diciembre.",
+      "rot": 1.7
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario",
+      "texto": "Citas cogidas hace semanas",
+      "y": 830,
+      "cx": 520,
+      "w": 780,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Y con tanto lío, alguna se olvida",
+      "y": 1025,
+      "cx": 530,
+      "w": 840,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/40.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj",
+      "texto": "Llega la hora y no aparece",
+      "y": 480,
+      "cx": 510,
+      "w": 760,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "canales/llamada-perdida",
+      "texto": "Le llamas y no lo coge",
+      "y": 675,
+      "cx": 530,
+      "w": 720,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y ese hueco ya no lo llenas",
+      "y": 870,
+      "cx": 520,
+      "w": 800,
+      "rot": -1.5
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/03.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente que\nrecuerda cada cita.",
+      "y": 530,
+      "sub": "Por WhatsApp, el día antes.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Javier! Te recuerdo tu cita\nmañana jueves a las 10:00. ¿Te va bien?",
+      "y": 850,
+      "hora": "18:00",
+      "w": 800,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/check-verde",
+      "texto": "Si confirma, todo listo",
+      "y": 1095,
+      "cx": 510,
+      "w": 700,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario-con-check",
+      "texto": "Si no puede, se la cambia",
+      "y": 1285,
+      "cx": 520,
+      "w": 760,
+      "rot": -1.6
+     }
+    ]
+   },
+   {
+    "img": "banco/27.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE NINGUNA CITA SE OLVIDE",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "CITAS",
+      "y": 1460,
+      "antes": "¿Cuántos clientes se olvidan\nde su cita tras las fiestas?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     200,
+     850,
+     560,
+     1250
+    ],
+    "foco": 0.35
+   }
+  ]
  }
 ]
