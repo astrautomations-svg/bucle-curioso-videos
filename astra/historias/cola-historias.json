@@ -804,15 +804,11 @@
  },
  {
   "fecha": "2027-01-01",
-  "hora": "13",
+  "hora": "00:30",
   "estado": "aprobado",
-  "tema": "cuesta de enero: la agenda floja y los clientes que hace meses no vuelven",
-  "frames": [
-   "astra/historias/2027-01-01/01.jpg",
-   "astra/historias/2027-01-01/02.jpg",
-   "astra/historias/2027-01-01/03.jpg",
-   "astra/historias/2027-01-01/04.jpg"
-  ]
+  "tema": "Felicitación de Año Nuevo «La mecha» (vídeo, única historia del día)",
+  "video": "astra/historias/2027-01-01/feliz-2027.mp4",
+  "frames": []
  },
  {
   "fecha": "2027-01-02",
@@ -873,6 +869,18 @@
    "astra/historias/2027-01-06/02.jpg",
    "astra/historias/2027-01-06/03.jpg",
    "astra/historias/2027-01-06/04.jpg"
+  ]
+ },
+ {
+  "fecha": "2027-01-07",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "cuesta de enero: la agenda floja y los clientes que hace meses no vuelven",
+  "frames": [
+   "astra/historias/2027-01-01/01.jpg",
+   "astra/historias/2027-01-01/02.jpg",
+   "astra/historias/2027-01-01/03.jpg",
+   "astra/historias/2027-01-01/04.jpg"
   ]
  }
 ]
