@@ -882,5 +882,18 @@
    "astra/historias/2027-01-01/03.jpg",
    "astra/historias/2027-01-01/04.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-08",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "primera semana de rebajas: clientes nuevos que se van contentos sin dejar reseña",
+  "frames": [
+   "astra/historias/2027-01-08/01.jpg",
+   "astra/historias/2027-01-08/02.jpg",
+   "astra/historias/2027-01-08/03.jpg",
+   "astra/historias/2027-01-08/04.jpg",
+   "astra/historias/2027-01-08/05.jpg"
+  ]
  }
 ]
