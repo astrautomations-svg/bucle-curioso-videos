@@ -10966,5 +10966,161 @@
     "foco": 0.3
    }
   ]
+ },
+ {
+  "fecha": "2027-01-09",
+  "tema": "primer sábado tras las fiestas: la agenda llena y los huecos que se liberan sin que nadie lo sepa",
+  "estilo": "cristal",
+  "frames": [
+   {
+    "img": "banco/33.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "EL PROBLEMA",
+      "y": 283,
+      "x": 96,
+      "rot": -2.2
+     },
+     {
+      "tipo": "titular",
+      "texto": "Primer sábado\ntras las fiestas.",
+      "y": 540,
+      "sub": "La agenda, llena. Y siguen escribiendo.",
+      "rot": 1.7
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Lucía",
+      "texto": "Hola, ¿tienes hueco mañana\npor la mañana?",
+      "y": 870,
+      "hora": "21:10",
+      "w": 740,
+      "rot": -2.5
+     },
+     {
+      "tipo": "fila",
+      "icono": "estados/x-roja",
+      "texto": "Le dices que no. Y ahí se queda",
+      "y": 1095,
+      "cx": 530,
+      "w": 840,
+      "rot": 2.1
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/32.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LO QUE PASA",
+      "y": 283,
+      "x": 110,
+      "rot": 2.2
+     },
+     {
+      "tipo": "fila",
+      "icono": "canales/mensaje-entrante",
+      "texto": "A última hora, alguien cancela",
+      "y": 480,
+      "cx": 530,
+      "w": 840,
+      "rot": -2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/reloj-de-arena",
+      "texto": "No te acuerdas de quién lo pedía",
+      "y": 675,
+      "cx": 540,
+      "w": 880,
+      "rot": 2.4
+     },
+     {
+      "tipo": "fila",
+      "icono": "personas/cliente-perdido",
+      "texto": "Y el hueco se queda vacío",
+      "y": 870,
+      "cx": 510,
+      "w": 740,
+      "rot": -1.5
+     }
+    ],
+    "foco": 0.5
+   },
+   {
+    "img": "banco/03.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "LA SOLUCIÓN",
+      "y": 283,
+      "x": 96,
+      "rot": -2.4
+     },
+     {
+      "tipo": "titular",
+      "texto": "Un asistente con\nlista de espera.",
+      "y": 530,
+      "sub": "Apunta a quien no encuentra hueco.",
+      "rot": 1.8
+     },
+     {
+      "tipo": "wa",
+      "nombre": "Tu negocio",
+      "texto": "¡Hola Lucía! Se acaba de liberar\nun hueco mañana a las 11:00. ¿Te lo reservo?",
+      "y": 850,
+      "hora": "08:40",
+      "w": 860,
+      "rot": -2.3
+     },
+     {
+      "tipo": "fila",
+      "icono": "sistema/campana",
+      "texto": "Si alguien cancela, avisa al primero",
+      "y": 1095,
+      "cx": 530,
+      "w": 860,
+      "rot": 2.1
+     },
+     {
+      "tipo": "fila",
+      "icono": "tiempo/calendario-con-check",
+      "texto": "Y el hueco vuelve a estar ocupado",
+      "y": 1285,
+      "cx": 530,
+      "w": 860,
+      "rot": -1.6
+     }
+    ]
+   },
+   {
+    "img": "banco/17.jpg",
+    "bloques": [
+     {
+      "tipo": "etiqueta",
+      "texto": "QUE NINGÚN HUECO SE QUEDE VACÍO",
+      "y": 300,
+      "x": 96,
+      "rot": -2
+     },
+     {
+      "tipo": "cta",
+      "texto": "HUECOS",
+      "y": 1400,
+      "antes": "¿Qué haces cuando alguien\nte cancela a última hora?",
+      "rot": 1.2
+     }
+    ],
+    "cara": [
+     520,
+     500,
+     880,
+     950
+    ]
+   }
+  ]
  }
 ]

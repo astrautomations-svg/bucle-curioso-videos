@@ -895,5 +895,17 @@
    "astra/historias/2027-01-08/04.jpg",
    "astra/historias/2027-01-08/05.jpg"
   ]
+ },
+ {
+  "fecha": "2027-01-09",
+  "hora": "13",
+  "estado": "aprobado",
+  "tema": "primer sábado tras las fiestas: la agenda llena y los huecos que se liberan sin que nadie lo sepa",
+  "frames": [
+   "astra/historias/2027-01-09/01.jpg",
+   "astra/historias/2027-01-09/02.jpg",
+   "astra/historias/2027-01-09/03.jpg",
+   "astra/historias/2027-01-09/04.jpg"
+  ]
  }
 ]

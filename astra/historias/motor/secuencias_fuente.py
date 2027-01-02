@@ -963,6 +963,22 @@ SC = [
    FI('personas/apreton-de-manos', 'Y quien te busca, te elige a ti', 675, cx=520, w=820, rot=2.3), foco=0.5),
  gc(39, ET('QUE CADA VENTA DEJE SU RESEÑA', y=300, rot=-2),
    CTAC('RESEÑAS', 1400, '¿Cuántos clientes de rebajas\nte han dejado reseña?', rot=1.2), foco=0.3)]),
+('2027-01-09', 'primer sábado tras las fiestas: la agenda llena y los huecos que se liberan sin que nadie lo sepa', [
+ g(33, ET('EL PROBLEMA', rot=-2.2),
+   TIT('Primer sábado\ntras las fiestas.', 540, 'La agenda, llena. Y siguen escribiendo.', rot=1.7),
+   WA('Lucía', 'Hola, ¿tienes hueco mañana\npor la mañana?', 870, '21:10', w=740, rot=-2.5),
+   FI('estados/x-roja', 'Le dices que no. Y ahí se queda', 1095, cx=530, w=840, rot=2.1), foco=0.5),
+ g(32, ET('LO QUE PASA', x=110, rot=2.2),
+   FI('canales/mensaje-entrante', 'A última hora, alguien cancela', 480, cx=530, w=840, rot=-2.1),
+   FI('tiempo/reloj-de-arena', 'No te acuerdas de quién lo pedía', 675, cx=540, w=880, rot=2.4),
+   FI('personas/cliente-perdido', 'Y el hueco se queda vacío', 870, cx=510, w=740, rot=-1.5), foco=0.5),
+ g(3, ET('LA SOLUCIÓN', rot=-2.4),
+   TIT('Un asistente con\nlista de espera.', 530, 'Apunta a quien no encuentra hueco.', rot=1.8),
+   WA('Tu negocio', '¡Hola Lucía! Se acaba de liberar\nun hueco mañana a las 11:00. ¿Te lo reservo?', 850, '08:40', w=860, rot=-2.3),
+   FI('sistema/campana', 'Si alguien cancela, avisa al primero', 1095, cx=530, w=860, rot=2.1),
+   FI('tiempo/calendario-con-check', 'Y el hueco vuelve a estar ocupado', 1285, cx=530, w=860, rot=-1.6)),
+ gc(17, ET('QUE NINGÚN HUECO SE QUEDE VACÍO', y=300, rot=-2),
+   CTAC('HUECOS', 1400, '¿Qué haces cuando alguien\nte cancela a última hora?', rot=1.2))]),
 ]
 os.chdir(os.path.dirname(os.path.abspath(__file__)) + '/..')
 json.dump([dict(fecha=a, tema=b, frames=c) for a, b, c in S] + [dict(fecha=a, tema=b, estilo='cristal', frames=c) for a, b, c in SC],
